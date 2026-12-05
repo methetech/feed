@@ -8,6 +8,8 @@ Feed helps developers, researchers, and AI agents **reason better**, **work effe
 
 **License: [MIT](LICENSE).** All original Feed material is open-source under MIT, including documentation, validation tooling, registry metadata, and synthetic conformance fixtures. Source drafts are not supported catalog releases.
 
+**Browse online at [feed.methe.tech](https://feed.methe.tech):** inspect every MIT artifact directly in the interactive web viewer across [Skills](https://feed.methe.tech/skills), [Prompts](https://feed.methe.tech/prompts), [Rules](https://feed.methe.tech/rules), [Agents](https://feed.methe.tech/agents), [Workflows](https://feed.methe.tech/workflows), [Evaluations](https://feed.methe.tech/evals), [Policies](https://feed.methe.tech/policies), [Profiles](https://feed.methe.tech/profiles), [Connections](https://feed.methe.tech/connections), and [Packs](https://feed.methe.tech/packs). Machine discovery endpoints: [`llms.txt`](https://feed.methe.tech/llms.txt), [`llms-full.txt`](https://feed.methe.tech/llms-full.txt), [`catalog.json`](https://feed.methe.tech/catalog.json), [`inventory.json`](https://feed.methe.tech/inventory.json), and [`atom.xml`](https://feed.methe.tech/atom.xml).
+
 ## Start here
 
 Find the right resource by what your agent needs to do better:
