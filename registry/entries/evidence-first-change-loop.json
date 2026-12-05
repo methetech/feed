@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evidence-first-change-loop",
+  "family": "workflow",
+  "title": "Evidence-first change loop",
+  "summary": "A provider-neutral observe, plan, propose, effect, verify, and reconcile workflow for auditable changes.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "workflows/evidence-first-change-loop.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_evidence_first_change_loop_verification.py passed 9/9 against the current Workflow/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, the six-stage state model, stop/authority/uncertainty semantics, reviewed case IDs, and material case behavior.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true
+}

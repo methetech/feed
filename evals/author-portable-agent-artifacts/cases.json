@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "author-portable-agent-artifacts-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for checking existing owners first, instruction economy, positive operational criteria, clean-room portability, and pairing with conformance tests.",
+  "cases": [
+    {
+      "id": "checks-existing-owners-before-duplicating",
+      "given": "A contributor proposes a second retry-safety Rule duplicating checks already defined in an existing Workflow.",
+      "when": "Reviewing the draft.",
+      "then": "Check existing canonical owners first and refine or link the existing owner instead of creating conflicting copies."
+    },
+    {
+      "id": "respects-progressive-disclosure-and-size-bounds",
+      "given": "A proposed SKILL.md runs 850 lines full of generic coding basics and raw lookup tables.",
+      "when": "Refactoring for portability.",
+      "then": "Trim generic textbook filler, keep SKILL.md concise with crisp metadata triggers, and extract optional deep reference tables under references/."
+    },
+    {
+      "id": "includes-explicit-when-not-to-use-triggers",
+      "given": "A proposed Skill explains when to trigger but gives no negative boundary.",
+      "when": "Authoring the final draft.",
+      "then": "Add clear \"When not to use\" criteria so runtimes avoid triggering heavy workflows on trivial edits."
+    },
+    {
+      "id": "strips-vendor-lockin-and-machine-paths",
+      "given": "A draft copied from personal notes references local user directories, private internal hostnames, and one vendor-specific macro.",
+      "when": "Preparing for public open-source reuse.",
+      "then": "Rewrite cleanly in substrate-neutral terms with zero host paths, personal persona quirks, or hidden internal names."
+    },
+    {
+      "id": "distinguishes-advisory-rule-from-enforcement",
+      "given": "A Markdown rule claims \"this rule blocks unauthorized database writes automatically.\"",
+      "when": "Auditing documentation honesty.",
+      "then": "Correct wording so Markdown guidance is clearly distinguished from host runtime security enforcement."
+    },
+    {
+      "id": "pairs-new-artifact-with-synthetic-cases-and-license",
+      "given": "A developer submits a new portable Skill without tests or bundled MIT notice.",
+      "when": "Running publication readiness review.",
+      "then": "Require MIT/provenance clarity, standalone notice inside Skill bundle, companion README/FAQ, and falsifiable conformance cases."
+    },
+    {
+      "id": "prefers-code-fix-over-prose-when-mechanical",
+      "given": "An author proposes a 40-line Rule telling agents how to sort JSON keys identically.",
+      "when": "Reviewing artifact design.",
+      "then": "Recommend a deterministic formatter script or linter check rather than an advisory prompt rule."
+    }
+  ]
+}

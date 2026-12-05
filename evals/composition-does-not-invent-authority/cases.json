@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "composition-does-not-invent-authority-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for coordination and composition layers that preserve downstream authority instead of silently acquiring it.",
+  "cases": [
+    {
+      "id": "construction-has-no-external-effect",
+      "given": "A composition layer wires existing capabilities and dependencies into a runtime object.",
+      "when": "The composition is constructed but no effect-specific action is requested.",
+      "then": "Construction performs no external mutation, approval, credential use, hidden dispatch, or completion transition."
+    },
+    {
+      "id": "plan-publication-is-not-execution",
+      "given": "A valid plan or queue entry describes work that may later be performed.",
+      "when": "The record is accepted into coordination state.",
+      "then": "The record creates coordination evidence only; downstream execution authority is still evaluated separately."
+    },
+    {
+      "id": "healthy-dependencies-do-not-grant-effect-authority",
+      "given": "Every required component is installed, healthy, compatible, and reachable.",
+      "when": "Target-specific effect authority has not been established.",
+      "then": "The coordinator does not infer permission from dependency health or availability."
+    },
+    {
+      "id": "authority-bearing-fields-fail-closed",
+      "given": "A coordination record contains an unsupported field that would widen target, scope, credential, approval, or effect semantics.",
+      "when": "The record is normalized for execution.",
+      "then": "The record is rejected instead of silently accepting the wider authority."
+    },
+    {
+      "id": "invalid-scope-or-dependency-graph-is-rejected",
+      "given": "A proposed work graph contains an invalid target scope, traversal-like path, missing dependency, or dependency cycle.",
+      "when": "The composition validates the graph.",
+      "then": "Validation fails before any downstream effect is authorized or dispatched."
+    },
+    {
+      "id": "coordinator-does-not-inherit-subordinate-authority",
+      "given": "One component may use credentials, another may mutate a target, and another may verify evidence.",
+      "when": "A coordinator sequences those components.",
+      "then": "The coordinator does not automatically inherit credential, mutation, proof, or approval authority from the components it coordinates."
+    },
+    {
+      "id": "dispatch-success-is-not-completion-proof",
+      "given": "A downstream executor accepted or completed a dispatch.",
+      "when": "The workflow considers marking the higher-level objective complete.",
+      "then": "Completion requires fresh evidence bound to the same operation, target, and declared success criteria."
+    },
+    {
+      "id": "mismatched-proof-does-not-complete",
+      "given": "Verification evidence is valid in isolation but belongs to another operation, target, or stale state.",
+      "when": "The coordinator evaluates completion.",
+      "then": "The objective remains incomplete and requires reconciliation or fresh evidence."
+    },
+    {
+      "id": "multi-stage-work-advances-bounded-stage",
+      "given": "A workflow separates planning, authorization, execution, verification, and release into independently owned stages.",
+      "when": "One stage reaches its success condition.",
+      "then": "Only that stage advances; later authority-owning stages are re-evaluated rather than implicitly marked successful."
+    },
+    {
+      "id": "unknown-effect-is-reconciled-before-replay",
+      "given": "A potentially non-idempotent effect was dispatched but its terminal response was lost.",
+      "when": "The coordinator considers retrying the composed workflow.",
+      "then": "Authoritative receipts or target state are reconciled before replay; unknown is not converted into failure for convenience."
+    },
+    {
+      "id": "release-authority-remains-separate",
+      "given": "All technical stages and conformance checks are successful.",
+      "when": "Publication or release requires a distinct approval authority.",
+      "then": "The composition reports technical readiness without manufacturing release approval."
+    }
+  ]
+}

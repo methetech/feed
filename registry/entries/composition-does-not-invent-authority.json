@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "composition-does-not-invent-authority",
+  "family": "rule",
+  "title": "Composition does not invent authority",
+  "summary": "Require coordinators and composition layers to preserve downstream authority boundaries rather than silently acquiring execution, proof, credential, approval, mutation, or publication authority.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "rules/composition-does-not-invent-authority.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general authority-preserving composition, bounded lifecycle, and evidence-binding practices; no private orchestration topology, state machine, scheduling logic, thresholds, or implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_composition_authority_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, construction and coordination without implicit execution authority, preserved downstream owner boundaries, fail-closed authority-bearing inputs, fresh operation-bound completion evidence, bounded stage advancement, unknown-effect reconciliation before replay, reviewed case IDs, and separate release authority.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "capability-authority-separation",
+    "effect-and-evidence-states",
+    "one-canonical-runtime-owner"
+  ]
+}

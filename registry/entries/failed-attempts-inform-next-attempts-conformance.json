@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "failed-attempts-inform-next-attempts-conformance",
+  "family": "eval",
+  "title": "Failed attempts inform next attempts conformance",
+  "summary": "Synthetic conformance cases requiring four-field failure logging, causal strategy shifts, banning permission evasion, preserving negative knowledge in handoffs, and dropping falsified paths.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/failed-attempts-inform-next-attempts/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of failed-attempts-inform-next-attempts; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/failed-attempts-inform-next-attempts/cases.json cleanly to failed-attempts-inform-next-attempts (rules/failed-attempts-inform-next-attempts.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "failed-attempts-inform-next-attempts"
+  ]
+}

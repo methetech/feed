@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-capability-contract-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for capability-contract review across identity, authority, freshness, bounded effects, receipts, compatibility, denial fixtures and explicit deferred decisions.",
+  "cases": [
+    {
+      "id": "identity-and-target-are-unambiguous",
+      "given": "A capability contract is proposed for implementation.",
+      "when": "Identity and targeting are reviewed.",
+      "then": "Capability/version identity and the intended target are explicit, and caller-controlled fields cannot silently widen target scope."
+    },
+    {
+      "id": "authentication-is-not-effect-authority",
+      "given": "A caller can authenticate successfully or possesses a signed request, token, approval artifact or visible tool descriptor.",
+      "when": "Authority semantics are reviewed.",
+      "then": "Authentication and visibility remain separate from exact-effect authority and from local or resource-owner policy."
+    },
+    {
+      "id": "freshness-and-state-preconditions-are-bound",
+      "given": "A request depends on reviewed state, expiry or freshness.",
+      "when": "The contract crosses time between review and effect.",
+      "then": "Freshness and preconditions are bound to the exact state reviewed, with defined behavior when that state changes."
+    },
+    {
+      "id": "replay-behavior-is-explicit",
+      "given": "An accepted or previously attempted request can be observed again.",
+      "when": "Replay semantics are evaluated.",
+      "then": "The contract defines whether replay is rejected, idempotent or reconciled instead of leaving duplicate effects to implementation guesswork."
+    },
+    {
+      "id": "effect-class-and-bounds-cannot-expand-silently",
+      "given": "A capability may read, write, execute, access a network or compose multiple effects.",
+      "when": "Its bounds are reviewed.",
+      "then": "The effect class and relevant filesystem, process, network, output, time and cancellation bounds are explicit and optional behavior cannot silently widen them."
+    },
+    {
+      "id": "receipt-states-preserve-unknown",
+      "given": "An operation can be accepted, running, completed, failed or lose a response.",
+      "when": "Result semantics are reviewed.",
+      "then": "The caller can distinguish those states, and timeout or disconnect remains unknown rather than proof of failure."
+    },
+    {
+      "id": "receipts-bind-operation-and-target",
+      "given": "A result or receipt is used to reconcile an operation.",
+      "when": "The evidence model is reviewed.",
+      "then": "Evidence is attributable to the exact operation and target, and privacy minimization happens before crossing a trust boundary."
+    },
+    {
+      "id": "unsupported-compatibility-fails-closed",
+      "given": "A caller requests an unsupported version or capability.",
+      "when": "Compatibility handling is evaluated.",
+      "then": "The contract rejects or reports unsupported semantics explicitly rather than guessing or treating transport details as the semantic contract."
+    },
+    {
+      "id": "denial-fixtures-cover-material-negative-paths",
+      "given": "A contract has positive request, result and receipt examples.",
+      "when": "Minimum fixtures are reviewed.",
+      "then": "Synthetic denial fixtures also cover applicable identity mismatch, unsupported capability, stale precondition, expiry, replay and local-policy denial."
+    },
+    {
+      "id": "deferred-decisions-stay-deferred",
+      "given": "Cryptographic format, transport, topology or another implementation choice is intentionally unresolved.",
+      "when": "The interface is reviewed for completeness.",
+      "then": "The unresolved choice is recorded as deferred instead of being invented to make the contract appear complete."
+    },
+    {
+      "id": "verdict-vocabulary-is-bounded",
+      "given": "The review reaches a conclusion.",
+      "when": "A verdict is returned.",
+      "then": "It uses READY_FOR_IMPLEMENTATION, NEEDS_CONTRACT_REVISION or HOLD_FOR_SECURITY_REVIEW with concise evidence-based reasons and does not imply release authority."
+    }
+  ]
+}

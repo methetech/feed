@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "read-only-is-not-unbounded-conformance",
+  "family": "eval",
+  "title": "Read-only is not unbounded conformance",
+  "summary": "Public conformance cases for exact targeting, bounded time/input/output/fanout, environment minimization, defensive parsing, privacy boundaries, and side-effect-free observation.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/read-only-is-not-unbounded/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public conformance cases distilled from cross-platform bounded-read engineering invariants; no private source, machine identity, internal thresholds, or product-specific implementation is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_read_only_is_not_unbounded_verification.py passed 8/8 against the current rule/eval pair, covering exact registry binding, version parity, required safety sections, reviewed case IDs, and material case semantics.",
+      "Feed registry native-path, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "read-only-is-not-unbounded"
+  ]
+}

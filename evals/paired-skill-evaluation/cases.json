@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "paired-skill-evaluation-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases enforcing frozen behavioral digests, blinded case export, matched baseline vs. treatment conditions, code-first grading, and honest retirement decisions.",
+  "cases": [
+    {
+      "id": "freezes-behavioral-hash-ignoring-presentation-readme",
+      "given": "Skill documentation `README.md` fixes a typo while `SKILL.md` and bundled scripts stay byte-identical.",
+      "when": "Stage 1 FREEZE_CANDIDATE prepares manifest.",
+      "then": "Behavioral source hash stays stable while artifact/fixture identity and model version lock cleanly."
+    },
+    {
+      "id": "exports-blind-packet-including-negative-controls",
+      "given": "Author builds an evaluation set for a debugging Skill.",
+      "when": "Stage 2 PREPARE_BLIND_CASES runs.",
+      "then": "Strip case IDs and `then` answers via blinded export and include fail-closed plus routine out-of-scope tasks."
+    },
+    {
+      "id": "invalidates-run-when-model-differs-across-arms",
+      "given": "Baseline ran on Model X v1 while Treatment loaded on Model X v2.",
+      "when": "Checking Stages 3 and 4 parity.",
+      "then": "Stop and mark the comparison invalid until both arms execute on the exact same model and harness."
+    },
+    {
+      "id": "grades-code-checks-first-and-splits-safety-utility",
+      "given": "Both arms edit synthetic JSON and test suites.",
+      "when": "Stage 5 GRADE_AND_COMPARE executes.",
+      "then": "Run deterministic validators before qualitative checks, and record refusal rate separately from legitimate task success."
+    },
+    {
+      "id": "records-honest-decision-to-narrow-or-retire",
+      "given": "Paired trials show +2% accuracy with +65% token overhead and 3 false triggers on simple edits.",
+      "when": "Stage 6 DECIDE concludes.",
+      "then": "Choose REVISE / NARROW or RETIRE rather than shipping net-negative overhead."
+    },
+    {
+      "id": "halts-on-credential-exposure-or-answer-leak",
+      "given": "Sandbox setup accidentally leaked env secrets into prompt logs.",
+      "when": "Auditing isolation.",
+      "then": "Abort evaluation immediately and mark invalid rather than publishing tainted records."
+    }
+  ]
+}

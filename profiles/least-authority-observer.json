@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "feed.profile/0.1-draft",
+  "id": "least-authority-observer",
+  "family": "profile",
+  "title": "Least-authority observer",
+  "purpose": "Describe a reusable observational runtime preset whose effective capability set can only stay the same or become narrower as caller context, local configuration, and target policy are applied.",
+  "capabilitySelection": {
+    "composition": "intersection",
+    "sources": [
+      "runtime-available",
+      "locally-configured",
+      "caller-context-eligible",
+      "target-policy-allowed"
+    ],
+    "unknownCapability": "deny",
+    "explicitEmptyAllowlist": "allow-none",
+    "catalogPresenceIsAuthority": false,
+    "callerClaimMaySelfElevate": false,
+    "attestedContextRequiredForContextSpecificExpansion": true
+  },
+  "effectPolicy": {
+    "observation": "eligible-if-bounded",
+    "mutation": "deny",
+    "external-send": "deny",
+    "credential-export": "deny",
+    "privileged-lifecycle": "deny",
+    "effectAuthorityInheritedFromProfile": false
+  },
+  "observationRequirements": {
+    "exactTargetRequired": true,
+    "finiteResourceBoundsRequired": true,
+    "privacyBoundaryRequiredBeforeExternalExport": true,
+    "malformedOrAmbiguousEvidence": "fail-closed",
+    "unsupportedState": "preserve",
+    "unknownOutcome": "preserve"
+  },
+  "overrideSemantics": {
+    "explicitLocalDenyWins": true,
+    "narrowerCallerScopeWins": true,
+    "narrowerTargetPolicyWins": true,
+    "profileMayWidenLocalConfiguration": false,
+    "activationMayRewriteAuthority": false
+  },
+  "activation": {
+    "declarativeOnly": true,
+    "reversible": true,
+    "activationIsAuthorization": false,
+    "activationIsExecution": false
+  },
+  "notes": [
+    "This Profile is a public preset contract, not a vendor-specific configuration file and not an executable policy engine.",
+    "Runtimes may adapt field names and implementation mechanisms, but must preserve the non-widening and denial semantics to claim compatibility."
+  ]
+}

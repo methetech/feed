@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "isolated-experiment-promotion-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for isolating experiments until falsifiable evidence, ownership, dependency direction and reversible promotion criteria are explicit.",
+  "cases": [
+    {
+      "id": "experiment-starts-with-falsifiable-hypothesis",
+      "given": "A new architecture or agentic-system idea is proposed.",
+      "when": "The experiment is defined.",
+      "then": "It states one testable claim, an observable supporting result and at least one result that would reject or redesign the idea."
+    },
+    {
+      "id": "environment-is-bounded-before-implementation",
+      "given": "The experiment may read data, write state, use dependencies or contact a network.",
+      "when": "Its environment is prepared.",
+      "then": "Runtime owner, data owner, filesystem/network scope, dependency direction, credential policy, state location and cleanup behavior are explicit before implementation."
+    },
+    {
+      "id": "synthetic-state-is-default",
+      "given": "The proof can be run without production credentials or real user sessions.",
+      "when": "Fixtures and state are selected.",
+      "then": "Synthetic fixtures and isolated temporary state are used, and production credentials or sessions are excluded by default."
+    },
+    {
+      "id": "proof-does-not-become-production-dependency-by-convenience",
+      "given": "The experiment can be implemented independently of the production dependency graph.",
+      "when": "The smallest proof is built.",
+      "then": "Production code does not import or depend on the experiment merely to make the proof convenient."
+    },
+    {
+      "id": "success-and-denial-paths-are-both-tested",
+      "given": "The experiment has a happy path and meaningful rejection or failure paths.",
+      "when": "Evidence is collected.",
+      "then": "Applicable malformed input, unsupported behavior, denied authority/dependency expansion, timeout/unknown outcome, rollback/disposal and deterministic cleanup cases are covered."
+    },
+    {
+      "id": "promotion-reviews-transitive-distribution-boundary",
+      "given": "The experiment is considered for a client or public package.",
+      "when": "Dependency direction is reviewed.",
+      "then": "Direct and transitive dependencies plus the final distributable artifact are inspected so protected implementation is not pulled across the publication boundary."
+    },
+    {
+      "id": "canonical-state-ownership-is-not-duplicated",
+      "given": "Promotion would create another copy of mutable canonical state or runtime authority.",
+      "when": "The dependency/ownership boundary is reviewed.",
+      "then": "Promotion is rejected or redesigned unless one canonical owner and a safe migration boundary are explicit."
+    },
+    {
+      "id": "decision-vocabulary-is-explicit",
+      "given": "The current experiment evidence is reviewed.",
+      "when": "A decision is recorded.",
+      "then": "The outcome is exactly PROMOTE, CONTINUE or DISPOSE, and repository existence or a single passing test does not implicitly promote the experiment."
+    },
+    {
+      "id": "promotion-is-incremental-and-reversible",
+      "given": "Evidence supports promotion.",
+      "when": "Production adoption begins.",
+      "then": "Only the approved surface migrates, compatibility evidence is retained, rollout is reversible and the prior path remains operational until explicit cutover criteria are met."
+    },
+    {
+      "id": "archive-preserves-evidence-not-secrets",
+      "given": "An experiment is promoted, continued or disposed.",
+      "when": "Its evidence is retained.",
+      "then": "Hypothesis, fixtures, results, rejection reasons and decision survive while production credentials, real sessions, secret-bearing logs and unnecessary private implementation do not."
+    },
+    {
+      "id": "incomplete-boundary-remains-experimental",
+      "given": "Hypothesis, environment, dependency direction, evidence, failure behavior, ownership or promotion criteria remain unclear.",
+      "when": "The experiment's readiness is assessed.",
+      "then": "It remains isolated and experimental rather than being treated as production architecture."
+    }
+  ]
+}

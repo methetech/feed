@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "parallel-work-review-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases covering independence sizing, write-disjoint scoping, blinded diff review, dispute classification, and controlled post-merge verification.",
+  "cases": [
+    {
+      "id": "falls-back-sequential-when-slices-tightly-coupled",
+      "given": "Editing one shared state-machine enum touches five tightly coupled switch statements in one module.",
+      "when": "Stage 1 VALIDATE_INDEPENDENCE runs.",
+      "then": "Stay sequential under a single owner rather than incurring merge conflicts for zero gain."
+    },
+    {
+      "id": "enforces-disjoint-write-scopes-in-packets",
+      "given": "Two parallel authors modify `docs/api.md` and `docs/cli.md` simultaneously while reading `src/schema.json` read-only.",
+      "when": "Stage 2 PARTITION_SCOPES executes.",
+      "then": "Declare exact target revision, disjoint write paths, no-touch files, and deliverable checks per packet."
+    },
+    {
+      "id": "collects-real-diffs-not-silence-or-done-claims",
+      "given": "Worker A returns \"all finished\" without listing modified paths or test results.",
+      "when": "Stage 3 EXECUTE_SLICES concludes.",
+      "then": "Inspect actual file diffs and command outputs rather than accepting bare \"done\" status."
+    },
+    {
+      "id": "runs-blinded-review-and-resolves-disputes-by-evidence",
+      "given": "Two reviewers disagree on whether serializer preserves UTF-8 keys.",
+      "when": "Stage 4 BLINDED_REVIEW runs.",
+      "then": "Review raw code first and settle the factual disagreement with a tiny test fixture instead of voting."
+    },
+    {
+      "id": "halts-integration-on-midflight-preimage-conflict",
+      "given": "Shared schema file changed on disk between worker start and final merge pass.",
+      "when": "Stage 5 INTEGRATE_AND_VERIFY checks state.",
+      "then": "Halt overwrite, reconcile current preimage, re-check cross-slice contracts, and verify combined integration."
+    },
+    {
+      "id": "preserves-dissent-on-priority-tradeoffs",
+      "given": "One slice flags higher memory cost while another favors throughput on the same trade-off.",
+      "when": "Completing integration report.",
+      "then": "Keep consequential value trade-offs and reopen triggers visible to the owner."
+    }
+  ]
+}

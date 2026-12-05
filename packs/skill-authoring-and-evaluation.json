@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "feed.pack/0.1-draft",
+  "id": "skill-authoring-and-evaluation",
+  "family": "pack",
+  "title": "Skill authoring and evaluation",
+  "purpose": "Compose the Feed Skills, prompts, rule, reviewer roles, workflow, policies, and evaluation preset needed to author portable agent artifacts and test their real baseline-vs-treatment impact safely.",
+  "composition": {
+    "mode": "references-only",
+    "preserveMemberSemantics": true,
+    "preserveMemberLicenses": true,
+    "expandMemberAuthority": false
+  },
+  "members": [
+    {
+      "id": "author-portable-agent-artifacts",
+      "role": "authoring-procedure"
+    },
+    {
+      "id": "evaluate-agent-guidance",
+      "role": "evaluation-procedure"
+    },
+    {
+      "id": "public-artifact-disclosure-review",
+      "role": "disclosure-review-procedure"
+    },
+    {
+      "id": "extract-reusable-lesson",
+      "role": "lesson-extraction-prompt"
+    },
+    {
+      "id": "record-experiment-outcome",
+      "role": "experiment-log-prompt"
+    },
+    {
+      "id": "review-release-evidence",
+      "role": "release-audit-prompt"
+    },
+    {
+      "id": "repetition-requires-justification",
+      "role": "anti-bloat-rule"
+    },
+    {
+      "id": "evaluation-reviewer",
+      "role": "evaluation-audit-agent"
+    },
+    {
+      "id": "public-artifact-reviewer",
+      "role": "disclosure-audit-agent"
+    },
+    {
+      "id": "paired-skill-evaluation",
+      "role": "paired-eval-workflow"
+    },
+    {
+      "id": "artifact-install-boundary",
+      "role": "install-boundary-policy"
+    },
+    {
+      "id": "evaluation-output-isolation",
+      "role": "eval-isolation-policy"
+    },
+    {
+      "id": "local-evaluation",
+      "role": "isolated-eval-profile"
+    }
+  ],
+  "useOrder": [
+    "extract-reusable-lesson",
+    "author-portable-agent-artifacts",
+    "artifact-install-boundary",
+    "evaluation-output-isolation",
+    "local-evaluation",
+    "evaluate-agent-guidance",
+    "paired-skill-evaluation",
+    "evaluation-reviewer",
+    "record-experiment-outcome",
+    "public-artifact-disclosure-review",
+    "public-artifact-reviewer",
+    "review-release-evidence",
+    "repetition-requires-justification"
+  ],
+  "constraints": [
+    "Every member remains independently reviewable and keeps its native family semantics and MIT notice.",
+    "Policies and Profiles in this Pack are declarative reference contracts; actual isolation and install checks require host runtime enforcement.",
+    "Disclosure review and evaluation passes do not grant publication or release authority.",
+    "Any non-released, deprecated, or unverified member blocks full Pack release eligibility."
+  ]
+}

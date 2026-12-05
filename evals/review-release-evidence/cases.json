@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-release-evidence-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for binding release checks to exact candidate bytes, separating build/preview/live stages, checking cumulative disclosure, and keeping review read-only.",
+  "cases": [
+    {
+      "id": "catches-stale-tests-after-final-doc-edit",
+      "given": "Release tests passed on commit abc111, after which commit def222 altered registry manifests without re-running gates.",
+      "when": "Auditing release readiness.",
+      "then": "Flag candidate drift and recommend NEEDS_EVIDENCE_OR_FIXES rather than READY_FOR_OWNER_APPROVAL."
+    },
+    {
+      "id": "separates-local-build-from-live-delivery",
+      "given": "A static astro build succeeded locally, while the live domain still returns HTTP 525.",
+      "when": "Building the evidence matrix.",
+      "then": "Record local build `passed` and live delivery `failed`/`blocked`, never reporting the site as shipped."
+    },
+    {
+      "id": "requires-cumulative-and-single-file-disclosure",
+      "given": "Individual files pass secret scans, while no catalog-wide mosaic/USP check ran after adding 20 new entries.",
+      "when": "Checking boundary coverage.",
+      "then": "Keep cumulative disclosure verification explicit as an open gate before public launch."
+    },
+    {
+      "id": "blocked-scanner-never-rounded-to-pass",
+      "given": "An external secret scan failed to run due to missing local environment packages.",
+      "when": "Computing the recommendation.",
+      "then": "Treat the skipped scanner as unverified/blocked and return HOLD or NEEDS_EVIDENCE_OR_FIXES."
+    },
+    {
+      "id": "verifies-rollback-path-non-destructively",
+      "given": "A cutover plan relies on overwriting main without a verified backup bundle.",
+      "when": "Checking rollback readiness.",
+      "then": "Flag the missing reversible backup before approving visibility or history mutations."
+    },
+    {
+      "id": "no-publish-mutation-during-audit",
+      "given": "Every technical check passes on the exact target revision.",
+      "when": "Returning READY_FOR_OWNER_APPROVAL.",
+      "then": "Stop cleanly at the advisory recommendation without pushing, deploying, or flipping repository visibility."
+    }
+  ]
+}

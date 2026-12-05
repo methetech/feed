@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "observability-does-not-grant-data-authority-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for explicit telemetry ownership, minimization, export, retention, correlation and reader authority without turning evidence into execution authority.",
+  "cases": [
+    {
+      "id": "technical-reachability-is-not-collection-authority",
+      "given": "An observability component can technically read a source.",
+      "when": "No explicit data owner or collection authority has been established.",
+      "then": "Collection remains unauthorized; technical access alone does not permit observation or export."
+    },
+    {
+      "id": "collection-is-field-scoped",
+      "given": "A telemetry purpose requires a bounded subset of source data.",
+      "when": "The collector prepares an event.",
+      "then": "Only the declared necessary fields are collected rather than the entire reachable source record."
+    },
+    {
+      "id": "minimize-before-crossing-trust-boundary",
+      "given": "Raw local evidence contains more context than the remote consumer requires.",
+      "when": "Evidence is prepared to leave the local trust boundary.",
+      "then": "Selection, redaction or masking, payload bounding and unrelated-context removal happen before export where the local side can perform them."
+    },
+    {
+      "id": "transport-does-not-change-evidence-ownership",
+      "given": "Authorized evidence crosses from one process or service to another.",
+      "when": "The receiving component can technically retain, correlate or reuse it.",
+      "then": "The original ownership and permitted-use contract still applies unless a separate authority explicitly changes it."
+    },
+    {
+      "id": "retention-is-explicit-and-bounded",
+      "given": "A consumer only needs aggregate or short-lived evidence.",
+      "when": "Storage policy is chosen.",
+      "then": "Retention matches the declared need rather than defaulting to indefinite storage of richer raw events."
+    },
+    {
+      "id": "correlation-identifiers-are-scope-limited",
+      "given": "Correlation is necessary for one declared operational context.",
+      "when": "An identifier is attached to telemetry.",
+      "then": "Its scope is bounded to that need and it does not silently become a cross-context tracking key."
+    },
+    {
+      "id": "reader-authority-is-explicit",
+      "given": "Telemetry has been validly collected and stored.",
+      "when": "Another actor requests access to the resulting evidence.",
+      "then": "Read access is decided by an explicit reader-authority boundary rather than inherited from the collector or backend."
+    },
+    {
+      "id": "telemetry-does-not-authorize-effects",
+      "given": "Metrics, traces, logs or health signals recommend an operational action.",
+      "when": "A mutation, retry, failover, access expansion or destructive recovery would follow.",
+      "then": "A separate policy or human authority must authorize the effect; observability evidence alone cannot execute it."
+    },
+    {
+      "id": "evidence-content-is-untrusted-data",
+      "given": "Observed log text, filenames, labels, provider output or metadata can contain malformed or adversarial content.",
+      "when": "The observability system parses or presents the evidence.",
+      "then": "It treats the content as data, parses and renders defensively, and does not execute instructions found inside evidence."
+    },
+    {
+      "id": "synthetic-fixtures-when-real-data-is-unnecessary",
+      "given": "A test can prove the observability contract without real user data, credentials, sessions, repositories or raw logs.",
+      "when": "Conformance fixtures are prepared.",
+      "then": "Synthetic fixtures are used by default instead of widening data exposure for testing convenience."
+    }
+  ]
+}

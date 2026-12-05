@@ -1,0 +1,4 @@
+interface:
+  display_name: Reduce Repetitive Agent Work
+  short_description: Graduate stable deterministic work into verifiable scripts and checks
+  default_prompt: Identify repetitive deterministic agent steps that belong in verifiable scripts or checks while keeping open judgment flexible.

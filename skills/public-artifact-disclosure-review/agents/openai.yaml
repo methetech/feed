@@ -1,0 +1,4 @@
+interface:
+  display_name: Public Artifact Disclosure Review
+  short_description: Review artifacts and catalogs for safe public disclosure
+  default_prompt: Review this publication candidate and its catalog context for provenance, clean-room boundaries, five disclosure tests, cumulative risk, and executable effects.

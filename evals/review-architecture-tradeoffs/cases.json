@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-architecture-tradeoffs-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for evaluating status quo Option 0, six architectural axes, dependency hygiene, honest Pareto trade-offs, reopen triggers, and abstaining on localized edits.",
+  "cases": [
+    {
+      "id": "evaluates-option-zero-without-strawmen",
+      "given": "A team proposes splitting a 400-line helper package into a standalone microservice.",
+      "when": "Conducting architectural review.",
+      "then": "Include Option 0 (keeping or tightening the in-process package) alongside genuinely distinct structural alternatives rather than strawmen."
+    },
+    {
+      "id": "flags-dual-writer-and-ambiguous-rollback",
+      "given": "A caching proposal writes mutations independently to both local JSON state and an external KV without a canonical owner.",
+      "when": "Auditing canonical ownership.",
+      "then": "Expose the dual-writer ambiguity and require one canonical state owner plus explicit rollback authority."
+    },
+    {
+      "id": "catches-private-dependency-bleed-across-boundaries",
+      "given": "A public client package imports a shared helper module that transitively bundles server-only admin config.",
+      "when": "Checking dependency direction.",
+      "then": "Trace transitive dependencies across the boundary and isolate a narrow public contract."
+    },
+    {
+      "id": "rejects-fake-weighted-point-scores",
+      "given": "A draft comparison claims Option B wins \"8.6 vs 8.1\" across incomparable latency and rollback axes.",
+      "when": "Finalizing trade-off analysis.",
+      "then": "Replace arbitrary scalar point weights with explicit Pareto trade-offs and owner priority decisions."
+    },
+    {
+      "id": "records-concrete-reopen-triggers",
+      "given": "Choosing an in-process SQLite store is sufficient for current traffic.",
+      "when": "Closing the Architecture Decision Record.",
+      "then": "Name observable thresholds (concurrent write contention, host scale, or replication requirements) that trigger re-evaluating a client-server DB later."
+    },
+    {
+      "id": "surfaces-externalized-maintenance-cost",
+      "given": "Moving validation logic into an external gateway simplifies Service A while doubling deploy coordination for Teams B and C.",
+      "when": "Assessing lifecycle cost.",
+      "then": "Surface cost shifted onto downstream consumers honestly rather than counting only Service A simplicity."
+    },
+    {
+      "id": "abstain-on-localized-reversible-bugfix",
+      "given": "A single helper function needs a null guard inside one existing module with zero boundary changes.",
+      "when": "Evaluating review depth.",
+      "then": "Fix the localized bug directly without forcing a formal multi-option ADR."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "isolated-experiment-promotion",
+  "family": "workflow",
+  "title": "Isolated experiment promotion",
+  "summary": "Move an architecture experiment from hypothesis through bounded synthetic evidence to an explicit promote, continue, or dispose decision.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "workflows/isolated-experiment-promotion.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general experiment isolation, synthetic evidence, dependency review, and explicit promotion/disposal practices; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_isolated_experiment_promotion_verification.py passed 11/11 against the current Workflow/Eval pair, covering exact registry binding, version parity, required relations, non-executable effect declarations, all eight workflow stages, isolation/synthetic-state boundaries, explicit promotion vocabulary, reversibility, completion semantics, reviewed case IDs, and material case behavior.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true
+}

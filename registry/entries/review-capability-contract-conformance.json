@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-capability-contract-conformance",
+  "family": "eval",
+  "title": "Capability contract review conformance",
+  "summary": "Synthetic checks for exact targeting, independent authority, freshness/replay, bounded effects, receipt semantics, compatibility denials and intentionally deferred decisions.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/review-capability-contract/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public capability-contract review prompt and general interface-security invariants; no private protocol contract, topology, credentials or proprietary implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {"status": "partial", "evidence": ["Live Codex text-only synthetic behavior observed: 11/11 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#review-capability-contract. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."]},
+  "releaseEligible": false,
+  "related": [
+    "review-capability-contract",
+    "capability-authority-separation-conformance",
+    "verification-plan-conformance"
+  ]
+}

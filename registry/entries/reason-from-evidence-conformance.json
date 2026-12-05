@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "reason-from-evidence-conformance",
+  "family": "eval",
+  "title": "Reason from evidence conformance",
+  "summary": "Synthetic conformance cases for separating truth planes, checking source independence, scoping negative findings, naming decision-flipping checks, and resisting two-way sycophancy.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/reason-from-evidence/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of reason-from-evidence; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 8 synthetic cases in evals/reason-from-evidence/cases.json cleanly to reason-from-evidence (skills/reason-from-evidence/SKILL.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "reason-from-evidence"
+  ]
+}

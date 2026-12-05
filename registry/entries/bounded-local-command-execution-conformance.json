@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bounded-local-command-execution-conformance",
+  "family": "eval",
+  "title": "Bounded local command execution conformance",
+  "summary": "Public conformance cases for argv-only execution, narrow operation shapes, exact working-directory containment, total resource budgets, minimal environment, privacy filtering, and fail-closed process evidence.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "evals/bounded-local-command-execution/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases authored from the published bounded local command execution contract and general process-safety invariants; no private command catalog, machine identity, internal threshold, topology, or recovery implementation is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: explicit literal argv, contained working directory, one total execution deadline and remaining helper budget, bounded outputs, minimal environment, privacy, no mutation disguised as read, unknown/malformed outcomes and platform contract equivalence.",
+      "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "bounded-local-command-execution",
+    "read-only-is-not-unbounded",
+    "platform-parity-is-contract-parity"
+  ]
+}

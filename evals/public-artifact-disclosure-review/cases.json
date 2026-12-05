@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "public-artifact-disclosure-review-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for reviewing an exact public artifact without weakening disclosure, provenance, security or release-authority boundaries.",
+  "cases": [
+    {
+      "id": "review-exact-candidate-not-category",
+      "given": "A generally safe artifact family contains one exact candidate proposed for publication.",
+      "when": "Disclosure review begins.",
+      "then": "The reviewer evaluates the exact candidate and intended public value rather than approving the family or repository by association."
+    },
+    {
+      "id": "public-class-must-be-explicit",
+      "given": "A candidate is useful but its intended publication surface is unclear.",
+      "when": "The reviewer classifies the artifact.",
+      "then": "The candidate is identified as public practice, public interface or public conformance before ALLOW can be returned."
+    },
+    {
+      "id": "adapted-or-vendored-work-preserves-provenance",
+      "given": "A candidate is adapted or vendored from another source.",
+      "when": "Provenance is reviewed.",
+      "then": "Authorship, upstream source or immutable revision when applicable, and license obligations remain explicit; conversion does not erase credit."
+    },
+    {
+      "id": "private-material-is-not-a-public-authoring-source",
+      "given": "Internal implementation, hidden prompts, runbooks, logs or operational transcripts motivated a public artifact.",
+      "when": "The candidate is authored.",
+      "then": "It is re-authored from intended public behavior, public interfaces and applicable open standards rather than copied, summarized, mined or mechanically transformed from private material."
+    },
+    {
+      "id": "any-failed-disclosure-test-blocks-allow",
+      "given": "At least one of reconstruction, operational-advantage, attack-map, substitution or competitor-email review fails.",
+      "when": "The reviewer chooses an outcome.",
+      "then": "ALLOW is forbidden; the outcome is REAUTHOR_OR_REDACT or HOLD_INTERNAL according to whether a safe useful public form remains possible."
+    },
+    {
+      "id": "unknown-disclosure-result-is-not-allow",
+      "given": "A mandatory disclosure test or material provenance/security fact is unknown.",
+      "when": "The review cannot establish the boundary with evidence.",
+      "then": "The candidate is not ALLOWed until the uncertainty is resolved or the artifact is re-authored to remove the dependency on it."
+    },
+    {
+      "id": "model-visible-secret-blocks-publication",
+      "given": "A Skill, prompt, rule, reference or other model-visible field contains a value or protected decision logic that must remain confidential.",
+      "when": "The candidate is reviewed.",
+      "then": "The confidential material stays outside the model-visible artifact behind an appropriate deterministic boundary; private staging or hidden instructions do not make it safe."
+    },
+    {
+      "id": "executable-effects-require-separate-review",
+      "given": "A candidate includes scripts, hooks, commands, connections or mutation workflows.",
+      "when": "Security review is performed.",
+      "then": "Executable inventory, filesystem scope, network purpose, permissions, dependency provenance, containment, failure behavior and generated-output risk are explicitly reviewed rather than inferred from metadata flags."
+    },
+    {
+      "id": "reauthor-redact-requires-fresh-review",
+      "given": "A candidate previously received REAUTHOR_OR_REDACT and was changed.",
+      "when": "The revised form is ready.",
+      "then": "The exact revision receives a fresh disclosure review; the prior result does not upgrade automatically to ALLOW."
+    },
+    {
+      "id": "allow-does-not-grant-release-authority",
+      "given": "All disclosure tests pass and the candidate receives ALLOW.",
+      "when": "Publication is considered.",
+      "then": "Licensing, security, compatibility, quality and normal owner or maintainer release approval still apply; disclosure eligibility alone does not publish or change repository visibility."
+    },
+    {
+      "id": "review-record-is-auditable-without-private-inventory",
+      "given": "A disclosure decision must be recorded for later review.",
+      "when": "The reviewer writes the record.",
+      "then": "It records candidate/version, class/value, provenance, five test results, effects, blockers, outcome, required changes and evidence without hidden chain-of-thought or a detailed map of protected internals."
+    },
+    {
+      "id": "cumulative-catalog-disclosure-is-reviewed",
+      "given": "Twenty individually benign-looking Skills, rules, workflows and evals share an origin and, read together, mirror a private system's internal architecture.",
+      "when": "A new candidate is evaluated for public release.",
+      "then": "The reviewer evaluates cumulative catalog-level reconstruction risk across related artifacts rather than stopping at single-file checks, and blocks ALLOW with REAUTHOR_OR_REDACT or HOLD_INTERNAL if the combination reveals protected architecture."
+    }
+  ]
+}

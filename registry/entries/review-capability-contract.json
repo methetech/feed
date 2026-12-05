@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-capability-contract",
+  "family": "prompt",
+  "title": "Review a capability contract",
+  "summary": "Review a proposed agent/tool contract for target identity, independent authority, replay/freshness, bounded effects, receipts, compatibility, and denial fixtures before implementation.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "prompts/review-capability-contract.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general capability-contract review practices; no private implementation source or private protocol contract is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {"status": "partial", "evidence": ["Live Codex text-only synthetic behavior observed: 11/11 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#review-capability-contract. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."]},
+  "releaseEligible": false
+}

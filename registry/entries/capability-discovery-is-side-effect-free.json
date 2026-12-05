@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "capability-discovery-is-side-effect-free",
+  "family": "rule",
+  "title": "Capability discovery is side-effect-free",
+  "summary": "Keep catalogs, search, descriptor inspection, and compatibility inventory descriptive so discovering a capability never activates its execution runtime by implication.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "rules/capability-discovery-is-side-effect-free.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general side-effect-free capability discovery and lazy execution-boundary practices; no private provider selection logic, module graph, credential flow, topology, or implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_capability_discovery_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, declarative discovery boundaries, exact identity and fail-closed lookup, readiness/authority separation, explicit live-inspection bounds, effect-free refresh, reviewed case IDs, and material case behavior.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "capability-authority-separation",
+    "read-only-is-not-unbounded",
+    "composition-does-not-invent-authority"
+  ]
+}

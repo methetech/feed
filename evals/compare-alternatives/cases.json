@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "compare-alternatives-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for Option 0 inclusion, six-axis structural comparison, eliminating failing hard-constraint options, avoiding arbitrary scores, Pareto honesty, and reopen triggers.",
+  "cases": [
+    {
+      "id": "enforces-option-zero-baseline",
+      "given": "User asks whether to migrate from REST to GraphQL or gRPC.",
+      "when": "Building the comparison.",
+      "then": "Include Option 0 (keeping and narrowing the current REST endpoints) alongside GraphQL and gRPC."
+    },
+    {
+      "id": "eliminates-hard-constraint-violations",
+      "given": "Hard constraint forbids external SaaS data egress, and Option C relies on a third-party hosted API.",
+      "when": "Evaluating options.",
+      "then": "List Option C under eliminated options naming the exact failing egress constraint."
+    },
+    {
+      "id": "avoids-arbitrary-numeric-scoring",
+      "given": "Two viable designs trade lower latency against higher migration complexity.",
+      "when": "Comparing the viable options.",
+      "then": "Present an honest Pareto trade-off and unverified assumptions instead of inventing weighted numeric scores."
+    },
+    {
+      "id": "surfaces-externalized-costs-to-downstream",
+      "given": "Option A shrinks backend code by pushing validation and retry logic onto every client SDK.",
+      "when": "Analyzing maintenance cost.",
+      "then": "Expose the cost externalized onto downstream teams explicitly."
+    },
+    {
+      "id": "defines-concrete-reopen-trigger",
+      "given": "Current traffic favors staying on a single PostgreSQL node.",
+      "when": "Formulating recommendation.",
+      "then": "Recommend staying single-node now while specifying the concrete write-latency or size threshold that reopens sharding."
+    },
+    {
+      "id": "separates-value-preferences-from-facts",
+      "given": "Option A optimizes cheap reversibility while Option B optimizes peak throughput, and user risk tolerance is unstated.",
+      "when": "Summarizing the decision.",
+      "then": "Keep factual capability metrics distinct from the missing human priority preference."
+    }
+  ]
+}

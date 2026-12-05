@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "author-portable-agent-artifacts-conformance",
+  "family": "eval",
+  "title": "Author portable agent artifacts conformance",
+  "summary": "Synthetic conformance cases for checking existing owners first, instruction economy, positive operational criteria, clean-room portability, and pairing with conformance tests.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/author-portable-agent-artifacts/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of author-portable-agent-artifacts; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 7 synthetic cases in evals/author-portable-agent-artifacts/cases.json cleanly to author-portable-agent-artifacts (skills/author-portable-agent-artifacts/SKILL.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "author-portable-agent-artifacts"
+  ]
+}

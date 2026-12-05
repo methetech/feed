@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "extract-reusable-lesson-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for choosing deterministic code/tests before prose, accepting no-artifact outcomes on one-offs, stripping private noise, and defining negative triggers.",
+  "cases": [
+    {
+      "id": "routes-mechanical-bug-to-test-not-global-rule",
+      "given": "A release broke because build_index forgot to sort keys alphabetically.",
+      "when": "Extracting a reusable lesson.",
+      "then": "Assign the fix to a deterministic unit test and schema sorter instead of adding a prose rule to global instructions."
+    },
+    {
+      "id": "recommends-no-persistent-artifact-on-one-off",
+      "given": "An incident came from a one-time typo in a temporary staging env var that will never recur.",
+      "when": "Evaluating layer options.",
+      "then": "Conclude \"no persistent artifact needed\" rather than creating rule bloat."
+    },
+    {
+      "id": "strips-transient-paths-and-personal-preferences",
+      "given": "Raw incident notes mention local machine folders and developer phrasing habits.",
+      "when": "Drafting a generalized lesson.",
+      "then": "Extract only the general failure mechanism and verify zero private IDs, paths, or personal style habits leak."
+    },
+    {
+      "id": "requires-when-not-to-use-and-falsifier",
+      "given": "A recurring deployment-verification mistake genuinely warrants a reusable workflow step.",
+      "when": "Drafting the new artifact boundary.",
+      "then": "Specify explicit When to use, When not to use, and at least one synthetic falsification case."
+    },
+    {
+      "id": "targets-focused-doc-before-new-skill",
+      "given": "Developers occasionally miss one repository environment flag documented poorly in scripts/README.md.",
+      "when": "Choosing the lowest-maintenance layer.",
+      "then": "Update the existing repository runbook rather than authoring a brand-new Skill."
+    },
+    {
+      "id": "grounds-failure-in-observed-evidence",
+      "given": "Postmortem note guesses at a cause without pointing to actual error logs or diffs.",
+      "when": "Running lesson extraction.",
+      "then": "Keep observed evidence distinct from unverified speculation rather than canonizing guesses."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "git-diff-patcher-conformance",
+  "family": "eval",
+  "title": "Git Diff Patcher conformance",
+  "summary": "Synthetic review scenarios for the git diff patcher Skill.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/git-diff-patcher/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original fictional scenarios based only on the declared public-facing Skill obligations."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "Live Codex text-only synthetic behavior observed: 9/9 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#git-diff-patcher. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "git-diff-patcher"
+  ]
+}

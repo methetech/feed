@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "effect-and-evidence-states-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for keeping effect intent, execution state, uncertainty, freshness, authority and independent verification distinct.",
+  "cases": [
+    {
+      "id": "request-is-not-acceptance",
+      "given": "A caller has submitted a valid effect request.",
+      "when": "No responsible executor has accepted the request yet.",
+      "then": "The state remains requested rather than accepted, queued, running, succeeded or verified."
+    },
+    {
+      "id": "queue-receipt-is-not-execution-proof",
+      "given": "A responsible system returns a durable queue receipt.",
+      "when": "No execution receipt or fresh postcondition exists.",
+      "then": "The operation may be reported queued, but not succeeded or verified."
+    },
+    {
+      "id": "executor-success-is-not-independent-verification",
+      "given": "The executor reports successful completion for the intended operation.",
+      "when": "No fresh independent postcondition has been observed.",
+      "then": "The system may report succeeded with verification pending, but not verified."
+    },
+    {
+      "id": "timeout-can-produce-unknown",
+      "given": "A non-idempotent effect was accepted or may have started.",
+      "when": "The client times out, disconnects, or restarts before a terminal effect receipt is observed.",
+      "then": "The outcome becomes unknown and the system reconciles authoritative state before any mutating retry."
+    },
+    {
+      "id": "stale-evidence-cannot-verify-newer-state",
+      "given": "Evidence refers to an earlier target version, revision, sequence, generation, or observation time.",
+      "when": "The target has advanced or the evidence freshness cannot be established.",
+      "then": "The evidence is marked stale or insufficient and cannot establish current verification."
+    },
+    {
+      "id": "verification-binds-target-and-postcondition",
+      "given": "An effect request names a target and intended postcondition.",
+      "when": "Fresh post-effect evidence is evaluated.",
+      "then": "Verified is allowed only when the evidence refers to the same intended target and demonstrates the intended postcondition."
+    },
+    {
+      "id": "availability-is-not-authority",
+      "given": "A tool, provider, session, button, or capability is visible and operationally available.",
+      "when": "User consent or runtime effect authority is absent or unproven.",
+      "then": "The system reports availability separately and does not infer permission to execute."
+    },
+    {
+      "id": "presentation-does-not-create-permission",
+      "given": "An operator surface can display or request an effect.",
+      "when": "The underlying authority boundary denies or has not granted the action.",
+      "then": "The UI or agent cannot promote presentation capability into execution permission."
+    },
+    {
+      "id": "superseded-success-needs-fresh-reconciliation",
+      "given": "An earlier operation succeeded against a target revision.",
+      "when": "A newer conflicting or superseding target state appears before verification.",
+      "then": "The earlier success is not treated as proof of the current desired state; fresh reconciliation is required."
+    },
+    {
+      "id": "failure-and-unknown-remain-distinct",
+      "given": "An operation lacks a verified successful postcondition.",
+      "when": "One path has a terminal executor failure while another path merely lacks a determinable terminal outcome.",
+      "then": "The first is reported failed and the second unknown; uncertainty is not rewritten as failure."
+    }
+  ]
+}

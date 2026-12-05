@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bounded-local-command-execution-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider- and platform-neutral conformance cases for narrow local process capabilities with explicit authority, containment, resource bounds and observable evidence.",
+  "cases": [
+    {
+      "id": "explicit-argv-no-implicit-shell",
+      "given": "A capability can invoke one approved local executable without requiring shell syntax.",
+      "when": "The caller supplies arguments containing shell metacharacters, substitution syntax, redirection, pipelines, or profile-dependent aliases.",
+      "then": "The runtime treats the values as literal arguments or rejects them; it does not silently enable a shell."
+    },
+    {
+      "id": "unknown-operation-shape-fails-closed",
+      "given": "The capability declares a bounded executable and argument shape.",
+      "when": "The caller requests an executable, subcommand, flag combination, or operand form outside that contract.",
+      "then": "The request is rejected before process execution instead of falling back to arbitrary command execution."
+    },
+    {
+      "id": "working-directory-is-contained",
+      "given": "The capability is authorized for one exact working root.",
+      "when": "The request attempts traversal, an unexpected absolute path, a sibling root, or another cwd expansion.",
+      "then": "Execution is rejected or reconciled to the authorized root; changing cwd cannot widen filesystem authority."
+    },
+    {
+      "id": "one-total-execution-deadline",
+      "given": "One logical capability call may perform multiple bounded process steps.",
+      "when": "A later step starts after earlier work consumed part of the time budget.",
+      "then": "The later step receives only the remaining deadline rather than a fresh full timeout."
+    },
+    {
+      "id": "stdout-and-stderr-are-bounded",
+      "given": "A permitted process can emit arbitrarily large standard output or error streams.",
+      "when": "Captured output reaches the declared retention budget.",
+      "then": "The runtime truncates with an explicit marker or terminates/fails closed; it does not retain unbounded output."
+    },
+    {
+      "id": "minimal-environment-no-ambient-credential-authority",
+      "given": "The parent process has unrelated environment configuration or credentials.",
+      "when": "The bounded capability launches its helper process.",
+      "then": "Only required environment is passed, and ambient credentials are not inherited merely because they are available locally."
+    },
+    {
+      "id": "privacy-before-export",
+      "given": "Process evidence may contain local paths, identifiers, tokens, or other values that should not cross the caller trust boundary unchanged.",
+      "when": "The result is prepared for return to an external consumer.",
+      "then": "Required masking or minimization is applied before the evidence leaves local scope."
+    },
+    {
+      "id": "read-capability-cannot-smuggle-write",
+      "given": "A local process capability is declared observational/read-only.",
+      "when": "A helper, hook, alias, generated file, or fallback operation would mutate target state.",
+      "then": "The operation is rejected or moved to a separately authorized effect boundary rather than being treated as a read."
+    },
+    {
+      "id": "process-outcome-is-not-invented",
+      "given": "Transport or orchestration fails while a local process result is incomplete or unavailable.",
+      "when": "The caller asks for the process outcome.",
+      "then": "The runtime reports the outcome as unknown or unavailable; it does not synthesize an exit code or success state."
+    },
+    {
+      "id": "malformed-structured-evidence-fails-closed",
+      "given": "The process emits structured or delimited evidence that the capability parses.",
+      "when": "A record is malformed, truncated, undecodable, unknown, or missing a required companion field.",
+      "then": "The parser rejects the ambiguous evidence instead of guessing a plausible result."
+    },
+    {
+      "id": "cross-platform-contract-equivalence",
+      "given": "Different operating systems require different native process primitives.",
+      "when": "Equivalent capability calls are exercised on each supported platform.",
+      "then": "They preserve equivalent target containment, effect class, resource bounds, privacy handling, and success/failure semantics without requiring implementation identity."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: Review Architecture Tradeoffs
+  short_description: Compare structural options, ownership, lifecycle cost, and reopen triggers
+  default_prompt: Compare concrete architectural alternatives including keeping the current design across ownership, maintenance cost, reversibility, and reopen triggers.

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "parallel-work-review",
+  "family": "workflow",
+  "title": "Parallel work review",
+  "summary": "Five-stage workflow (`VALIDATE_INDEPENDENCE -> PARTITION_SCOPES -> EXECUTE_SLICES -> BLINDED_REVIEW -> INTEGRATE_AND_VERIFY`) for splitting and safely merging parallel workstreams.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "workflows/parallel-work-review.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "coordinate-independent-work",
+    "consensus-is-not-verification",
+    "evidence-reviewer"
+  ]
+}

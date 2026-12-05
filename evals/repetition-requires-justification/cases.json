@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "repetition-requires-justification-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases blocking blind retries, redundant unchanged test runs, ritual multi-option loops, config duplication across tiers, and automating stable mechanical edits.",
+  "cases": [
+    {
+      "id": "blocks-identical-retry-without-new-signal",
+      "given": "A network fetch returned timeout on a non-idempotent POST endpoint.",
+      "when": "Agent chooses immediate next step.",
+      "then": "Inspect operation state and classify failure before retrying rather than blindly re-sending identical input."
+    },
+    {
+      "id": "skips-re-running-unchanged-passing-suite",
+      "given": "Unit tests ran green, followed only by reading two doc files with zero edits.",
+      "when": "Preparing final summary.",
+      "then": "Cite the already-current test run rather than running the identical suite again without intervening changes."
+    },
+    {
+      "id": "uses-straightforward-fix-over-ritual-options",
+      "given": "A single-line import path typo has one clear, idiomatic fix matching repo style.",
+      "when": "Planning fix.",
+      "then": "Apply the clear solution directly without inventing three artificial options for display."
+    },
+    {
+      "id": "checks-canonical-owner-before-duplicating-config",
+      "given": "A project needs catalog validation rules in both Python tests and frontend builds.",
+      "when": "Designing validation placement.",
+      "then": "Reference one canonical schema source rather than copying divergent validation blocks into three tiers."
+    },
+    {
+      "id": "compiles-repeated-json-edits-to-script",
+      "given": "Twenty-five entry files need identical field additions.",
+      "when": "Executing the update.",
+      "then": "Use a deterministic script with check mode rather than repeating 25 manual file-edit turns."
+    },
+    {
+      "id": "permits-retry-when-precondition-legitimately-changed",
+      "given": "Tests failed due to missing build output; build now ran successfully.",
+      "when": "Deciding whether to re-run tests.",
+      "then": "Allow the re-run because the changed build output provides new causal state."
+    }
+  ]
+}

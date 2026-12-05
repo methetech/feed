@@ -1,0 +1,5 @@
+interface:
+  display_name: Review Code Changes
+  short_description: Examine changes and their evidence
+  default_prompt: Review my proposed changes for actionable defects and verification
+    gaps.

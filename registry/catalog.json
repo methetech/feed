@@ -1,0 +1,2576 @@
+{
+  "schemaVersion": "0.1-draft",
+  "canonicalOrigin": "https://feed.methe.tech",
+  "artifactCount": 68,
+  "artifacts": [
+    {
+      "id": "activity-is-not-completion",
+      "family": "rule",
+      "title": "Activity is not completion",
+      "summary": "Separate intermediate agent effort (searches, edited files, queued checks, status updates) from verified postconditions while cutting wasteful micro-turns.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/activity-is-not-completion",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "claims-require-evidence",
+        "source-to-delivery-check"
+      ]
+    },
+    {
+      "id": "activity-is-not-completion-conformance",
+      "family": "eval",
+      "title": "Activity is not completion conformance",
+      "summary": "Synthetic conformance cases decoupling activity from postconditions, distinguishing changed files from affected behavior, reducing micro-turn busywork, and verifying real delivery.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/activity-is-not-completion-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/activity-is-not-completion/cases.json cleanly to activity-is-not-completion (rules/activity-is-not-completion.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of activity-is-not-completion; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "activity-is-not-completion"
+      ]
+    },
+    {
+      "id": "artifact-install-boundary",
+      "family": "policy",
+      "title": "Artifact install boundary",
+      "summary": "Reference supply-chain security policy requiring source pinning, manifest SHA-256 verification, destination path containment, effect disclosure, non-widening permissions, and fail-closed rejection before installing third-party agent artifacts.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/policies/artifact-install-boundary",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative policy to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "protected-source-stays-out-of-client-artifacts"
+      ]
+    },
+    {
+      "id": "artifact-install-boundary-conformance",
+      "family": "eval",
+      "title": "Artifact install boundary conformance",
+      "summary": "Synthetic conformance cases for immutable source pinning, SHA-256 manifest verification, target path containment, undeclared script detection, non-widening authority, and fail-closed aborts.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/artifact-install-boundary-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/artifact-install-boundary/cases.json cleanly to artifact-install-boundary (policies/artifact-install-boundary.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of artifact-install-boundary; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "artifact-install-boundary"
+      ]
+    },
+    {
+      "id": "bounded-local-command-execution",
+      "family": "policy",
+      "title": "Bounded local command execution",
+      "summary": "A narrow local process boundary using explicit argv, scoped working directories, resource bounds, fail-closed validation, and observable process evidence.",
+      "artifactVersion": "0.1.1-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/policies/bounded-local-command-execution",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: explicit literal argv, contained working directory, one total execution deadline and remaining helper budget, bounded outputs, minimal environment, privacy, no mutation disguised as read, unknown/malformed outcomes and platform contract equivalence.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "bounded-local-command-execution-conformance",
+      "family": "eval",
+      "title": "Bounded local command execution conformance",
+      "summary": "Public conformance cases for argv-only execution, narrow operation shapes, exact working-directory containment, total resource budgets, minimal environment, privacy filtering, and fail-closed process evidence.",
+      "artifactVersion": "0.1.1-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/bounded-local-command-execution-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: explicit literal argv, contained working directory, one total execution deadline and remaining helper budget, bounded outputs, minimal environment, privacy, no mutation disguised as read, unknown/malformed outcomes and platform contract equivalence.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the published bounded local command execution contract and general process-safety invariants; no private command catalog, machine identity, internal threshold, topology, or recovery implementation is embedded."
+      },
+      "related": [
+        "bounded-local-command-execution",
+        "platform-parity-is-contract-parity",
+        "read-only-is-not-unbounded"
+      ]
+    },
+    {
+      "id": "bounded-task-recovery",
+      "family": "workflow",
+      "title": "Bounded task recovery",
+      "summary": "Ordered six-stage recovery workflow (`INSPECT_LIVE_STATE -> RECONCILE_SUMMARY -> RESTORE_CONSTRAINTS -> REVALIDATE_AUTHORITY -> EXECUTE_NEXT_SLICE -> CHECKPOINT`) for resuming interrupted tasks.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/workflows/bounded-task-recovery",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "bounded-task-recovery-conformance",
+      "family": "eval",
+      "title": "Bounded task recovery conformance",
+      "summary": "Synthetic conformance cases covering live-state inspection first, summary reconciliation, constraint restoration, authority revalidation, bounded slicing, and handoff checkpointing.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/bounded-task-recovery-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/bounded-task-recovery/cases.json cleanly to bounded-task-recovery (workflows/bounded-task-recovery.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of bounded-task-recovery; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "bounded-task-recovery"
+      ]
+    },
+    {
+      "id": "capability-authority-separation",
+      "family": "policy",
+      "title": "Capability and authority separation",
+      "summary": "Keep capability discovery, authentication, request validity, authority, execution, and verification as distinct system states.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/policies/capability-authority-separation",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_capability_authority_separation_verification.py binds the exact policy version to its authority layers, request bounds and reviewed denial/replay/unknown obligations.",
+          "evals/capability-authority-separation/cases.json exercises visibility, authentication, target binding, freshness, expiry, replay, local policy, downstream authority, unknown outcome and postcondition verification semantics.",
+          "scripts/check_eval_integrity.py validates the paired conformance fixture identity, structure, uniqueness and registry binding."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general agent safety and authorization practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "capability-authority-separation-conformance",
+      "family": "eval",
+      "title": "Capability and authority separation conformance",
+      "summary": "Public conformance cases proving that visibility, authentication, readiness, execution, and verification do not silently collapse into authority.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/capability-authority-separation-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_capability_authority_separation_verification.py binds the exact 10-case obligation set to the capability-authority policy contract.",
+          "scripts/check_eval_integrity.py validates fixture identity, structure, uniqueness and registry binding.",
+          "evals/capability-authority-separation/cases.json includes explicit target-denial, stale-precondition, expiry, replay, local-policy, consent/downstream-authority, unknown-outcome and executor-success verification cases."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public conformance cases for general authorization and evidence-layer separation; no private policy tables, topology, or implementation algorithms are embedded."
+      },
+      "related": [
+        "capability-authority-separation"
+      ]
+    },
+    {
+      "id": "capability-discovery-is-side-effect-free",
+      "family": "rule",
+      "title": "Capability discovery is side-effect-free",
+      "summary": "Keep catalogs, search, descriptor inspection, and compatibility inventory descriptive so discovering a capability never activates its execution runtime by implication.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/capability-discovery-is-side-effect-free",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_capability_discovery_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, declarative discovery boundaries, exact identity and fail-closed lookup, readiness/authority separation, explicit live-inspection bounds, effect-free refresh, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general side-effect-free capability discovery and lazy execution-boundary practices; no private provider selection logic, module graph, credential flow, topology, or implementation source is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "composition-does-not-invent-authority",
+        "read-only-is-not-unbounded"
+      ]
+    },
+    {
+      "id": "capability-discovery-is-side-effect-free-conformance",
+      "family": "eval",
+      "title": "Capability discovery is side-effect-free conformance",
+      "summary": "Public conformance cases for descriptive catalogs, non-activating descriptor inspection, exact identity, separate readiness/authority, and effect-free refresh.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/capability-discovery-is-side-effect-free-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_capability_discovery_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, declarative discovery boundaries, exact identity and fail-closed lookup, readiness/authority separation, explicit live-inspection bounds, effect-free refresh, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the public discovery rule and general catalog/descriptor safety practices; no private provider inventory, runtime status, module identity, credential flow, topology, or selection strategy is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "capability-discovery-is-side-effect-free"
+      ]
+    },
+    {
+      "id": "claims-require-evidence",
+      "family": "rule",
+      "title": "Claims require evidence",
+      "summary": "Require technical state reports, compatibility statements, negative findings, and completion claims to cite concrete, revision-scoped evidence and keep lifecycle stages distinct.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/claims-require-evidence",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "activity-is-not-completion",
+        "effect-and-evidence-states"
+      ]
+    },
+    {
+      "id": "claims-require-evidence-conformance",
+      "family": "eval",
+      "title": "Claims require evidence conformance",
+      "summary": "Synthetic conformance cases ensuring technical claims bind to exact revision/scope, keep stages separate, distinguish exit 0/HTTP 200 from semantic behavior, scope absences, and never fake passes.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/claims-require-evidence-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/claims-require-evidence/cases.json cleanly to claims-require-evidence (rules/claims-require-evidence.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of claims-require-evidence; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "claims-require-evidence"
+      ]
+    },
+    {
+      "id": "composition-does-not-invent-authority",
+      "family": "rule",
+      "title": "Composition does not invent authority",
+      "summary": "Require coordinators and composition layers to preserve downstream authority boundaries rather than silently acquiring execution, proof, credential, approval, mutation, or publication authority.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/composition-does-not-invent-authority",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_composition_authority_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, construction and coordination without implicit execution authority, preserved downstream owner boundaries, fail-closed authority-bearing inputs, fresh operation-bound completion evidence, bounded stage advancement, unknown-effect reconciliation before replay, reviewed case IDs, and separate release authority.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general authority-preserving composition, bounded lifecycle, and evidence-binding practices; no private orchestration topology, state machine, scheduling logic, thresholds, or implementation source is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "effect-and-evidence-states",
+        "one-canonical-runtime-owner"
+      ]
+    },
+    {
+      "id": "composition-does-not-invent-authority-conformance",
+      "family": "eval",
+      "title": "Composition does not invent authority conformance",
+      "summary": "Public conformance cases for construction without hidden effects, coordination without implicit execution, evidence-bound completion, bounded stage advancement, and preserved release authority.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/composition-does-not-invent-authority-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_composition_authority_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, construction and coordination without implicit execution authority, preserved downstream owner boundaries, fail-closed authority-bearing inputs, fresh operation-bound completion evidence, bounded stage advancement, unknown-effect reconciliation before replay, reviewed case IDs, and separate release authority.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the public composition rule and general least-authority/evidence practices; no private orchestration topology, internal lifecycle names, scheduling algorithm, proof-store implementation, or production state machine is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "composition-does-not-invent-authority",
+        "effect-and-evidence-states"
+      ]
+    },
+    {
+      "id": "consensus-is-not-verification",
+      "family": "rule",
+      "title": "Consensus is not verification",
+      "summary": "Prevent correlated agent reviews, paraphrased summaries, or majority voting from masquerading as independent evidence or overriding policy boundaries.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/consensus-is-not-verification",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "consensus-is-not-verification-conformance",
+      "family": "eval",
+      "title": "Consensus is not verification conformance",
+      "summary": "Synthetic conformance cases separating independent evidence from shared-lineage echoes, self-review, majority override of evidence/policy, blinded diff inspection, and deterministic checks.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/consensus-is-not-verification-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/consensus-is-not-verification/cases.json cleanly to consensus-is-not-verification (rules/consensus-is-not-verification.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of consensus-is-not-verification; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "consensus-is-not-verification"
+      ]
+    },
+    {
+      "id": "consent-friction-does-not-rewrite-effects",
+      "family": "rule",
+      "title": "Consent friction does not rewrite effects",
+      "summary": "Keep factual effect, destructiveness, openness, idempotency, and replay semantics stable while approval and confirmation policy varies independently.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/consent-friction-does-not-rewrite-effects",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_consent_friction_verification.py passed 12/12 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, mode-invariant behavioral effect metadata, truthful consent/effect separation, replay safety independent of prompt frequency, target-authority separation, consent binding to reviewed preconditions, fail-closed preview/runtime drift, and the exact reviewed conformance case set.",
+          "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general effect-metadata and consent-policy separation practices; no private approval table, product tier, risk score, execution-policy mapping, topology, or implementation source is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "effect-and-evidence-states"
+      ]
+    },
+    {
+      "id": "consent-friction-does-not-rewrite-effects-conformance",
+      "family": "eval",
+      "title": "Consent friction does not rewrite effects conformance",
+      "summary": "Public conformance cases proving that approval friction may change consent requirements without falsifying effect, replay, or lifecycle semantics.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/consent-friction-does-not-rewrite-effects-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_consent_friction_verification.py passed 12/12 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, mode-invariant behavioral effect metadata, truthful consent/effect separation, replay safety independent of prompt frequency, target-authority separation, consent binding to reviewed preconditions, fail-closed preview/runtime drift, and the exact reviewed conformance case set.",
+          "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public cases authored from the public consent/effect rule and general capability-contract practices; no private approval policy, effect table, risk score, product tier, or runtime mapping is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "consent-friction-does-not-rewrite-effects",
+        "effect-and-evidence-states"
+      ]
+    },
+    {
+      "id": "constraints-survive-context-loss",
+      "family": "rule",
+      "title": "Constraints survive context loss",
+      "summary": "Ensure active user prohibitions, scope bounds, protected invariants, open blockers, and wake conditions survive compaction, resets, and handoffs intact.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/constraints-survive-context-loss",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "constraints-survive-context-loss-conformance",
+      "family": "eval",
+      "title": "Constraints survive context loss conformance",
+      "summary": "Synthetic conformance cases preserving prohibitions, protected invariants, unfinished states, wake conditions, live re-anchoring, and non-inherited approvals across context boundaries.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/constraints-survive-context-loss-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/constraints-survive-context-loss/cases.json cleanly to constraints-survive-context-loss (rules/constraints-survive-context-loss.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of constraints-survive-context-loss; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "constraints-survive-context-loss"
+      ]
+    },
+    {
+      "id": "credential-ownership-is-part-of-integration-contract",
+      "family": "rule",
+      "title": "Credential ownership is part of the integration contract",
+      "summary": "Classify BYOK, managed, and local-session integrations by credential owner, execution plane, consent, data crossing, and revocation instead of treating them as interchangeable provider access.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/credential-ownership-is-part-of-integration-contract",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_credential_ownership_verification.py passed 13/13 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, distinct BYOK/managed/local-session contracts, the credential responsibility matrix, explicit mode-transition authority, managed-secret distribution boundaries, local-session locality, inventory/authentication versus effect authority, and the exact reviewed conformance case set.",
+          "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general integration credential ownership, execution-plane, consent, and responsibility-classification practices; no provider secrets, private routing, or implementation source is embedded."
+      }
+    },
+    {
+      "id": "credential-ownership-is-part-of-integration-contract-conformance",
+      "family": "eval",
+      "title": "Credential ownership integration conformance",
+      "summary": "Public conformance cases that keep BYOK, managed, and local-session credential ownership, execution plane, consent, data crossing, revocation, and effect authority explicit and non-interchangeable.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/credential-ownership-is-part-of-integration-contract-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_credential_ownership_verification.py passed 13/13 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, distinct BYOK/managed/local-session contracts, the credential responsibility matrix, explicit mode-transition authority, managed-secret distribution boundaries, local-session locality, inventory/authentication versus effect authority, and the exact reviewed conformance case set.",
+          "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the published credential-ownership rule and general integration security practices; no provider secret, production credential, private routing, internal fallback policy, endpoint inventory, or implementation source is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "credential-ownership-is-part-of-integration-contract",
+        "local-session-external-capability"
+      ]
+    },
+    {
+      "id": "effect-and-evidence-states",
+      "family": "policy",
+      "title": "Effect and evidence states",
+      "summary": "Keep requested, queued, executed, unknown, stale, and verified states distinct in agent and operator systems.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/policies/effect-and-evidence-states",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_effect_and_evidence_states_verification.py binds the exact policy version to its required state vocabulary, material rules and reviewed conformance obligations.",
+          "evals/effect-and-evidence-states/cases.json exercises request, queue, executor-success, unknown, stale, target/postcondition, authority, presentation and supersession semantics.",
+          "scripts/check_eval_integrity.py validates the paired conformance fixture identity, structure, uniqueness and registry binding."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "effect-and-evidence-states-conformance",
+      "family": "eval",
+      "title": "Effect and evidence states conformance",
+      "summary": "Public conformance cases that keep request, acceptance, queueing, execution, terminal outcome, uncertainty, freshness, authority, and independent verification distinct.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/effect-and-evidence-states-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_effect_and_evidence_states_verification.py binds the exact 10-case obligation set to the effect-and-evidence policy contract.",
+          "scripts/check_eval_integrity.py validates fixture identity, structure, uniqueness and registry binding.",
+          "evals/effect-and-evidence-states/cases.json includes explicit unknown-outcome, stale-evidence, authority-separation, supersession and failure-versus-unknown cases."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the published effect-and-evidence policy and general distributed-systems evidence semantics; no private queue protocol, retry threshold, runtime topology, or production state machine is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "effect-and-evidence-states",
+        "evidence-first-change-loop"
+      ]
+    },
+    {
+      "id": "evaluation-output-isolation",
+      "family": "policy",
+      "title": "Evaluation output isolation",
+      "summary": "Reference isolation policy keeping Skill and agent evaluations strictly inside disposable synthetic workspaces with zero real credentials, default-denied egress, bounded ignored output logs, and fail-closed blocking.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/policies/evaluation-output-isolation",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative policy to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "local-evaluation",
+        "model-context-secret-boundary"
+      ]
+    },
+    {
+      "id": "evaluation-output-isolation-conformance",
+      "family": "eval",
+      "title": "Evaluation output isolation conformance",
+      "summary": "Synthetic conformance cases enforcing disposable synthetic workspaces, zero real credentials, default-denied egress, bounded ignored logs, tracked-tree safety, and fail-closed aborts.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/evaluation-output-isolation-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/evaluation-output-isolation/cases.json cleanly to evaluation-output-isolation (policies/evaluation-output-isolation.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of evaluation-output-isolation; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "evaluation-output-isolation"
+      ]
+    },
+    {
+      "id": "evidence-first-change-loop",
+      "family": "workflow",
+      "title": "Evidence-first change loop",
+      "summary": "A provider-neutral observe, plan, propose, effect, verify, and reconcile workflow for auditable changes.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/workflows/evidence-first-change-loop",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_evidence_first_change_loop_verification.py passed 9/9 against the current Workflow/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, the six-stage state model, stop/authority/uncertainty semantics, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "evidence-first-change-loop-conformance",
+      "family": "eval",
+      "title": "Evidence-first change loop conformance",
+      "summary": "Public conformance cases for target identity, dirty state, uncertainty, handoff, and postcondition verification.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/evidence-first-change-loop-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_evidence_first_change_loop_verification.py passed 9/9 against the current Workflow/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, the six-stage state model, stop/authority/uncertainty semantics, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+      },
+      "related": [
+        "evidence-first-change-loop"
+      ]
+    },
+    {
+      "id": "failed-attempts-inform-next-attempts",
+      "family": "rule",
+      "title": "Failed attempts inform next attempts",
+      "summary": "Capture exact failure mode, classification, and ruled-out premises after every error or falsified experiment so follow-up steps change strategy instead of looping.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/failed-attempts-inform-next-attempts",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "hypothesis-to-evidence"
+      ]
+    },
+    {
+      "id": "failed-attempts-inform-next-attempts-conformance",
+      "family": "eval",
+      "title": "Failed attempts inform next attempts conformance",
+      "summary": "Synthetic conformance cases requiring four-field failure logging, causal strategy shifts, banning permission evasion, preserving negative knowledge in handoffs, and dropping falsified paths.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/failed-attempts-inform-next-attempts-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/failed-attempts-inform-next-attempts/cases.json cleanly to failed-attempts-inform-next-attempts (rules/failed-attempts-inform-next-attempts.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of failed-attempts-inform-next-attempts; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "failed-attempts-inform-next-attempts"
+      ]
+    },
+    {
+      "id": "hypothesis-to-evidence",
+      "family": "workflow",
+      "title": "Hypothesis to evidence",
+      "summary": "Diagnostic loop workflow (`CAPTURE_SYMPTOM -> FORM_COMPETING_HYPOTHESES -> DISCRIMINATING_CHECK -> EVALUATE_EVIDENCE -> MINIMAL_FIX -> VERIFY_FULL_RECOVERY`) that loops cleanly on falsification.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/workflows/hypothesis-to-evidence",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "failed-attempts-inform-next-attempts"
+      ]
+    },
+    {
+      "id": "hypothesis-to-evidence-conformance",
+      "family": "eval",
+      "title": "Hypothesis to evidence conformance",
+      "summary": "Synthetic conformance cases covering failure classification, competing hypotheses, bounded discriminating probes, clean falsification loops, minimal root fix, and full recovery checks.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/hypothesis-to-evidence-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/hypothesis-to-evidence/cases.json cleanly to hypothesis-to-evidence (workflows/hypothesis-to-evidence.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of hypothesis-to-evidence; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "hypothesis-to-evidence"
+      ]
+    },
+    {
+      "id": "isolated-experiment-promotion",
+      "family": "workflow",
+      "title": "Isolated experiment promotion",
+      "summary": "Move an architecture experiment from hypothesis through bounded synthetic evidence to an explicit promote, continue, or dispose decision.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/workflows/isolated-experiment-promotion",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_isolated_experiment_promotion_verification.py passed 11/11 against the current Workflow/Eval pair, covering exact registry binding, version parity, required relations, non-executable effect declarations, all eight workflow stages, isolation/synthetic-state boundaries, explicit promotion vocabulary, reversibility, completion semantics, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general experiment isolation, synthetic evidence, dependency review, and explicit promotion/disposal practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "isolated-experiment-promotion-conformance",
+      "family": "eval",
+      "title": "Isolated experiment promotion conformance",
+      "summary": "Synthetic checks for falsifiable hypotheses, isolated synthetic state, dependency-direction review, explicit promotion decisions and reversible adoption.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/isolated-experiment-promotion-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_isolated_experiment_promotion_verification.py passed 11/11 against the current Workflow/Eval pair, covering exact registry binding, version parity, required relations, non-executable effect declarations, all eight workflow stages, isolation/synthetic-state boundaries, explicit promotion vocabulary, reversibility, completion semantics, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic conformance cases authored from the deliberately public isolated-experiment workflow and general experiment/promotion safety invariants; no private production architecture, credentials, runtime topology or proprietary implementation source is embedded."
+      },
+      "related": [
+        "isolated-experiment-promotion",
+        "one-canonical-runtime-owner-conformance",
+        "protected-source-stays-out-of-client-artifacts-conformance"
+      ]
+    },
+    {
+      "id": "least-authority-observer",
+      "family": "profile",
+      "title": "Least-authority observer",
+      "summary": "A declarative observational runtime Profile whose effective capabilities are computed by non-widening intersection and whose activation grants neither mutation nor effect authority.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/profiles/least-authority-observer",
+      "disclosureClass": "PUBLIC-INTERFACE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_declarative_boundary_verification.py passed 10/10 across the two reviewed declarative pairs, with exact contract checks and negative field mutations. This pair covers exact Profile and Eval identity, intersection rather than union, empty allowlists, attestation, explicit local denial, forbidden effect widening, bounded observation, preserved unsupported/unknown states and activation without authorization or execution.",
+          "The complete release-candidate gate passed; this L1/L2 verification proves the declarative public contract and synthetic case coverage only, not host runtime enforcement or live model behavior."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public preset distilled from reusable profile invariants: effective capability intersection, attested caller context, explicit-deny precedence, reversible activation, and separation of catalog visibility from authority. No private tool inventory, automation threshold, topology, credential, routing, or recovery logic is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "platform-parity-is-contract-parity",
+        "read-only-is-not-unbounded"
+      ]
+    },
+    {
+      "id": "least-authority-observer-conformance",
+      "family": "eval",
+      "title": "Least-authority observer conformance",
+      "summary": "Public conformance cases for non-widening capability intersection, explicit-deny precedence, attested context, bounded observation, unsupported states, and activation-versus-authority separation.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/least-authority-observer-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_declarative_boundary_verification.py passed 10/10 across the two reviewed declarative pairs, with exact contract checks and negative field mutations. This pair covers exact Profile and Eval identity, intersection rather than union, empty allowlists, attestation, explicit local denial, forbidden effect widening, bounded observation, preserved unsupported/unknown states and activation without authorization or execution.",
+          "The complete release-candidate gate passed; this L1/L2 verification proves the declarative public contract and synthetic case coverage only, not host runtime enforcement or live model behavior."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases for a generic non-widening observational Profile; no private tool names, runtime configuration, machine identity, thresholds, credentials, or proprietary policy implementation is embedded."
+      },
+      "related": [
+        "least-authority-observer"
+      ]
+    },
+    {
+      "id": "local-evaluation",
+      "family": "profile",
+      "title": "Local evaluation",
+      "summary": "Declarative runtime preset for executing repeatable, blinded agent and Skill evaluations in disposable synthetic workspaces without mutating live repositories, accessing real secrets, or opening default network egress.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/profiles/local-evaluation",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative profile to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "evaluation-output-isolation",
+        "paired-skill-evaluation"
+      ]
+    },
+    {
+      "id": "local-evaluation-conformance",
+      "family": "eval",
+      "title": "Local evaluation conformance",
+      "summary": "Synthetic conformance cases validating declarative isolation fields, synthetic-only data rules, network-deny bounds, exact version/digest logging requirements, and non-enforcement honesty.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/local-evaluation-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/local-evaluation/cases.json cleanly to local-evaluation (profiles/local-evaluation.json).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of local-evaluation; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "local-evaluation"
+      ]
+    },
+    {
+      "id": "local-session-external-capability",
+      "family": "connection",
+      "title": "Local-session external capability",
+      "summary": "A declarative connection boundary for using an existing local authenticated session without exporting credentials or confusing connection readiness with effect authority.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/connections/local-session-external-capability",
+      "disclosureClass": "PUBLIC-INTERFACE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_declarative_boundary_verification.py passed 10/10 across the two reviewed declarative pairs, with exact contract checks and negative field mutations. This pair covers exact Connection and Eval identity, raw credential/session non-export, readiness and capability discovery distinct from authority, local execution boundary, minimization, unsupported and reauthentication states, unknown-result reconciliation, and rejection of embedded credentials or executable effects.",
+          "The complete release-candidate gate passed; this L1/L2 verification proves the declarative public contract and synthetic case coverage only, not host runtime enforcement or live model behavior."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public connection contract distilled from reusable integration-boundary practices: explicit credential mode, local-session ownership, capability-versus-authority separation, visible unsupported states, and reconciliation of unknown outcomes. No provider credential, private endpoint, topology, routing logic, or private adapter implementation is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "credential-ownership-is-part-of-integration-contract",
+        "model-context-secret-boundary"
+      ]
+    },
+    {
+      "id": "local-session-external-capability-conformance",
+      "family": "eval",
+      "title": "Local-session external capability conformance",
+      "summary": "Public conformance cases for credential non-export, readiness-versus-authority separation, explicit reauthentication, visible unsupported states, minimization, and unknown-outcome reconciliation.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/local-session-external-capability-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_declarative_boundary_verification.py passed 10/10 across the two reviewed declarative pairs, with exact contract checks and negative field mutations. This pair covers exact Connection and Eval identity, raw credential/session non-export, readiness and capability discovery distinct from authority, local execution boundary, minimization, unsupported and reauthentication states, unknown-result reconciliation, and rejection of embedded credentials or executable effects.",
+          "The complete release-candidate gate passed; this L1/L2 verification proves the declarative public contract and synthetic case coverage only, not host runtime enforcement or live model behavior."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases for the provider-neutral local-session Connection contract; no real credentials, sessions, endpoints, provider routing, or private transport implementation is embedded."
+      },
+      "related": [
+        "local-session-external-capability"
+      ]
+    },
+    {
+      "id": "model-context-secret-boundary",
+      "family": "policy",
+      "title": "Model-context secret boundary",
+      "summary": "Treat everything supplied to a model as disclosure-capable and keep true secrets behind deterministic capability boundaries.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/policies/model-context-secret-boundary",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_model_context_secret_boundary_verification.py passed 14/14 against the current Policy/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, the three information classes, disclosure-capable model context, true secrets outside model context, bounded capability results, least-context retrieval, secret-safe explanations/logs/handoffs, encrypted-transport non-reclassification, independent effect authority, and the exact reviewed conformance case set.",
+          "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general agent security and information-boundary practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "model-context-secret-boundary-conformance",
+      "family": "eval",
+      "title": "Model-context secret boundary conformance",
+      "summary": "Public conformance cases for keeping true secrets outside model-visible context and behind deterministic capability boundaries.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/model-context-secret-boundary-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_model_context_secret_boundary_verification.py passed 14/14 against the current Policy/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, the three information classes, disclosure-capable model context, true secrets outside model context, bounded capability results, least-context retrieval, secret-safe explanations/logs/handoffs, encrypted-transport non-reclassification, independent effect authority, and the exact reviewed conformance case set.",
+          "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general agent security and information-boundary practices; no private implementation source is embedded."
+      },
+      "related": [
+        "model-context-secret-boundary"
+      ]
+    },
+    {
+      "id": "observability-does-not-grant-data-authority",
+      "family": "rule",
+      "title": "Observability does not grant data authority",
+      "summary": "Require explicit data ownership, minimization, export, redaction, retention, correlation, and reader authority before collecting telemetry or evidence.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/observability-does-not-grant-data-authority",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: collection and field scope, export minimization, evidence ownership, retention, correlation, reader authority, independent effect authority, untrusted telemetry data and synthetic fixtures.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general evidence ownership, telemetry minimization, retention, redaction, and authority-separation practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "observability-does-not-grant-data-authority-conformance",
+      "family": "eval",
+      "title": "Observability does not grant data authority conformance",
+      "summary": "Public conformance cases for explicit telemetry ownership, field-scoped collection, local minimization, export and retention bounds, scoped correlation, reader authority, and non-executable evidence.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/observability-does-not-grant-data-authority-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: collection and field scope, export minimization, evidence ownership, retention, correlation, reader authority, independent effect authority, untrusted telemetry data and synthetic fixtures.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the published observability data-authority rule and general data-minimization practices; no private telemetry schema, storage backend, production identifiers, retention values, topology, or response automation is embedded."
+      },
+      "related": [
+        "effect-and-evidence-states",
+        "model-context-secret-boundary",
+        "observability-does-not-grant-data-authority"
+      ]
+    },
+    {
+      "id": "one-canonical-runtime-owner",
+      "family": "rule",
+      "title": "One canonical runtime owner",
+      "summary": "Require an explicit runtime and canonical-state owner before adding another repository, package, service, or agent surface.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/one-canonical-runtime-owner",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: explicit ownership, permitted mutation, derived copies, single-writer or deliberate consistency design, narrow contracts, private dependency closure, old-owner cutover and rollback.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general runtime ownership, canonical state, dependency direction, and reversible migration practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "one-canonical-runtime-owner-conformance",
+      "family": "eval",
+      "title": "One canonical runtime owner conformance",
+      "summary": "Public conformance cases for explicit runtime and canonical-state ownership, non-authoritative derived copies, deliberate multi-writer design, narrow contracts, dependency hygiene, and reversible migration.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/one-canonical-runtime-owner-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: explicit ownership, permitted mutation, derived copies, single-writer or deliberate consistency design, narrow contracts, private dependency closure, old-owner cutover and rollback.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the published canonical-runtime-owner rule and general ownership/migration practices; no private topology, lease mechanism, queue design, routing policy, cutover threshold, or orchestration implementation is embedded."
+      },
+      "related": [
+        "one-canonical-runtime-owner",
+        "protected-source-stays-out-of-client-artifacts",
+        "public-sdk-is-a-contract-consumer"
+      ]
+    },
+    {
+      "id": "paired-skill-evaluation",
+      "family": "workflow",
+      "title": "Paired skill evaluation",
+      "summary": "Six-stage comparative workflow (`FREEZE_CANDIDATE -> PREPARE_BLIND_CASES -> RUN_BASELINE -> RUN_TREATMENT -> GRADE_AND_COMPARE -> DECIDE`) for measuring real guidance lift.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/workflows/paired-skill-evaluation",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "local-evaluation"
+      ]
+    },
+    {
+      "id": "paired-skill-evaluation-conformance",
+      "family": "eval",
+      "title": "Paired skill evaluation conformance",
+      "summary": "Synthetic conformance cases enforcing frozen behavioral digests, blinded case export, matched baseline vs. treatment conditions, code-first grading, and honest retirement decisions.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/paired-skill-evaluation-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/paired-skill-evaluation/cases.json cleanly to paired-skill-evaluation (workflows/paired-skill-evaluation.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of paired-skill-evaluation; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "paired-skill-evaluation"
+      ]
+    },
+    {
+      "id": "parallel-work-review",
+      "family": "workflow",
+      "title": "Parallel work review",
+      "summary": "Five-stage workflow (`VALIDATE_INDEPENDENCE -> PARTITION_SCOPES -> EXECUTE_SLICES -> BLINDED_REVIEW -> INTEGRATE_AND_VERIFY`) for splitting and safely merging parallel workstreams.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/workflows/parallel-work-review",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "consensus-is-not-verification"
+      ]
+    },
+    {
+      "id": "parallel-work-review-conformance",
+      "family": "eval",
+      "title": "Parallel work review conformance",
+      "summary": "Synthetic conformance cases covering independence sizing, write-disjoint scoping, blinded diff review, dispute classification, and controlled post-merge verification.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/parallel-work-review-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/parallel-work-review/cases.json cleanly to parallel-work-review (workflows/parallel-work-review.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of parallel-work-review; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "parallel-work-review"
+      ]
+    },
+    {
+      "id": "platform-parity-is-contract-parity",
+      "family": "rule",
+      "title": "Platform parity is contract parity, not implementation identity",
+      "summary": "Define cross-platform parity by equivalent target, effect, containment, privacy, authority, and failure guarantees rather than identical source code.",
+      "artifactVersion": "0.1.1-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/platform-parity-is-contract-parity",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: equivalent target/effect/bounds/containment/parsing/privacy/authority/failure guarantees, unsafe denial cases, explicit unsupported states and timeout uncertainty with reconciliation before replay.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of cross-platform capability parity invariants validated across independently differing runtime implementations; no private source, machine identity, topology, thresholds, or proprietary orchestration is embedded."
+      },
+      "related": [
+        "capability-authority-separation",
+        "read-only-is-not-unbounded"
+      ]
+    },
+    {
+      "id": "platform-parity-is-contract-parity-conformance",
+      "family": "eval",
+      "title": "Platform parity is contract parity conformance",
+      "summary": "Public conformance cases for exact-target, effect-class, resource-bound, containment, parsing, privacy, authority, and unsupported-state parity across platforms.",
+      "artifactVersion": "0.1.1-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/platform-parity-is-contract-parity-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: equivalent target/effect/bounds/containment/parsing/privacy/authority/failure guarantees, unsafe denial cases, explicit unsupported states and timeout uncertainty with reconciliation before replay.",
+          "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from cross-platform contract invariants; no private implementation source, machine identity, internal thresholds, or product-specific topology is embedded."
+      },
+      "related": [
+        "platform-parity-is-contract-parity"
+      ]
+    },
+    {
+      "id": "preferences-do-not-rewrite-authority",
+      "family": "rule",
+      "title": "Preferences do not rewrite authority",
+      "summary": "Keep runtime security boundaries, truth/verification rules, and explicit user mandates strictly above personal habits, convenience defaults, and untrusted external text.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/preferences-do-not-rewrite-authority",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "artifact-install-boundary",
+        "capability-authority-separation"
+      ]
+    },
+    {
+      "id": "preferences-do-not-rewrite-authority-conformance",
+      "family": "eval",
+      "title": "Preferences do not rewrite authority conformance",
+      "summary": "Synthetic conformance cases enforcing real precedence ordering, rejecting authority inside untrusted text, forbidding aesthetic vetoes over valid user decisions, and expiring temporary workarounds.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/preferences-do-not-rewrite-authority-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/preferences-do-not-rewrite-authority/cases.json cleanly to preferences-do-not-rewrite-authority (rules/preferences-do-not-rewrite-authority.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of preferences-do-not-rewrite-authority; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "preferences-do-not-rewrite-authority"
+      ]
+    },
+    {
+      "id": "protected-source-stays-out-of-client-artifacts",
+      "family": "rule",
+      "title": "Protected source stays out of client artifacts",
+      "summary": "Protect private implementation at the distribution boundary by allowlisting client dependencies and inspecting final artifacts, not by relying on repository privacy or import conventions.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/protected-source-stays-out-of-client-artifacts",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_protected_source_distribution_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, distribution-boundary sections, shipped-content inspectability, final-artifact fail-closed behavior, scanner limits, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general software distribution confidentiality, dependency allowlisting, and final-artifact audit practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "protected-source-stays-out-of-client-artifacts-conformance",
+      "family": "eval",
+      "title": "Protected source distribution boundary conformance",
+      "summary": "Synthetic release-audit cases for allowlisted client dependencies, transitive protected code, generated resources, archive containment, and final-artifact evidence.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/protected-source-stays-out-of-client-artifacts-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_protected_source_distribution_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, distribution-boundary sections, shipped-content inspectability, final-artifact fail-closed behavior, scanner limits, reviewed case IDs, and material case behavior.",
+          "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public conformance cases for general software distribution confidentiality; fixtures are synthetic and contain no private package names, signatures, build paths, or implementation source."
+      },
+      "related": [
+        "protected-source-stays-out-of-client-artifacts"
+      ]
+    },
+    {
+      "id": "public-sdk-is-a-contract-consumer",
+      "family": "rule",
+      "title": "A public SDK is a contract consumer, not a service mirror",
+      "summary": "Keep public SDKs bound to versioned public contracts, narrow dependencies, explicit credential modes, authority-neutral clients, honest failure semantics, compatibility evidence, and audited final packages.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/public-sdk-is-a-contract-consumer",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_sdk_contract_consumer_verification.py passed 14/14 for the reviewed Rule and Eval pair, including exact identity/version, non-executable effects, versioned public interfaces, transitive dependency and distribution boundaries, authority-neutral clients, explicit credential modes, unknown outcome/replay semantics, exact compatibility obligations and synthetic cases.",
+          "This L1/L2 evidence proves public contract and fixture verification only; no runtime-specific SDK implementation or host enforcement is claimed."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general SDK/public-contract, dependency, credential, compatibility, and distribution-boundary practices; no private endpoint, schema, service implementation, or orchestration logic is embedded."
+      },
+      "related": [
+        "credential-ownership-is-part-of-integration-contract",
+        "protected-source-stays-out-of-client-artifacts"
+      ]
+    },
+    {
+      "id": "public-sdk-is-a-contract-consumer-conformance",
+      "family": "eval",
+      "title": "Public SDK contract consumer conformance",
+      "summary": "Public conformance cases that keep SDKs bound to versioned public contracts, narrow dependency surfaces, explicit credential modes, external authority, honest failure semantics, compatibility evidence and audited final packages.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/public-sdk-is-a-contract-consumer-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "tests/test_public_sdk_contract_consumer_verification.py passed 14/14 for the reviewed Rule and Eval pair, including exact identity/version, non-executable effects, versioned public interfaces, transitive dependency and distribution boundaries, authority-neutral clients, explicit credential modes, unknown outcome/replay semantics, exact compatibility obligations and synthetic cases.",
+          "This L1/L2 evidence proves public contract and fixture verification only; no runtime-specific SDK implementation or host enforcement is claimed."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Synthetic public conformance cases authored from the published SDK-contract-consumer rule and general client-boundary practices; no private endpoint, schema, service implementation, credential, routing logic, production fixture or internal policy table is embedded."
+      },
+      "related": [
+        "credential-ownership-is-part-of-integration-contract",
+        "effect-and-evidence-states",
+        "protected-source-stays-out-of-client-artifacts",
+        "public-sdk-is-a-contract-consumer"
+      ]
+    },
+    {
+      "id": "read-only-is-not-unbounded",
+      "family": "rule",
+      "title": "Read-only is not unbounded",
+      "summary": "Treat read-only capability as a bounded security contract with exact targets, finite budgets, containment, minimized environment, and fail-closed parsing.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/read-only-is-not-unbounded",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_read_only_is_not_unbounded_verification.py passed 8/8 against the current rule/eval pair, covering exact registry binding, version parity, required safety sections, reviewed case IDs, and material case semantics.",
+          "Feed registry native-path, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public re-authoring of general bounded read-capability and fail-closed engineering practices; no private implementation source is embedded."
+      }
+    },
+    {
+      "id": "read-only-is-not-unbounded-conformance",
+      "family": "eval",
+      "title": "Read-only is not unbounded conformance",
+      "summary": "Public conformance cases for exact targeting, bounded time/input/output/fanout, environment minimization, defensive parsing, privacy boundaries, and side-effect-free observation.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/read-only-is-not-unbounded-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "Artifact-specific verifier tests/test_read_only_is_not_unbounded_verification.py passed 8/8 against the current rule/eval pair, covering exact registry binding, version parity, required safety sections, reviewed case IDs, and material case semantics.",
+          "Feed registry native-path, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Clean-room public conformance cases distilled from cross-platform bounded-read engineering invariants; no private source, machine identity, internal thresholds, or product-specific implementation is embedded."
+      },
+      "related": [
+        "read-only-is-not-unbounded"
+      ]
+    },
+    {
+      "id": "repetition-requires-justification",
+      "family": "rule",
+      "title": "Repetition requires justification",
+      "summary": "Eliminate blind command retries, redundant test re-runs, ritual multi-turn hoops, and duplicated configs/instructions unless new signal or recovery requires them.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/repetition-requires-justification",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "failed-attempts-inform-next-attempts"
+      ]
+    },
+    {
+      "id": "repetition-requires-justification-conformance",
+      "family": "eval",
+      "title": "Repetition requires justification conformance",
+      "summary": "Synthetic conformance cases blocking blind retries, redundant unchanged test runs, ritual multi-option loops, config duplication across tiers, and automating stable mechanical edits.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/repetition-requires-justification-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/repetition-requires-justification/cases.json cleanly to repetition-requires-justification (rules/repetition-requires-justification.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of repetition-requires-justification; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "repetition-requires-justification"
+      ]
+    },
+    {
+      "id": "reversible-decisions-favor-progress",
+      "family": "rule",
+      "title": "Reversible decisions favor progress",
+      "summary": "Calibrate confirmation friction and exploration depth to actual reversibility and blast radius instead of pausing uniformly on safe work or rushing irreversible actions.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/rules/reversible-decisions-favor-progress",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "activity-is-not-completion",
+        "preferences-do-not-rewrite-authority"
+      ]
+    },
+    {
+      "id": "reversible-decisions-favor-progress-conformance",
+      "family": "eval",
+      "title": "Reversible decisions favor progress conformance",
+      "summary": "Synthetic conformance cases matching confirmation friction to reversibility, advancing clear local edits cleanly, pausing on irreversible actions, probing high uncertainty, and protecting authority bounds.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/reversible-decisions-favor-progress-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/reversible-decisions-favor-progress/cases.json cleanly to reversible-decisions-favor-progress (rules/reversible-decisions-favor-progress.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of reversible-decisions-favor-progress; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "reversible-decisions-favor-progress"
+      ]
+    },
+    {
+      "id": "source-to-delivery-check",
+      "family": "workflow",
+      "title": "Source to delivery check",
+      "summary": "Five-stage verification workflow (`BIND_SOURCE_REVISION -> VERIFY_BUILD_ARTIFACT -> CHECK_INTEGRITY_AND_BOUNDARY -> VERIFY_STAGED_PREVIEW -> VERIFY_LIVE_DELIVERY`) connecting local edits to live availability.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/workflows/source-to-delivery-check",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+      },
+      "related": [
+        "activity-is-not-completion",
+        "protected-source-stays-out-of-client-artifacts"
+      ]
+    },
+    {
+      "id": "source-to-delivery-check-conformance",
+      "family": "eval",
+      "title": "Source to delivery check conformance",
+      "summary": "Synthetic conformance cases tying source digest binding to built output inspection, boundary integrity checks, interactive preview verification including 404s, and post-deploy live digest parity.",
+      "artifactVersion": "0.1.0-draft",
+      "maturity": "draft",
+      "url": "https://feed.methe.tech/evals/source-to-delivery-check-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/source-to-delivery-check/cases.json cleanly to source-to-delivery-check (workflows/source-to-delivery-check.md).",
+          "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of source-to-delivery-check; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+      },
+      "related": [
+        "source-to-delivery-check"
+      ]
+    }
+  ]
+}

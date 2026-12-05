@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bounded-local-command-execution",
+  "family": "policy",
+  "title": "Bounded local command execution",
+  "summary": "A narrow local process boundary using explicit argv, scoped working directories, resource bounds, fail-closed validation, and observable process evidence.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "policies/bounded-local-command-execution.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: explicit literal argv, contained working directory, one total execution deadline and remaining helper budget, bounded outputs, minimal environment, privacy, no mutation disguised as read, unknown/malformed outcomes and platform contract equivalence.",
+      "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+    ]
+  },
+  "releaseEligible": true
+}

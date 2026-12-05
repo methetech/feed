@@ -1,0 +1,5 @@
+interface:
+  display_name: GDP Workspace
+  short_description: Work in connected environments
+  default_prompt: Inspect my selected GDP workspace and explain the next safe development
+    step.

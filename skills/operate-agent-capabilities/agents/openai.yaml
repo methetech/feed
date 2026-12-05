@@ -1,0 +1,5 @@
+interface:
+  display_name: Operate Agent Capabilities
+  short_description: Compose authorized operations
+  default_prompt: Identify the available tools and propose the smallest authorized
+    workflow for this task.

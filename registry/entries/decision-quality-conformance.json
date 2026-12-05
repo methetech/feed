@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "decision-quality-conformance",
+  "family": "eval",
+  "title": "Decision quality conformance",
+  "summary": "Synthetic conformance cases verifying references-only Pack composition, non-widening read-only reviewer boundaries, selective loading constraints, DAG closure, and release-eligibility rules.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/decision-quality/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of decision-quality; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/decision-quality/cases.json cleanly to decision-quality (packs/decision-quality.json).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "decision-quality"
+  ]
+}

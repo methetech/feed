@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "git-diff-patcher",
+  "family": "skill",
+  "title": "GDP Workspace",
+  "summary": "Use the public Git Diff Patcher interface to inspect the selected workspace, propose reviewed patches, and verify actual local effects.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/git-diff-patcher/SKILL.md",
+  "disclosureClass": "PUBLIC-INTERFACE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original public-interface guidance authored from the published Me the Tech GDP Help Center product overview and repository tool reference, without private implementation material."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Native SKILL.md format validation only; provider-specific tool availability, permissions and runtime behavior are not claimed."
+    }
+  ],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "Live Codex text-only synthetic behavior observed: 9/9 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#git-diff-patcher. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "evidence-first-repo-work",
+    "operate-agent-capabilities",
+    "effect-and-evidence-states"
+  ]
+}

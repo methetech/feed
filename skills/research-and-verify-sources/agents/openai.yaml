@@ -1,0 +1,4 @@
+interface:
+  display_name: Research and Verify Sources
+  short_description: Anchor technical claims to versioned primary sources and limits
+  default_prompt: Verify this technical claim against primary documentation or code matched to the exact version and date, and report any remaining limits.

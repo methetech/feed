@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "reduce-repetitive-agent-work-conformance",
+  "family": "eval",
+  "title": "Reduce repetitive agent work conformance",
+  "summary": "Synthetic conformance cases for compiling stable mechanical repetition into deterministic scripts, eliminating micro-turn rituals, shadow-verifying automation, and retiring brittle rules.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/reduce-repetitive-agent-work/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of reduce-repetitive-agent-work; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 7 synthetic cases in evals/reduce-repetitive-agent-work/cases.json cleanly to reduce-repetitive-agent-work (skills/reduce-repetitive-agent-work/SKILL.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "reduce-repetitive-agent-work"
+  ]
+}

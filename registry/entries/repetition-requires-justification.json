@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "repetition-requires-justification",
+  "family": "rule",
+  "title": "Repetition requires justification",
+  "summary": "Eliminate blind command retries, redundant test re-runs, ritual multi-turn hoops, and duplicated configs/instructions unless new signal or recovery requires them.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "rules/repetition-requires-justification.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "reduce-repetitive-agent-work",
+    "failed-attempts-inform-next-attempts",
+    "author-portable-agent-artifacts"
+  ]
+}

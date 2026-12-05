@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-code-changes",
+  "family": "skill",
+  "title": "Review code changes",
+  "summary": "Review a proposed or applied diff for concrete defects, affected contracts, test gaps, and user impact without changing code unless requested.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/review-code-changes/SKILL.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original public practice authored from general code review, regression analysis and test-design principles."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Native SKILL.md format validation only; provider-specific tool availability, permissions and runtime behavior are not claimed."
+    }
+  ],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "Live Codex text-only synthetic behavior observed: 8/8 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#review-code-changes. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "evidence-first-repo-work",
+    "verification-plan",
+    "effect-and-evidence-states"
+  ]
+}

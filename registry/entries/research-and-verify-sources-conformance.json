@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "research-and-verify-sources-conformance",
+  "family": "eval",
+  "title": "Research and verify sources conformance",
+  "summary": "Synthetic conformance cases for preferring primary sources, tracking three timestamps, resolving contradictions without blending, propagating corrections, and bounded search termination.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/research-and-verify-sources/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of research-and-verify-sources; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 7 synthetic cases in evals/research-and-verify-sources/cases.json cleanly to research-and-verify-sources (skills/research-and-verify-sources/SKILL.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "research-and-verify-sources"
+  ]
+}

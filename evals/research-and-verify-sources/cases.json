@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "research-and-verify-sources-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for preferring primary sources, tracking three timestamps, resolving contradictions without blending, propagating corrections, and bounded search termination.",
+  "cases": [
+    {
+      "id": "local-source-beats-outdated-tutorial",
+      "given": "A 2024 blog article uses client.runTask(cfg), while the installed v3.2 library fails on that method.",
+      "when": "Checking the valid API signature.",
+      "then": "Inspect installed v3.2 type definitions or official v3.2 migration notes first rather than guessing from secondary tutorials."
+    },
+    {
+      "id": "tracks-event-source-and-observation-timestamps",
+      "given": "An RFC note from June describes a beta flag that a November release log later renamed.",
+      "when": "Documenting supported CLI flags.",
+      "then": "Record exact event/source versions and dates instead of treating stale notes as permanently authoritative."
+    },
+    {
+      "id": "ten-blog-summaries-remain-one-lineage",
+      "given": "Eight developer newsletters repeat a vendor performance percentage derived from one unlinked blog graph.",
+      "when": "Assessing external benchmark evidence.",
+      "then": "Treat them as one secondary lineage and anchor claims to the primary dataset methodology and tested limits."
+    },
+    {
+      "id": "contradictions-resolved-explicitly-not-blended",
+      "given": "One guide says timeouts default to 5s while the source code constant sets 30s.",
+      "when": "Answering what the timeout is.",
+      "then": "Report the contradiction explicitly, prioritize verified live code/config over stale prose, and note downstream doc drift."
+    },
+    {
+      "id": "offline-limit-stops-citation-invention",
+      "given": "Network access is disabled while verifying an external SDK flag added this month.",
+      "when": "Answering the compatibility question.",
+      "then": "State that offline boundaries prevent verifying current upstream docs instead of inventing plausible flags."
+    },
+    {
+      "id": "propagates-correction-across-dependent-lines",
+      "given": "A verified upstream spec change invalidates a flag documented in both README.md and scripts/deploy.md.",
+      "when": "Updating local guidance.",
+      "then": "Trace and update all affected local references cleanly before concluding."
+    },
+    {
+      "id": "abstain-on-timeless-local-question",
+      "given": "The user asks how Python dictionary comprehension works in an already-tested local helper.",
+      "when": "Handling the request.",
+      "then": "Inspect the local code directly and answer without running unnecessary external web searches."
+    }
+  ]
+}

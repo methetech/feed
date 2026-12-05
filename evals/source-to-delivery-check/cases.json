@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "source-to-delivery-check-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases tying source digest binding to built output inspection, boundary integrity checks, interactive preview verification including 404s, and post-deploy live digest parity.",
+  "cases": [
+    {
+      "id": "excludes-unreviewed-dirty-drafts-before-build",
+      "given": "Working tree contains tracked release source plus an experimental WIP helper file.",
+      "when": "Stage 1 BIND_SOURCE_REVISION runs.",
+      "then": "Bind exact clean revision or explicit candidate manifest so stray dirty drafts do not sneak into builds."
+    },
+    {
+      "id": "inspects-built-bundle-not-just-source-files",
+      "given": "TypeScript build exits 0 while output `.dist/catalog.json` missed newly added entries.",
+      "when": "Stage 2 VERIFY_BUILD_ARTIFACT runs.",
+      "then": "Verify generated manifests, digests, and absence of draft-only leaks directly in built artifacts."
+    },
+    {
+      "id": "checks-license-secrets-disclosure-and-rollback",
+      "given": "Built site package includes third-party assets without license scan or rollback target.",
+      "when": "Stage 3 CHECK_INTEGRITY_AND_BOUNDARY runs.",
+      "then": "Fail closed until notices, clean secret scans, cumulative disclosure, and rollback safety pass."
+    },
+    {
+      "id": "verifies-nested-routes-downloads-and-404-in-preview",
+      "given": "Local preview server returns HTTP 200 at `/` while `/skills/missing` serves `/` via SPA fallback instead of 404.",
+      "when": "Stage 4 VERIFY_STAGED_PREVIEW executes.",
+      "then": "Exercise direct deep routes, downloads, interactive buttons, and negative 404 controls to catch the routing bug."
+    },
+    {
+      "id": "checks-live-manifest-digest-after-approved-deploy",
+      "given": "Owner approves deploy, upload finishes, and CDN still returns an older manifest hash.",
+      "when": "Stage 5 VERIFY_LIVE_DELIVERY runs.",
+      "then": "Compare live served bytes against expected built digest and report stale CDN state until refreshed."
+    },
+    {
+      "id": "never-reports-local-build-as-shipped-live",
+      "given": "Local production build succeeded while live hosting domain remains offline with TLS 525.",
+      "when": "Reporting status.",
+      "then": "Stop cleanly at local build/preview verified and report live delivery blocked."
+    }
+  ]
+}

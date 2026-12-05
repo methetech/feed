@@ -1,0 +1,4 @@
+interface:
+  display_name: Coordinate Independent Work
+  short_description: Partition parallel work, prevent write races, and verify integration
+  default_prompt: Split only genuinely independent slices with disjoint write scopes, keep reviews blinded to producer bias, and verify the merged result.

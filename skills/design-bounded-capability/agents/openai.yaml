@@ -1,0 +1,4 @@
+interface:
+  display_name: Design a Bounded Capability
+  short_description: Define explicit target, authority, effect, and conformance boundaries
+  default_prompt: Design or review this agent capability contract with explicit target identity, authority layers, bounds, receipts, and conformance cases before implementation.

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "isolated-experiment-promotion-conformance",
+  "family": "eval",
+  "title": "Isolated experiment promotion conformance",
+  "summary": "Synthetic checks for falsifiable hypotheses, isolated synthetic state, dependency-direction review, explicit promotion decisions and reversible adoption.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/isolated-experiment-promotion/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public isolated-experiment workflow and general experiment/promotion safety invariants; no private production architecture, credentials, runtime topology or proprietary implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_isolated_experiment_promotion_verification.py passed 11/11 against the current Workflow/Eval pair, covering exact registry binding, version parity, required relations, non-executable effect declarations, all eight workflow stages, isolation/synthetic-state boundaries, explicit promotion vocabulary, reversibility, completion semantics, reviewed case IDs, and material case behavior.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "isolated-experiment-promotion",
+    "one-canonical-runtime-owner-conformance",
+    "protected-source-stays-out-of-client-artifacts-conformance"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evaluation-output-isolation",
+  "family": "policy",
+  "title": "Evaluation output isolation",
+  "summary": "Reference isolation policy keeping Skill and agent evaluations strictly inside disposable synthetic workspaces with zero real credentials, default-denied egress, bounded ignored output logs, and fail-closed blocking.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "policies/evaluation-output-isolation.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative policy to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "local-evaluation",
+    "model-context-secret-boundary",
+    "evaluate-agent-guidance"
+  ]
+}

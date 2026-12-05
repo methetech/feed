@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "capability-authority-separation",
+  "family": "policy",
+  "title": "Capability and authority separation",
+  "summary": "Keep capability discovery, authentication, request validity, authority, execution, and verification as distinct system states.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "policies/capability-authority-separation.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general agent safety and authorization practices; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_capability_authority_separation_verification.py binds the exact policy version to its authority layers, request bounds and reviewed denial/replay/unknown obligations.",
+      "evals/capability-authority-separation/cases.json exercises visibility, authentication, target binding, freshness, expiry, replay, local policy, downstream authority, unknown outcome and postcondition verification semantics.",
+      "scripts/check_eval_integrity.py validates the paired conformance fixture identity, structure, uniqueness and registry binding."
+    ]
+  },
+  "releaseEligible": true
+}

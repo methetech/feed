@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "feed.pack/0.1-draft",
+  "id": "reliable-agent-work",
+  "family": "pack",
+  "title": "Reliable agent work",
+  "purpose": "Compose the core Feed Skills, rules, prompts, and workflows for scoping work cleanly, reasoning from evidence, operating tools efficiently, diagnosing failures, and verifying real outcomes.",
+  "composition": {
+    "mode": "references-only",
+    "preserveMemberSemantics": true,
+    "preserveMemberLicenses": true,
+    "expandMemberAuthority": false
+  },
+  "members": [
+    {
+      "id": "scope-and-prioritize-work",
+      "role": "scoping-procedure"
+    },
+    {
+      "id": "reason-from-evidence",
+      "role": "epistemic-procedure"
+    },
+    {
+      "id": "evidence-first-repo-work",
+      "role": "repository-change-procedure"
+    },
+    {
+      "id": "diagnose-and-verify-failures",
+      "role": "debugging-procedure"
+    },
+    {
+      "id": "reduce-repetitive-agent-work",
+      "role": "efficiency-procedure"
+    },
+    {
+      "id": "claims-require-evidence",
+      "role": "evidence-rule"
+    },
+    {
+      "id": "activity-is-not-completion",
+      "role": "completion-rule"
+    },
+    {
+      "id": "reversible-decisions-favor-progress",
+      "role": "reversibility-rule"
+    },
+    {
+      "id": "define-acceptance-criteria",
+      "role": "acceptance-prompt"
+    },
+    {
+      "id": "verification-plan",
+      "role": "verification-prompt"
+    },
+    {
+      "id": "hypothesis-to-evidence",
+      "role": "diagnostic-workflow"
+    },
+    {
+      "id": "source-to-delivery-check",
+      "role": "delivery-workflow"
+    }
+  ],
+  "useOrder": [
+    "scope-and-prioritize-work",
+    "define-acceptance-criteria",
+    "reason-from-evidence",
+    "evidence-first-repo-work",
+    "diagnose-and-verify-failures",
+    "hypothesis-to-evidence",
+    "reduce-repetitive-agent-work",
+    "verification-plan",
+    "source-to-delivery-check",
+    "claims-require-evidence",
+    "activity-is-not-completion",
+    "reversible-decisions-favor-progress"
+  ],
+  "constraints": [
+    "Every member keeps its independent native format, family semantics, and MIT notice.",
+    "Composing these artifacts grants no filesystem, network, execution, or publication authority.",
+    "Load only the members relevant to the current task rather than injecting the entire Pack unconditionally.",
+    "Any non-released, deprecated, or unverified member blocks full Pack release eligibility."
+  ]
+}

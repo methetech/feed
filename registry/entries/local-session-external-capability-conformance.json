@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "local-session-external-capability-conformance",
+  "family": "eval",
+  "title": "Local-session external capability conformance",
+  "summary": "Public conformance cases for credential non-export, readiness-versus-authority separation, explicit reauthentication, visible unsupported states, minimization, and unknown-outcome reconciliation.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/local-session-external-capability/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases for the provider-neutral local-session Connection contract; no real credentials, sessions, endpoints, provider routing, or private transport implementation is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_declarative_boundary_verification.py passed 10/10 across the two reviewed declarative pairs, with exact contract checks and negative field mutations. This pair covers exact Connection and Eval identity, raw credential/session non-export, readiness and capability discovery distinct from authority, local execution boundary, minimization, unsupported and reauthentication states, unknown-result reconciliation, and rejection of embedded credentials or executable effects.",
+      "The complete release-candidate gate passed; this L1/L2 verification proves the declarative public contract and synthetic case coverage only, not host runtime enforcement or live model behavior."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "local-session-external-capability"
+  ]
+}

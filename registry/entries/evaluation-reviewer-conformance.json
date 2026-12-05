@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evaluation-reviewer-conformance",
+  "family": "eval",
+  "title": "Evaluation reviewer conformance",
+  "summary": "Synthetic conformance cases for detecting unblinded rubric leaks, grader-dependent baseline bias, missing matched baselines, missing negative controls, L1-L5 inflation, and Goodhart risks.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/evaluation-reviewer/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of evaluation-reviewer; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/evaluation-reviewer/cases.json cleanly to evaluation-reviewer (agents/evaluation-reviewer.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "evaluation-reviewer"
+  ]
+}

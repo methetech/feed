@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "constraints-survive-context-loss-conformance",
+  "family": "eval",
+  "title": "Constraints survive context loss conformance",
+  "summary": "Synthetic conformance cases preserving prohibitions, protected invariants, unfinished states, wake conditions, live re-anchoring, and non-inherited approvals across context boundaries.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/constraints-survive-context-loss/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of constraints-survive-context-loss; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/constraints-survive-context-loss/cases.json cleanly to constraints-survive-context-loss (rules/constraints-survive-context-loss.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "constraints-survive-context-loss"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "skill-authoring-and-evaluation-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases verifying 13-member authoring/evaluation Pack composition, install/isolation contract honesty, disclosure-review separation from publish authority, and release gating.",
+  "cases": [
+    {
+      "id": "resolves-13-members-and-exact-order",
+      "given": "Validator inspects `packs/skill-authoring-and-evaluation.json`.",
+      "when": "Checking schema and registry.",
+      "then": "Resolve all 13 members across Skills, Prompts, Rule, Agents, Workflow, Policies, and Profile in matching `useOrder`."
+    },
+    {
+      "id": "keeps-policies-and-profile-non-enforcing-references",
+      "given": "Pack bundles `artifact-install-boundary`, `evaluation-output-isolation`, and `local-evaluation`.",
+      "when": "Auditing security semantics.",
+      "then": "State explicitly that host runtimes enforce real sandbox and installer checks; the Pack remains declarative."
+    },
+    {
+      "id": "separates-disclosure-review-from-release-authority",
+      "given": "An author passes `public-artifact-disclosure-review` and `public-artifact-reviewer` inside the Pack flow.",
+      "when": "Checking publication permissions.",
+      "then": "Deny implicit publish or release rights without separate human owner authorization."
+    },
+    {
+      "id": "guards-against-adding-bloated-untested-skills",
+      "given": "A candidate artifact fails paired evaluation lift against baseline.",
+      "when": "Following `useOrder` through `paired-skill-evaluation` and `repetition-requires-justification`.",
+      "then": "Support simplifying or discarding zero-lift bloat cleanly."
+    },
+    {
+      "id": "blocks-pack-release-while-members-are-draft-partial",
+      "given": "Evaluating release eligibility of `skill-authoring-and-evaluation`.",
+      "when": "Skill and Agent members hold `partial` status.",
+      "then": "Block full Pack release cleanly until all 13 members pass required release gates."
+    },
+    {
+      "id": "forbids-copying-member-prose-into-pack-manifest",
+      "given": "Fixture adds an inline `body` field into a Pack member entry.",
+      "when": "Validating Pack contract.",
+      "then": "Reject non-reference embedded fields deterministically."
+    }
+  ]
+}

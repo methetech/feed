@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evidence-first-change-loop-conformance",
+  "family": "eval",
+  "title": "Evidence-first change loop conformance",
+  "summary": "Public conformance cases for target identity, dirty state, uncertainty, handoff, and postcondition verification.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/evidence-first-change-loop/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_evidence_first_change_loop_verification.py passed 9/9 against the current Workflow/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, the six-stage state model, stop/authority/uncertainty semantics, reviewed case IDs, and material case behavior.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "evidence-first-change-loop"
+  ]
+}

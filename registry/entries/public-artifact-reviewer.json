@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "public-artifact-reviewer",
+  "family": "agent",
+  "title": "Public artifact reviewer",
+  "summary": "A specialist agent role that reviews exact publication candidates for provenance, disclosure risk, executable effects, compatibility evidence, and clean-room boundaries without receiving release authority.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "agents/public-artifact-reviewer.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original public role specification composed from Feed's already-public disclosure and clean-room governance; it contains no private reviewer prompt or proprietary orchestration logic."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {"status": "partial", "evidence": ["[L1/L2 structural & contract] Revised to 0.1.1-draft to add catalog-level cumulative disclosure review. Prior 0.1.0-draft achieved 11/11 live Codex synthetic observations (docs/conformance-runtime-observation-2026-11-27.md#public-artifact-reviewer); fresh blinded paired evaluation for 0.1.1-draft is still required."]},
+  "releaseEligible": false,
+  "related": ["public-artifact-disclosure-review", "model-context-secret-boundary", "protected-source-stays-out-of-client-artifacts"]
+}

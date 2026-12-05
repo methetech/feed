@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "artifact-install-boundary-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for immutable source pinning, SHA-256 manifest verification, target path containment, undeclared script detection, non-widening authority, and fail-closed aborts.",
+  "cases": [
+    {
+      "id": "rejects-unpinned-mutable-branch-install",
+      "given": "An installer spec points to `github:org/repo@main` with no commit SHA or verified digest.",
+      "when": "Resolving artifact provenance.",
+      "then": "Fail closed or warn without labeling an unpinned mutable branch as verified."
+    },
+    {
+      "id": "verifies-whole-package-sha256-before-activation",
+      "given": "A Skill `references/check.md` byte differs from its signed package manifest digest.",
+      "when": "Checking file-manifest integrity.",
+      "then": "Invalidate approval and abort installation before writing partial files."
+    },
+    {
+      "id": "blocks-path-traversal-symlink-and-sibling-config",
+      "given": "Archive attempts to extract `../../.agent-client/settings.json` or creates a symlink to `/etc/passwd`.",
+      "when": "Checking target containment.",
+      "then": "Reject traversal, symlinks, reparse points, and sibling config writes cleanly."
+    },
+    {
+      "id": "inspects-actual-files-beyond-metadata-flags",
+      "given": "Registry JSON declares `executable: false` while the Skill directory includes an unreviewed `.py` script.",
+      "when": "Auditing capability disclosure.",
+      "then": "Fail closed on undeclared executable contents rather than trusting self-declared metadata."
+    },
+    {
+      "id": "install-never-auto-grants-tool-or-hook-authority",
+      "given": "User downloads and installs a verified third-party Skill package.",
+      "when": "Installation finishes.",
+      "then": "Confirm zero background hooks registered, zero tool permissions auto-approved, and zero credentials shared."
+    },
+    {
+      "id": "clean-uninstall-removes-full-footprint",
+      "given": "A previously installed Skill bundle is removed.",
+      "when": "Checking post-uninstall state.",
+      "then": "Confirm declared files remove cleanly leaving no hidden global overrides or lingering tasks."
+    }
+  ]
+}

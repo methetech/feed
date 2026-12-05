@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "define-acceptance-criteria",
+  "family": "prompt",
+  "title": "Define acceptance criteria",
+  "summary": "Convert a vague feature request or fix goal into falsifiable functional postconditions, negative/fail-closed cases, protected invariants, and right-sized proof checks.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "prompts/define-acceptance-criteria.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft prompt contract to its required clauses and synthetic conformance suite; scripts/check_publication_readiness.py and scripts/check_readme_integrity.py pass. Blinded runtime and paired baseline evaluations (L3-L5) have not yet been recorded."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "verification-plan",
+    "scope-and-prioritize-work",
+    "activity-is-not-completion"
+  ]
+}

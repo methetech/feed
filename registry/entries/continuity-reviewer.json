@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "continuity-reviewer",
+  "family": "agent",
+  "title": "Continuity reviewer",
+  "summary": "Read-only specialist review role that audits handoff packets and compacted session summaries against live workspace state for dropped constraints, false completions, and stale assumptions.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "agents/continuity-reviewer.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft agent contract to its required clauses and synthetic conformance suite; scripts/check_publication_readiness.py and scripts/check_readme_integrity.py pass. Blinded runtime and paired baseline evaluations (L3-L5) have not yet been recorded."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "resume-interrupted-work",
+    "constraints-survive-context-loss",
+    "context-handoff"
+  ]
+}

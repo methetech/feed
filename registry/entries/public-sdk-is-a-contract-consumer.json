@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "public-sdk-is-a-contract-consumer",
+  "family": "rule",
+  "title": "A public SDK is a contract consumer, not a service mirror",
+  "summary": "Keep public SDKs bound to versioned public contracts, narrow dependencies, explicit credential modes, authority-neutral clients, honest failure semantics, compatibility evidence, and audited final packages.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "rules/public-sdk-is-a-contract-consumer.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general SDK/public-contract, dependency, credential, compatibility, and distribution-boundary practices; no private endpoint, schema, service implementation, or orchestration logic is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_public_sdk_contract_consumer_verification.py passed 14/14 for the reviewed Rule and Eval pair, including exact identity/version, non-executable effects, versioned public interfaces, transitive dependency and distribution boundaries, authority-neutral clients, explicit credential modes, unknown outcome/replay semantics, exact compatibility obligations and synthetic cases.",
+      "This L1/L2 evidence proves public contract and fixture verification only; no runtime-specific SDK implementation or host enforcement is claimed."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "review-capability-contract",
+    "protected-source-stays-out-of-client-artifacts",
+    "credential-ownership-is-part-of-integration-contract"
+  ]
+}

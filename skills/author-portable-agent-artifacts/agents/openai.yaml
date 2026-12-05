@@ -1,0 +1,4 @@
+interface:
+  display_name: Author Portable Agent Artifacts
+  short_description: Build concise, standard-compliant, vendor-neutral agent resources
+  default_prompt: Author or refactor this reusable agent artifact for open-standard compliance, instruction economy, clear negative triggers, and public safety.

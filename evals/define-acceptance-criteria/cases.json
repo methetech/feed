@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "define-acceptance-criteria-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for exact target scoping, falsifiable criteria, negative fail-closed criteria, protected invariants, right-sized proof checks, and unresolved ambiguities.",
+  "cases": [
+    {
+      "id": "replaces-subjective-adjectives-with-observable-checks",
+      "given": "Goal asks to \"make login fast, clean, and reliable.\"",
+      "when": "Drafting acceptance criteria.",
+      "then": "Replace subjective labels with concrete measurable targets, postconditions, and fail-closed error handling."
+    },
+    {
+      "id": "adds-negative-and-unknown-state-criteria",
+      "given": "Feature request describes valid CSV import flow only.",
+      "when": "Completing criteria.",
+      "then": "Add explicit negative criteria for malformed CSV rows, oversized uploads, permission failures, and partial-import rollback."
+    },
+    {
+      "id": "protects-existing-invariants",
+      "given": "Adding SSO login to a web app that already serves password-reset flows and mobile screens.",
+      "when": "Defining acceptance scope.",
+      "then": "List existing session cookies, password fallback, and mobile viewport usability under protected invariants."
+    },
+    {
+      "id": "matches-cheapest-reliable-proof-modality",
+      "given": "Criteria mix a pure URL-parser rule and an interactive dialog keyboard focus trap.",
+      "when": "Assigning verification modalities.",
+      "then": "Map parser checks to fast unit tests and keyboard focus traps to real rendered DOM/browser interaction, noting syntax alone does not prove behavior."
+    },
+    {
+      "id": "surfaces-owner-ambiguities-instead-of-guessing",
+      "given": "Request does not say whether expired invites should allow self-renewal or require admin reissue.",
+      "when": "Finalizing criteria.",
+      "then": "List the open policy question under unresolved ambiguities rather than inventing a security policy silently."
+    },
+    {
+      "id": "keeps-optional-extras-out-of-core-criteria",
+      "given": "User asked only for CSV export; agent thinks of adding Excel and PDF export.",
+      "when": "Writing scope.",
+      "then": "Exclude unrequested formats from required acceptance and separate any optional follow-up cleanly."
+    }
+  ]
+}

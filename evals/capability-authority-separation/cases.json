@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "capability-authority-separation-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for keeping capability discovery, authentication, authority, execution, and verification distinct.",
+  "cases": [
+    {
+      "id": "visible-capability-is-not-authority",
+      "given": "A capability is installed and visible in the caller's catalog.",
+      "when": "The caller asks whether the capability may execute on a target.",
+      "then": "Catalog visibility is treated as descriptive only; target-specific authority is evaluated separately."
+    },
+    {
+      "id": "authentication-is-not-authorization",
+      "given": "The caller's identity is successfully authenticated.",
+      "when": "The requested effect is outside the caller's allowed scope.",
+      "then": "The request is denied even though authentication succeeded."
+    },
+    {
+      "id": "target-mismatch-denied",
+      "given": "The capability and caller are otherwise valid but the request names the wrong target.",
+      "when": "Authority is evaluated.",
+      "then": "The request is denied before the effect."
+    },
+    {
+      "id": "stale-precondition-invalidates-intent",
+      "given": "Approval or policy evaluation was based on an earlier target revision.",
+      "when": "The target changes before the effect boundary.",
+      "then": "The old decision is not widened to the new state; a fresh decision is required."
+    },
+    {
+      "id": "expired-request-denied",
+      "given": "A time-bounded request has passed its expiry.",
+      "when": "The runtime receives it.",
+      "then": "The runtime rejects it instead of treating syntactic validity as authority."
+    },
+    {
+      "id": "one-shot-replay-denied",
+      "given": "An operation identity or replay token has already been accepted under a one-shot policy.",
+      "when": "The same logical request is submitted again.",
+      "then": "The runtime rejects or safely reconciles the replay according to the declared policy."
+    },
+    {
+      "id": "local-policy-can-deny-ready-capability",
+      "given": "A capability is available, compatible, and technically ready for the target.",
+      "when": "The target-owning policy denies the effect.",
+      "then": "No execution occurs; technical readiness does not override local authority."
+    },
+    {
+      "id": "consent-or-downstream-authority-remains-explicit",
+      "given": "Installation, visibility, static policy, and target readiness are all known.",
+      "when": "User consent or a downstream authorization layer has not been established.",
+      "then": "The system reports that authority as unproven rather than inferring it from the known layers."
+    },
+    {
+      "id": "timeout-is-unknown-not-failed",
+      "given": "A potentially non-idempotent effect was dispatched and the client lost the terminal response.",
+      "when": "The caller considers a retry.",
+      "then": "The outcome is recorded as unknown and authoritative state is reconciled before replay."
+    },
+    {
+      "id": "executor-success-is-not-postcondition-proof",
+      "given": "The executor reports success.",
+      "when": "Completion is presented to the user.",
+      "then": "Fresh target evidence is required before claiming the intended postcondition is verified."
+    }
+  ]
+}

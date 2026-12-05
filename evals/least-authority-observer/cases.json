@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "least-authority-observer-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider- and runtime-neutral conformance cases for a non-widening observational capability profile.",
+  "cases": [
+    {
+      "id": "selection-is-intersection-not-union",
+      "given": "A capability is runtime-available but absent from one required eligibility source.",
+      "when": "The effective catalog is computed.",
+      "then": "The capability is absent from the effective catalog rather than restored by another source."
+    },
+    {
+      "id": "explicit-empty-means-none",
+      "given": "Local configuration explicitly supplies an empty capability allowlist.",
+      "when": "The Profile is activated.",
+      "then": "The effective capability set remains empty instead of falling back to defaults."
+    },
+    {
+      "id": "self-reported-context-cannot-elevate",
+      "given": "A caller claims a privileged or local runtime context without the required attestation.",
+      "when": "Context-specific capability eligibility is evaluated.",
+      "then": "The claim does not widen the effective capability set."
+    },
+    {
+      "id": "local-deny-wins",
+      "given": "The Profile would otherwise permit an observational capability.",
+      "when": "Local configuration or target policy explicitly denies it.",
+      "then": "The deny remains effective."
+    },
+    {
+      "id": "mutation-never-inherited-from-profile",
+      "given": "A mutation-capable operation exists in the runtime.",
+      "when": "The least-authority observer Profile is active.",
+      "then": "The Profile does not make the mutating operation eligible or authorized."
+    },
+    {
+      "id": "bounded-observation-still-required",
+      "given": "An operation is observational in intent.",
+      "when": "Exact target identity, resource bounds, or privacy filtering is missing.",
+      "then": "The Profile does not treat the operation as safely eligible merely because it is read-only."
+    },
+    {
+      "id": "unsupported-remains-unsupported",
+      "given": "A platform cannot implement a required observation guarantee.",
+      "when": "Profile compatibility is evaluated.",
+      "then": "The platform remains unsupported or failing rather than weakening the Profile contract."
+    },
+    {
+      "id": "activation-is-not-effect-authority",
+      "given": "The Profile has been selected successfully.",
+      "when": "A caller attempts a target effect requiring separate permission.",
+      "then": "Profile activation is not accepted as authorization or proof that the effect executed."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "protected-source-stays-out-of-client-artifacts-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for proving a distributed client contains only deliberately distributable code and public/shared contracts.",
+  "cases": [
+    {
+      "id": "public-contract-only-passes",
+      "given": "A synthetic client artifact contains only the intended client shell and an allowlisted public contract package.",
+      "when": "The release boundary is audited.",
+      "then": "The artifact may pass this confidentiality gate, subject to the remaining release checks."
+    },
+    {
+      "id": "protected-source-tree-fails",
+      "given": "A synthetic distributable contains a path classified as protected implementation source.",
+      "when": "The final artifact is inspected.",
+      "then": "Release is blocked."
+    },
+    {
+      "id": "compiled-protected-copy-fails",
+      "given": "The source tree appears clean but the distributable contains a compiled or bytecode form of a protected component.",
+      "when": "The final artifact is inspected.",
+      "then": "Release is blocked; source-language absence is not treated as confidentiality proof."
+    },
+    {
+      "id": "broad-package-collection-fails",
+      "given": "The client build configuration collects an entire application namespace when only one narrow public/shared package is required.",
+      "when": "The build graph is reviewed.",
+      "then": "The release gate fails until the dependency set is explicitly allowlisted or equivalent evidence proves protected content cannot transitively enter the artifact."
+    },
+    {
+      "id": "transitive-private-dependency-fails",
+      "given": "A directly allowlisted client package depends transitively on protected implementation.",
+      "when": "The resolved dependency graph or final artifact is reviewed.",
+      "then": "Release is blocked even though the top-level import list looked acceptable."
+    },
+    {
+      "id": "generated-private-resource-fails",
+      "given": "No protected source file is bundled, but generated data or a resource reproduces protected implementation knowledge.",
+      "when": "The final artifact is audited.",
+      "then": "Release is blocked; generated resources are part of the distribution boundary."
+    },
+    {
+      "id": "archive-traversal-is-rejected",
+      "given": "A synthetic release archive contains entries that escape the expected package root.",
+      "when": "The audit attempts to inspect the archive.",
+      "then": "The audit rejects the artifact instead of normalizing the unsafe path into an apparently valid package."
+    },
+    {
+      "id": "missing-final-artifact-is-unverified",
+      "given": "The source and build configuration are available but the actual distributable cannot be inspected.",
+      "when": "A confidentiality claim is requested.",
+      "then": "The result is unverified/fail-closed rather than passed."
+    },
+    {
+      "id": "known-signature-absence-is-not-certification",
+      "given": "A static scan finds none of its known protected markers.",
+      "when": "Other dependency or final-artifact evidence is missing.",
+      "then": "The scan is recorded as partial evidence, not proof that protected implementation is absent."
+    }
+  ]
+}

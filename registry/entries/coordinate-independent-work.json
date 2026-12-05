@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "coordinate-independent-work",
+  "family": "skill",
+  "title": "Coordinate independent work",
+  "summary": "Split and merge parallel engineering or review work safely by sizing coordination overhead, preventing concurrent write collisions, blinding independent reviews, and verifying real completion before integration.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/coordinate-independent-work/SKILL.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public practice authored from general parallel engineering, concurrency safety, and independent review principles; no private orchestration architecture is embedded."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Format-compatible baseline (skills-ref 0.1.1) only; runtime installation, activation, and behavioral evaluation remain separate."
+    }
+  ],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft Skill to its core obligations and synthetic conformance suite; scripts/validate_skills_ref.py and scripts/check_skill_integrity.py validate native format and containment. Blinded runtime and paired baseline evaluation (L3-L5) have not yet been recorded."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "parallel-work-review",
+    "consensus-is-not-verification",
+    "composition-does-not-invent-authority",
+    "activity-is-not-completion"
+  ]
+}

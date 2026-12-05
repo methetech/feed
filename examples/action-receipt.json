@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "0.1-example",
+  "operationId": "op_example_001",
+  "target": {
+    "kind": "repository",
+    "id": "example-project"
+  },
+  "intent": {
+    "summary": "Apply one reviewed change to the documented target.",
+    "effectClass": "mutation"
+  },
+  "state": "verified",
+  "freshness": {
+    "observedVersion": "example-revision",
+    "stale": false
+  },
+  "timeline": [
+    {
+      "state": "requested",
+      "at": "2026-01-01T12:00:00Z"
+    },
+    {
+      "state": "accepted",
+      "at": "2026-01-01T12:00:01Z"
+    },
+    {
+      "state": "succeeded",
+      "at": "2026-01-01T12:00:03Z"
+    },
+    {
+      "state": "verified",
+      "at": "2026-01-01T12:00:04Z"
+    }
+  ],
+  "evidence": [
+    {
+      "kind": "postcondition",
+      "summary": "Fresh target state matches the intended result."
+    }
+  ],
+  "notes": [
+    "Illustrative public example only.",
+    "Capability availability and user authority are intentionally not inferred from this receipt."
+  ]
+}

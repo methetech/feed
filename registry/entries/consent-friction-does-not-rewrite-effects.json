@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "consent-friction-does-not-rewrite-effects",
+  "family": "rule",
+  "title": "Consent friction does not rewrite effects",
+  "summary": "Keep factual effect, destructiveness, openness, idempotency, and replay semantics stable while approval and confirmation policy varies independently.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "rules/consent-friction-does-not-rewrite-effects.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general effect-metadata and consent-policy separation practices; no private approval table, product tier, risk score, execution-policy mapping, topology, or implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_consent_friction_verification.py passed 12/12 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, mode-invariant behavioral effect metadata, truthful consent/effect separation, replay safety independent of prompt frequency, target-authority separation, consent binding to reviewed preconditions, fail-closed preview/runtime drift, and the exact reviewed conformance case set.",
+      "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "capability-authority-separation",
+    "effect-and-evidence-states",
+    "design-bounded-capability"
+  ]
+}

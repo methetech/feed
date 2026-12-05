@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "scope-and-prioritize-work",
+  "family": "skill",
+  "title": "Scope and prioritize work",
+  "summary": "Right-size engineering work to the user's real goal by calibrating exploration, verification, and reversibility while preventing scope creep, ritual busywork, and sunk-cost drift.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/scope-and-prioritize-work/SKILL.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public practice authored from general software scoping, adaptive effort calibration, and reversibility principles; no private implementation source is embedded."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Format-compatible baseline (skills-ref 0.1.1) only; runtime installation, activation, and behavioral evaluation remain separate."
+    }
+  ],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft Skill to its core obligations and synthetic conformance suite; scripts/validate_skills_ref.py and scripts/check_skill_integrity.py validate native format and containment. Blinded runtime and paired baseline evaluation (L3-L5) have not yet been recorded."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "reversible-decisions-favor-progress",
+    "preferences-do-not-rewrite-authority",
+    "frame-decision",
+    "define-acceptance-criteria"
+  ]
+}

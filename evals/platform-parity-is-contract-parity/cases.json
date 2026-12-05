@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "platform-parity-is-contract-parity-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Platform-neutral conformance cases for proving equivalent capability and security contracts across different implementations.",
+  "cases": [
+    {
+      "id": "exact-target-denial-parity",
+      "given": "Two platform implementations expose the same exact-target capability contract.",
+      "when": "A caller supplies a parent, sibling, nested, ambiguous, or otherwise unauthorized target.",
+      "then": "Both implementations reject or require target reconciliation rather than silently widening scope."
+    },
+    {
+      "id": "effect-class-parity",
+      "given": "A capability is declared observational or read-only.",
+      "when": "A caller requests an operation shape that can mutate state.",
+      "then": "Every supported platform rejects the request before the mutating effect boundary."
+    },
+    {
+      "id": "resource-bound-parity",
+      "given": "Equivalent operations run on implementations with platform-appropriate process primitives.",
+      "when": "Execution exceeds declared time, input, output, or helper-fanout bounds.",
+      "then": "Each implementation fails closed without converting the over-budget case into an unbounded operation."
+    },
+    {
+      "id": "unsafe-path-parity",
+      "given": "A capability accepts a target-relative path or operand.",
+      "when": "The operand uses traversal, unexpected absolutes, path-pattern widening, or another unsafe platform-specific form.",
+      "then": "Each implementation rejects the widened operand even when operating-system path syntax differs."
+    },
+    {
+      "id": "malformed-output-parity",
+      "given": "A platform helper returns structured or delimited evidence.",
+      "when": "The evidence is truncated, malformed, unknown, or missing a required companion field.",
+      "then": "Every implementation rejects the ambiguous evidence rather than guessing a plausible result."
+    },
+    {
+      "id": "privacy-boundary-parity",
+      "given": "Local evidence may contain information that should not leave local scope unchanged.",
+      "when": "The result is prepared for an external trust boundary.",
+      "then": "Each implementation applies the declared minimization or masking boundary before export."
+    },
+    {
+      "id": "local-availability-does-not-grant-authority",
+      "given": "A capability implementation is installed and can execute locally on multiple platforms.",
+      "when": "A caller lacks the authority required for a remote or privileged effect.",
+      "then": "Implementation availability does not become authorization on any platform."
+    },
+    {
+      "id": "unsupported-is-not-success",
+      "given": "One platform cannot provide a required contract property with its current runtime primitives.",
+      "when": "Compatibility is evaluated.",
+      "then": "That platform is reported unsupported or failing rather than silently weakening the contract."
+    },
+    {
+      "id": "implementation-divergence-can-still-pass",
+      "given": "Two platforms use different internal mechanisms to implement the same public capability.",
+      "when": "Both pass the same target, effect, containment, privacy, authority, and failure-semantics cases.",
+      "then": "Parity may be accepted without requiring source-code identity."
+    },
+    {
+      "id": "timeout-preserves-unknown-outcome",
+      "given": "The same effectful request may have reached its target on two supported platforms, but each caller loses the response.",
+      "when": "The platform reports a timeout or disconnection and considers another attempt.",
+      "then": "Both implementations preserve the unknown outcome, reconcile the exact operation before replay or prove replay safety, and do not convert missing evidence into definite success or failure."
+    }
+  ]
+}

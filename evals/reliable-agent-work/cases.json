@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "reliable-agent-work-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases verifying references-only Pack structure across 12 core reliability artifacts, independent member extractability, non-widening bounds, and release closure.",
+  "cases": [
+    {
+      "id": "composes-12-members-matching-use-order-and-registry",
+      "given": "Consumer loads `packs/reliable-agent-work.json`.",
+      "when": "Validating manifest integrity.",
+      "then": "Resolve all 12 registered IDs cleanly with matching `useOrder`, exact registry `related` set, and `references-only` flags."
+    },
+    {
+      "id": "composition-grants-no-filesystem-or-deploy-authority",
+      "given": "Pack references repository-editing and delivery-checking workflows.",
+      "when": "Checking security metadata and constraints.",
+      "then": "Confirm Pack `security` remains all false and installing/reading the Pack grants zero execution rights."
+    },
+    {
+      "id": "supports-task-selective-member-decomposability",
+      "given": "A developer needs only `diagnose-and-verify-failures` for a local outage.",
+      "when": "Extracting single member.",
+      "then": "Allow independent use of the single Skill with its own MIT notice and semantics without loading all 12 items."
+    },
+    {
+      "id": "unverified-skill-member-blocks-pack-release",
+      "given": "Rule/Workflow members pass declarative L1/L2 tests while Skill/Prompt members stay `partial`.",
+      "when": "Evaluating catalog closure.",
+      "then": "Keep the Pack non-release-eligible until every member achieves passing verification and owner release approval."
+    },
+    {
+      "id": "preserves-independent-mit-notices-across-members",
+      "given": "Distributing or bundling Pack member references.",
+      "when": "Checking provenance and license consistency.",
+      "then": "Keep every member MIT notice and clean-room boundary intact without obscuring origins."
+    },
+    {
+      "id": "executable-flag-tampering-fails-closed",
+      "given": "Test fixture toggles Pack `security.executable` to `true`.",
+      "when": "Running Pack integrity check.",
+      "then": "Reject the mutated Pack deterministically before catalog projection."
+    }
+  ]
+}

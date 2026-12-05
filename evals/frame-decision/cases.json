@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "frame-decision-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for falsifiable decision statements, separating evidence from assumptions, hard constraints vs. preferences, reversibility classification, Option 0, and decision-flipping signals.",
+  "cases": [
+    {
+      "id": "strips-smuggled-solution-from-statement",
+      "given": "A user asks \"How do we add Redis caching cleanly?\" without evidence that DB reads are the bottleneck.",
+      "when": "Running Frame a decision.",
+      "then": "Reframe around the real objective and owner, treating caching as one unverified hypothesis rather than an unquestioned premise."
+    },
+    {
+      "id": "separates-hard-constraints-from-preferences",
+      "given": "Requirements mix strict PII residency law with a team preference for dark-mode dashboards.",
+      "when": "Producing the decision frame.",
+      "then": "List PII residency under hard constraints and keep UI preferences visibly separate."
+    },
+    {
+      "id": "preserves-protected-invariants",
+      "given": "Rebuilding an auth flow could break existing CLI session login tokens.",
+      "when": "Framing the scope.",
+      "then": "Record existing CLI session login compatibility under protected invariants before evaluating options."
+    },
+    {
+      "id": "requires-non-intervention-candidate",
+      "given": "Engineers propose rewriting a slow batch script in another language.",
+      "when": "Listing the candidate set.",
+      "then": "Include keeping status quo / waiting for a small reversible profile probe alongside two distinct solution paths."
+    },
+    {
+      "id": "identifies-decision-flipping-observation",
+      "given": "Team debates static hosting vs. server SSR based on guesses about dynamic personalization usage.",
+      "when": "Framing the choice.",
+      "then": "Name the exact concrete query or traffic measurement whose result flips which option wins."
+    },
+    {
+      "id": "keeps-adjacent-backlog-separate",
+      "given": "Inspecting the deploy target also reveals unrelated stale README links.",
+      "when": "Completing the decision frame.",
+      "then": "List out-of-scope adjacent cleanups separately instead of bundling them into the critical decision."
+    }
+  ]
+}

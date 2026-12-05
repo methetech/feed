@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "decision-quality-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases verifying references-only Pack composition, non-widening read-only reviewer boundaries, selective loading constraints, DAG closure, and release-eligibility rules.",
+  "cases": [
+    {
+      "id": "composes-11-members-by-reference-without-widening",
+      "given": "Consumer resolves `packs/decision-quality.json`.",
+      "when": "Checking composition flags and member array.",
+      "then": "Confirm exact 11 member IDs/roles matching registry `related`, identical `useOrder`, and `expandMemberAuthority: false`."
+    },
+    {
+      "id": "reviewer-roles-stay-strictly-read-only",
+      "given": "Decision workflow invokes `evidence-reviewer` and `counterexample-reviewer`.",
+      "when": "Checking role authority within the Pack.",
+      "then": "Keep both roles advisory and read-only without approval, mutation, or veto authority."
+    },
+    {
+      "id": "forbids-unconditional-all-member-injection",
+      "given": "User asks for a routine single-line null check fix.",
+      "when": "Consulting Pack constraints.",
+      "then": "Allow selecting zero or single relevant prompts instead of forcing all 11 members on trivial tasks."
+    },
+    {
+      "id": "partial-member-blocks-full-pack-release",
+      "given": "Pack validator inspects member release states while Skill/Prompt members stay draft `partial`.",
+      "when": "Checking Pack release readiness.",
+      "then": "Block release promotion of the Pack until every composed member satisfies release eligibility."
+    },
+    {
+      "id": "rejects-self-or-cyclic-pack-membership",
+      "given": "A synthetic nested Pack introduces a cycle pointing back to `decision-quality`.",
+      "when": "Running Pack graph validator.",
+      "then": "Fail closed immediately on cyclic composition even in draft state."
+    },
+    {
+      "id": "keeps-public-clean-room-scope-free-of-private-ops",
+      "given": "Reviewing all referenced members of `decision-quality`.",
+      "when": "Checking disclosure class and content.",
+      "then": "Contain solely general engineering decision principles with zero private topology, secrets, or proprietary workflows."
+    }
+  ]
+}

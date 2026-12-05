@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "design-bounded-capability-conformance",
+  "family": "eval",
+  "title": "Bounded capability design conformance",
+  "summary": "Synthetic checks for public outcome boundaries, exact targeting, authority separation, bounded execution, privacy, receipts, replay safety, transport independence, denial fixtures and distributable implementation boundaries.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/design-bounded-capability/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public bounded-capability design Skill and general capability-security invariants; no private protocol implementation, production topology, routing heuristics, credentials or protected decision logic is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_design_bounded_capability_verification.py binds the exact 11-case obligation set to the bounded-capability Skill contract.",
+      "scripts/check_eval_integrity.py validates fixture identity, structure, uniqueness and registry binding.",
+      "evals/design-bounded-capability/cases.json includes explicit authority, replay, denial, privacy, unknown-outcome and distribution-boundary cases for the reviewed safety claims."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "design-bounded-capability",
+    "review-capability-contract-conformance",
+    "capability-authority-separation-conformance",
+    "read-only-is-not-unbounded-conformance",
+    "model-context-secret-boundary-conformance",
+    "protected-source-stays-out-of-client-artifacts-conformance"
+  ]
+}

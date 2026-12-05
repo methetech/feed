@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "claims-require-evidence-conformance",
+  "family": "eval",
+  "title": "Claims require evidence conformance",
+  "summary": "Synthetic conformance cases ensuring technical claims bind to exact revision/scope, keep stages separate, distinguish exit 0/HTTP 200 from semantic behavior, scope absences, and never fake passes.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/claims-require-evidence/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of claims-require-evidence; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/claims-require-evidence/cases.json cleanly to claims-require-evidence (rules/claims-require-evidence.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "claims-require-evidence"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bounded-capability-design-conformance",
+  "family": "eval",
+  "title": "Bounded capability Pack conformance",
+  "summary": "Synthetic checks for references-only Pack composition, member resolution, semantic and license preservation, non-widening authority, release eligibility, distribution review and decomposable public-safe composition.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/bounded-capability-design/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public references-only Pack contract and general composition/supply-chain invariants; no private implementation, credentials, production topology, hidden authority or operational logic is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_bounded_pack_verification.py passed 11/11 against the exact current Pack and Eval: references-only composition, native member resolution, exact relation and order, non-widening authority, semantics and license preservation, nested cycle rejection, blocked ineligible/deprecated/unsupported members, and fail-closed effectful distribution.",
+      "The shared Pack validator runs from both publication readiness and catalog generation; the complete staging gate passed. This verifies declarative composition, not behavior of an installing runtime or authorization to release."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "bounded-capability-design",
+    "design-bounded-capability",
+    "design-bounded-capability-conformance",
+    "review-capability-contract",
+    "review-capability-contract-conformance",
+    "capability-authority-separation-conformance",
+    "read-only-is-not-unbounded-conformance",
+    "platform-parity-is-contract-parity-conformance"
+  ]
+}

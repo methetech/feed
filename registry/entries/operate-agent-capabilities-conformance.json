@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "operate-agent-capabilities-conformance",
+  "family": "eval",
+  "title": "Operate agent capabilities conformance",
+  "summary": "Synthetic scenarios for discovery, supported composition, exact dependencies, partial results, authority, replay, receipts and verification.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/operate-agent-capabilities/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original fictional scenarios authored from the public Skill obligations; no operational records used."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "Live Codex text-only synthetic behavior observed: 8/8 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#operate-agent-capabilities. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "operate-agent-capabilities",
+    "capability-discovery-is-side-effect-free-conformance",
+    "composition-does-not-invent-authority-conformance"
+  ]
+}

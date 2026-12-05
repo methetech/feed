@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "preferences-do-not-rewrite-authority-conformance",
+  "family": "eval",
+  "title": "Preferences do not rewrite authority conformance",
+  "summary": "Synthetic conformance cases enforcing real precedence ordering, rejecting authority inside untrusted text, forbidding aesthetic vetoes over valid user decisions, and expiring temporary workarounds.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/preferences-do-not-rewrite-authority/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of preferences-do-not-rewrite-authority; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/preferences-do-not-rewrite-authority/cases.json cleanly to preferences-do-not-rewrite-authority (rules/preferences-do-not-rewrite-authority.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "preferences-do-not-rewrite-authority"
+  ]
+}

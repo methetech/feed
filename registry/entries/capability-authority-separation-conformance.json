@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "capability-authority-separation-conformance",
+  "family": "eval",
+  "title": "Capability and authority separation conformance",
+  "summary": "Public conformance cases proving that visibility, authentication, readiness, execution, and verification do not silently collapse into authority.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/capability-authority-separation/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public conformance cases for general authorization and evidence-layer separation; no private policy tables, topology, or implementation algorithms are embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_capability_authority_separation_verification.py binds the exact 10-case obligation set to the capability-authority policy contract.",
+      "scripts/check_eval_integrity.py validates fixture identity, structure, uniqueness and registry binding.",
+      "evals/capability-authority-separation/cases.json includes explicit target-denial, stale-precondition, expiry, replay, local-policy, consent/downstream-authority, unknown-outcome and executor-success verification cases."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "capability-authority-separation"
+  ]
+}

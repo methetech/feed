@@ -1,0 +1,4 @@
+interface:
+  display_name: Scope and Prioritize Work
+  short_description: Right-size effort to uncertainty, invariants, and reversibility
+  default_prompt: Audit the problem frame, protect existing invariants, separate out-of-scope items, and match effort to actual risk.

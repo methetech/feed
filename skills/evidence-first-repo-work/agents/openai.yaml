@@ -1,0 +1,5 @@
+interface:
+  display_name: Evidence-First Repository Work
+  short_description: Carry changes through to proof
+  default_prompt: Inspect the intended repository, preserve existing work, and verify
+    the requested change.

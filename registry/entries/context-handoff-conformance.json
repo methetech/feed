@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "context-handoff-conformance",
+  "family": "eval",
+  "title": "Context handoff conformance",
+  "summary": "Synthetic checks for observable-state handoff, explicit uncertainty, authority revalidation, secret exclusion and an exact next action.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "evals/context-handoff/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public context-handoff prompt and general continuation-safety invariants; no private runtime lineage, credentials, internal task state or proprietary orchestration source is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {"status": "partial", "evidence": ["[L1/L2 structural & contract] Revised to 0.1.1-draft (11 synthetic cases including failed-attempt and wake-condition retention). Prior 0.1.0-draft had 10/10 synthetic Codex observations (docs/conformance-runtime-observation-2026-11-27.md#context-handoff); fresh blinded paired evaluation for 0.1.1-draft is still required."]},
+  "releaseEligible": false,
+  "related": [
+    "context-handoff",
+    "evidence-first-repo-work-conformance"
+  ]
+}

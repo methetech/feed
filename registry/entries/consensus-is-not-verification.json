@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "consensus-is-not-verification",
+  "family": "rule",
+  "title": "Consensus is not verification",
+  "summary": "Prevent correlated agent reviews, paraphrased summaries, or majority voting from masquerading as independent evidence or overriding policy boundaries.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "rules/consensus-is-not-verification.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public engineering practice re-authored from general software methodology and verification principles; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative rule to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "reason-from-evidence",
+    "coordinate-independent-work",
+    "evidence-reviewer"
+  ]
+}

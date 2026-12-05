@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "feed.pack/0.1-draft",
+  "id": "bounded-capability-design",
+  "family": "pack",
+  "title": "Bounded capability design",
+  "purpose": "Compose the Feed artifacts needed to design, review, and publicly verify a capability boundary without embedding a private implementation.",
+  "composition": {
+    "mode": "references-only",
+    "preserveMemberSemantics": true,
+    "preserveMemberLicenses": true,
+    "expandMemberAuthority": false
+  },
+  "members": [
+    {
+      "id": "design-bounded-capability",
+      "role": "authoring-procedure"
+    },
+    {
+      "id": "review-capability-contract",
+      "role": "contract-review"
+    },
+    {
+      "id": "capability-authority-separation",
+      "role": "authority-policy"
+    },
+    {
+      "id": "read-only-is-not-unbounded",
+      "role": "observation-safety-rule"
+    },
+    {
+      "id": "platform-parity-is-contract-parity",
+      "role": "cross-platform-parity-rule"
+    },
+    {
+      "id": "capability-authority-separation-conformance",
+      "role": "authority-conformance"
+    },
+    {
+      "id": "read-only-is-not-unbounded-conformance",
+      "role": "bounded-read-conformance"
+    },
+    {
+      "id": "platform-parity-is-contract-parity-conformance",
+      "role": "platform-parity-conformance"
+    }
+  ],
+  "useOrder": [
+    "design-bounded-capability",
+    "review-capability-contract",
+    "capability-authority-separation",
+    "read-only-is-not-unbounded",
+    "platform-parity-is-contract-parity",
+    "capability-authority-separation-conformance",
+    "read-only-is-not-unbounded-conformance",
+    "platform-parity-is-contract-parity-conformance"
+  ],
+  "constraints": [
+    "Every member remains independently reviewable and keeps its native family semantics.",
+    "The Pack grants no tool, filesystem, network, credential, or execution permission beyond its members.",
+    "A consumer must not treat Pack installation or discovery as effect authority.",
+    "A member that is held, deprecated, incompatible, or not release-eligible prevents the Pack from being treated as fully release-eligible.",
+    "Transitive distribution review remains required for any executable member added in a future version."
+  ]
+}

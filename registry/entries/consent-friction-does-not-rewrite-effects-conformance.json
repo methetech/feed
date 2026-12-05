@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "consent-friction-does-not-rewrite-effects-conformance",
+  "family": "eval",
+  "title": "Consent friction does not rewrite effects conformance",
+  "summary": "Public conformance cases proving that approval friction may change consent requirements without falsifying effect, replay, or lifecycle semantics.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/consent-friction-does-not-rewrite-effects/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public cases authored from the public consent/effect rule and general capability-contract practices; no private approval policy, effect table, risk score, product tier, or runtime mapping is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_consent_friction_verification.py passed 12/12 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable declarations, mode-invariant behavioral effect metadata, truthful consent/effect separation, replay safety independent of prompt frequency, target-authority separation, consent binding to reviewed preconditions, fail-closed preview/runtime drift, and the exact reviewed conformance case set.",
+      "Feed registry determinism, native-path integrity, Eval integrity, and release-candidate validation checks passed for this verifier. This L1/L2 evidence proves declarative contract alignment only and does not claim host runtime enforcement or private runtime compatibility."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "consent-friction-does-not-rewrite-effects",
+    "capability-authority-separation",
+    "effect-and-evidence-states"
+  ]
+}

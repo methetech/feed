@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "effect-and-evidence-states",
+  "family": "policy",
+  "title": "Effect and evidence states",
+  "summary": "Keep requested, queued, executed, unknown, stale, and verified states distinct in agent and operator systems.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "policies/effect-and-evidence-states.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_effect_and_evidence_states_verification.py binds the exact policy version to its required state vocabulary, material rules and reviewed conformance obligations.",
+      "evals/effect-and-evidence-states/cases.json exercises request, queue, executor-success, unknown, stale, target/postcondition, authority, presentation and supersession semantics.",
+      "scripts/check_eval_integrity.py validates the paired conformance fixture identity, structure, uniqueness and registry binding."
+    ]
+  },
+  "releaseEligible": true
+}

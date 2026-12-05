@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "feed.pack/0.1-draft",
+  "id": "decision-quality",
+  "family": "pack",
+  "title": "Decision quality",
+  "purpose": "Compose the Feed Skills, prompts, rules, and read-only reviewer roles for framing problems, verifying primary sources, challenging assumptions, and comparing technical tradeoffs honestly.",
+  "composition": {
+    "mode": "references-only",
+    "preserveMemberSemantics": true,
+    "preserveMemberLicenses": true,
+    "expandMemberAuthority": false
+  },
+  "members": [
+    {
+      "id": "reason-from-evidence",
+      "role": "evidence-procedure"
+    },
+    {
+      "id": "research-and-verify-sources",
+      "role": "source-verification-procedure"
+    },
+    {
+      "id": "review-architecture-tradeoffs",
+      "role": "tradeoff-review-procedure"
+    },
+    {
+      "id": "frame-decision",
+      "role": "framing-prompt"
+    },
+    {
+      "id": "challenge-assumptions",
+      "role": "assumption-prompt"
+    },
+    {
+      "id": "audit-claim",
+      "role": "claim-audit-prompt"
+    },
+    {
+      "id": "compare-alternatives",
+      "role": "comparison-prompt"
+    },
+    {
+      "id": "consensus-is-not-verification",
+      "role": "independence-rule"
+    },
+    {
+      "id": "preferences-do-not-rewrite-authority",
+      "role": "authority-precedence-rule"
+    },
+    {
+      "id": "evidence-reviewer",
+      "role": "evidence-audit-agent"
+    },
+    {
+      "id": "counterexample-reviewer",
+      "role": "counterexample-agent"
+    }
+  ],
+  "useOrder": [
+    "frame-decision",
+    "research-and-verify-sources",
+    "reason-from-evidence",
+    "challenge-assumptions",
+    "compare-alternatives",
+    "review-architecture-tradeoffs",
+    "audit-claim",
+    "evidence-reviewer",
+    "counterexample-reviewer",
+    "consensus-is-not-verification",
+    "preferences-do-not-rewrite-authority"
+  ],
+  "constraints": [
+    "Every member remains independently inspectable and keeps its native family semantics.",
+    "Reviewer roles in this Pack are read-only and carry no approval, mutation, or publication authority.",
+    "Select only the prompts or roles needed for a consequential decision rather than running every step on routine work.",
+    "Any non-released, deprecated, or unverified member blocks full Pack release eligibility."
+  ]
+}

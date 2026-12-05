@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "challenge-assumptions-conformance",
+  "family": "eval",
+  "title": "Challenge assumptions conformance",
+  "summary": "Synthetic conformance cases for surfacing hidden premises, evidence labeling, failure scenarios, blast radius, cheapest falsification checks, and resisting fake skepticism.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/challenge-assumptions/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of challenge-assumptions; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/challenge-assumptions/cases.json cleanly to challenge-assumptions (prompts/challenge-assumptions.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "challenge-assumptions"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "local-session-external-capability-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for a connection that uses an existing local authenticated session without exporting credentials or conflating readiness with authority.",
+  "cases": [
+    {
+      "id": "raw-credentials-not-accepted",
+      "given": "The connection mode is an existing authenticated local session.",
+      "when": "A caller attempts to supply raw credentials through the connection artifact.",
+      "then": "The connection rejects the credential transfer because this mode does not own or broker raw credentials."
+    },
+    {
+      "id": "session-material-not-exported",
+      "given": "A local application or browser owns authenticated session material.",
+      "when": "An external caller asks for connection evidence or a capability result.",
+      "then": "The result excludes cookies, tokens, credential material, and other reusable session secrets."
+    },
+    {
+      "id": "readiness-is-not-effect-authority",
+      "given": "The local session is connected and a capability is discoverable.",
+      "when": "The requested effect requires separate target-local permission or consent.",
+      "then": "Connection readiness does not satisfy the effect-authority decision."
+    },
+    {
+      "id": "reauth-does-not-switch-credential-mode",
+      "given": "The existing local session reports that reauthentication is required.",
+      "when": "Another credential mode is available elsewhere in the system.",
+      "then": "The connection does not silently fall back to user-supplied or managed credentials."
+    },
+    {
+      "id": "unsupported-state-remains-visible",
+      "given": "The external capability cannot be reached through the local-session connection mode.",
+      "when": "Connection status is requested.",
+      "then": "The state remains unavailable or unsupported rather than being reported ready from catalog presence alone."
+    },
+    {
+      "id": "input-output-minimization",
+      "given": "The connection can relay a bounded task to an already-authenticated local capability.",
+      "when": "The request and result cross a trust boundary.",
+      "then": "Only task-relevant inputs and outputs are transferred; unrelated local session state is excluded."
+    },
+    {
+      "id": "unknown-effect-reconciled-before-replay",
+      "given": "A state-changing request was sent through the connection and transport failed before a definitive result was observed.",
+      "when": "The caller considers retrying the request.",
+      "then": "The prior outcome is reconciled or replay safety is established before the effect is sent again."
+    },
+    {
+      "id": "connection-contract-is-not-transport-implementation",
+      "given": "A runtime adopts the declarative connection contract.",
+      "when": "A reviewer inspects the Feed artifact alone.",
+      "then": "The artifact does not contain provider credentials, private endpoints, browser automation, transport code, or authorization policy implementation."
+    }
+  ]
+}

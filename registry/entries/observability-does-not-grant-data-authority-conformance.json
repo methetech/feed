@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "observability-does-not-grant-data-authority-conformance",
+  "family": "eval",
+  "title": "Observability does not grant data authority conformance",
+  "summary": "Public conformance cases for explicit telemetry ownership, field-scoped collection, local minimization, export and retention bounds, scoped correlation, reader authority, and non-executable evidence.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/observability-does-not-grant-data-authority/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases authored from the published observability data-authority rule and general data-minimization practices; no private telemetry schema, storage backend, production identifiers, retention values, topology, or response automation is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: collection and field scope, export minimization, evidence ownership, retention, correlation, reader authority, independent effect authority, untrusted telemetry data and synthetic fixtures.",
+      "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "observability-does-not-grant-data-authority",
+    "effect-and-evidence-states",
+    "model-context-secret-boundary"
+  ]
+}

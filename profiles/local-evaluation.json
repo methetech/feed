@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "feed.profile/0.1-draft",
+  "id": "local-evaluation",
+  "family": "profile",
+  "title": "Local evaluation",
+  "purpose": "Describe a declarative preset for running repeatable, isolated agent and Skill evaluations on synthetic workspaces without mutating real repositories, using live credentials, or making unreviewed network calls.",
+  "workspaceIsolation": {
+    "workingTree": "disposable-synthetic-copy",
+    "liveRepositoryMutationAllowed": false,
+    "outputRoot": "dedicated-ignored-directory",
+    "cleanupOnCompletion": "deterministic-or-explicit-retention"
+  },
+  "dataAndCredentials": {
+    "syntheticFixturesOnly": true,
+    "realUserDataAllowed": false,
+    "productionCredentialsAllowed": false,
+    "secretExportAllowed": false
+  },
+  "effectBounds": {
+    "networkAccess": "deny-by-default",
+    "filesystemWrites": "isolated-eval-root-only",
+    "externalSideEffects": "deny",
+    "finiteTimeAndByteBudgetsRequired": true
+  },
+  "reproducibility": {
+    "recordRuntimeAndVersion": true,
+    "recordModelAndVersion": true,
+    "recordArtifactDigests": true,
+    "blindedCaseDeliveryPreferred": true,
+    "preserveFailedAndBlockedRuns": true
+  },
+  "activation": {
+    "declarativeOnly": true,
+    "reversible": true,
+    "activationIsAuthorization": false,
+    "activationIsEnforcement": false
+  },
+  "notes": [
+    "This Profile is a declarative public preset contract, not an executable sandbox or policy engine.",
+    "Actual filesystem, network, and credential isolation remains the responsibility of the host runtime or container."
+  ]
+}

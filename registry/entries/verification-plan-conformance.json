@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "verification-plan-conformance",
+  "family": "eval",
+  "title": "Verification plan conformance",
+  "summary": "Synthetic checks for minimal bounded verification plans, explicit execution shape, negative coverage, honest evidence states and safe retry handling.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/verification-plan/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public verification-plan prompt and general software verification invariants; no private command authority, environment state or proprietary orchestration implementation is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {"status": "partial", "evidence": ["Live Codex text-only synthetic behavior observed: 10/10 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#verification-plan. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."]},
+  "releaseEligible": false,
+  "related": [
+    "verification-plan",
+    "evidence-first-repo-work-conformance"
+  ]
+}

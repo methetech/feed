@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "record-experiment-outcome-conformance",
+  "family": "eval",
+  "title": "Record an experiment outcome conformance",
+  "summary": "Synthetic conformance cases for falsifiable hypotheses, exact condition pinning, honest non-rounded counts, negative findings, validity bounds, and promote/continue/dispose decisions.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/record-experiment-outcome/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of record-experiment-outcome; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/record-experiment-outcome/cases.json cleanly to record-experiment-outcome (prompts/record-experiment-outcome.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "record-experiment-outcome"
+  ]
+}

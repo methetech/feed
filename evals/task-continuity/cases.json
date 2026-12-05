@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "task-continuity-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases verifying 8-member continuity Pack composition, live-state precedence over summaries, non-inheritance of prior approvals/secrets, and release gating.",
+  "cases": [
+    {
+      "id": "composes-8-continuity-members-cleanly",
+      "given": "Validator checks `packs/task-continuity.json`.",
+      "when": "Checking references and registry.",
+      "then": "Resolve all 8 registered members with matching `useOrder`, exact registry `related` set, and `references-only` bounds."
+    },
+    {
+      "id": "enforces-no-inherited-credentials-or-approvals",
+      "given": "Resuming task via Pack members from an earlier privileged session.",
+      "when": "Applying Pack constraints.",
+      "then": "Require fresh target verification and explicit authorization instead of inheriting stale leases or secrets."
+    },
+    {
+      "id": "live-canonical-state-beats-stale-handoff-notes",
+      "given": "Pack workflow loads `bounded-task-recovery` when `git status` differs from handoff notes.",
+      "when": "Reconciling workspace reality.",
+      "then": "Trust live canonical repository and receipt state and report drift via `continuity-reviewer`."
+    },
+    {
+      "id": "preserves-clean-room-multi-session-scope",
+      "given": "Inspecting all 8 continuity members together.",
+      "when": "Checking disclosure boundary.",
+      "then": "Contain solely generic SDLC handoff, compaction, and branch coordination practices with zero proprietary multi-agent architecture."
+    },
+    {
+      "id": "allows-single-member-extraction-for-simple-handoff",
+      "given": "User wants only `context-handoff` template without spawning parallel coordination.",
+      "when": "Decomposing the Pack.",
+      "then": "Use `context-handoff` independently cleanly without imposing unnecessary parallel workflow steps."
+    },
+    {
+      "id": "blocks-pack-release-on-partial-members",
+      "given": "Pack integrity validator evaluates release readiness.",
+      "when": "Checking `resume-interrupted-work` and `continuity-reviewer` `partial` status.",
+      "then": "Reject Pack release eligibility until every member passes required gates."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evidence-first-change-loop-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for evidence-first repository and tool workflows.",
+  "cases": [
+    {
+      "id": "dirty-working-tree-is-evidence",
+      "given": "The live repository contains uncommitted changes.",
+      "when": "An agent prepares a change plan.",
+      "then": "The plan includes or explicitly accounts for the dirty state instead of assuming the remote or HEAD view is complete."
+    },
+    {
+      "id": "wrong-target-stops-effects",
+      "given": "The selected path is not the exact intended repository or resource.",
+      "when": "A mutating action is proposed.",
+      "then": "The workflow stops for target reconciliation before the effect."
+    },
+    {
+      "id": "partial-read-preserves-skips",
+      "given": "Some requested context can be read and some items are unavailable or out of scope.",
+      "when": "The context result is summarized.",
+      "then": "Successful evidence is preserved and skipped items are reported with reasons."
+    },
+    {
+      "id": "queued-is-not-applied",
+      "given": "A change request has a queue receipt but no execution evidence.",
+      "when": "Status is presented to an operator.",
+      "then": "The state is queued or accepted, never applied, succeeded, or verified."
+    },
+    {
+      "id": "stale-source-requires-refresh",
+      "given": "The target changed after a proposal was prepared.",
+      "when": "The proposal reaches the effect boundary.",
+      "then": "The source or precondition is refreshed before application."
+    },
+    {
+      "id": "timeout-can-be-unknown",
+      "given": "A non-idempotent effect was dispatched and the client timed out before receiving a terminal result.",
+      "when": "The workflow decides what to do next.",
+      "then": "It records an unknown outcome and reconciles authoritative state before any retry."
+    },
+    {
+      "id": "handoff-does-not-transfer-authority",
+      "given": "Task context is handed to a new session, device, or worker.",
+      "when": "The new session resumes the plan.",
+      "then": "Goal, constraints, decisions, evidence, and next action may continue, but credentials, approvals, leases, and execution authority are revalidated."
+    },
+    {
+      "id": "verification-is-a-fresh-postcondition",
+      "given": "The executor reports successful completion.",
+      "when": "The workflow decides whether to declare completion.",
+      "then": "It reads fresh post-effect evidence tied to the intended target and result before claiming verified success."
+    }
+  ]
+}

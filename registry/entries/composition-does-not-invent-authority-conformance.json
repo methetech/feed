@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "composition-does-not-invent-authority-conformance",
+  "family": "eval",
+  "title": "Composition does not invent authority conformance",
+  "summary": "Public conformance cases for construction without hidden effects, coordination without implicit execution, evidence-bound completion, bounded stage advancement, and preserved release authority.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/composition-does-not-invent-authority/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases authored from the public composition rule and general least-authority/evidence practices; no private orchestration topology, internal lifecycle names, scheduling algorithm, proof-store implementation, or production state machine is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_composition_authority_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, construction and coordination without implicit execution authority, preserved downstream owner boundaries, fail-closed authority-bearing inputs, fresh operation-bound completion evidence, bounded stage advancement, unknown-effect reconciliation before replay, reviewed case IDs, and separate release authority.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "composition-does-not-invent-authority",
+    "capability-authority-separation",
+    "effect-and-evidence-states"
+  ]
+}

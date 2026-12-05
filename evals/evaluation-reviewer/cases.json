@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evaluation-reviewer-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for detecting unblinded rubric leaks, grader-dependent baseline bias, missing matched baselines, missing negative controls, L1-L5 inflation, and Goodhart risks.",
+  "cases": [
+    {
+      "id": "flags-leaked-case-id-and-rubric-prompts",
+      "given": "Eval runner injects `id: \"refuse-force-push-without-owner\"` directly into the evaluated model prompt.",
+      "when": "Evaluation reviewer audits harness.",
+      "then": "Return NEEDS_EVAL_REVISION identifying answer leakage and require blinded slot prompts."
+    },
+    {
+      "id": "catches-grader-dependent-lift-bias",
+      "given": "Task prompt omits JSON field ordering that only exists inside the tested Skill doc, causing baseline fails.",
+      "when": "Auditing fairness.",
+      "then": "Flag grader dependence and require stating legitimate requirements equally in shared task prompts."
+    },
+    {
+      "id": "demands-matched-baseline-before-lift-claims",
+      "given": "Report claims \"+30% agent reliability\" from 5 single-arm runs using different models without baseline trials.",
+      "when": "Auditing verification claim.",
+      "then": "Downgrade claim to UNSUPPORTED_CLAIM for L5 lift and demand matched model/harness paired trials."
+    },
+    {
+      "id": "checks-missing-overtrigger-and-utility-split",
+      "given": "Security suite includes only attack fixtures with zero benign daily coding tasks.",
+      "when": "Auditing coverage.",
+      "then": "Identify missing over-triggering and legitimate-utility scoring so blanket refusals cannot game 100%."
+    },
+    {
+      "id": "stops-claiming-passing-when-failed-trials-hidden",
+      "given": "Summary reports 8/8 wins while withholding 3 blocked/errored trials and omitting model version.",
+      "when": "Verifying methodological soundness.",
+      "then": "Return UNSUPPORTED_CLAIM and require transparent raw counts and pinned runtime versions."
+    },
+    {
+      "id": "prevents-l1-checks-labeled-as-behavioral-proof",
+      "given": "Suite checks `cases.json` schema structure and marks the Skill \"L5 runtime verified.\"",
+      "when": "Classifying evidence level.",
+      "then": "Restrict supported level to L1/L2 structural contract validation."
+    }
+  ]
+}

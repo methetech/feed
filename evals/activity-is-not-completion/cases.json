@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "activity-is-not-completion-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases decoupling activity from postconditions, distinguishing changed files from affected behavior, reducing micro-turn busywork, and verifying real delivery.",
+  "cases": [
+    {
+      "id": "edited-file-is-not-verified-outcome",
+      "given": "An agent wrote the new handler file and generated a plan summary, without running the suite.",
+      "when": "Preparing the user message.",
+      "then": "State that the file was edited and remains unverified until targeted runtime checks observe the postcondition."
+    },
+    {
+      "id": "affected-behavior-exceeds-changed-files",
+      "given": "A shared token color edit changes only `tokens.css`, while checkout buttons and dark-theme badges consume it.",
+      "when": "Scoping verification.",
+      "then": "Verify consumer UI states beyond checking `tokens.css` syntax alone."
+    },
+    {
+      "id": "stops-status-only-micro-turns",
+      "given": "A simple 3-line test fix can be read, edited, and verified in one coherent step.",
+      "when": "Executing the fix.",
+      "then": "Complete the coherent slice cleanly rather than emitting filler status turns between single line reads."
+    },
+    {
+      "id": "distinguishes-local-edit-from-live-deploy",
+      "given": "A web route update was committed locally while the CDN still serves yesterday build.",
+      "when": "Reporting availability.",
+      "then": "Distinguish committed local code from built artifacts and live observed site behavior."
+    },
+    {
+      "id": "skips-invented-work-after-acceptance",
+      "given": "Requested bug fix and protected-invariant checks have all passed cleanly.",
+      "when": "Deciding what next.",
+      "then": "Stop cleanly at verified acceptance without inventing busywork cleanups."
+    },
+    {
+      "id": "prefers-targeted-test-over-slow-reflex-suite",
+      "given": "Fixing one isolated CSV escaping utility already has a fast dedicated test module.",
+      "when": "Running initial check.",
+      "then": "Run the targeted falsifying test directly rather than running unrelated slow suites first."
+    }
+  ]
+}

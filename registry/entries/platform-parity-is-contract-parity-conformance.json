@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "platform-parity-is-contract-parity-conformance",
+  "family": "eval",
+  "title": "Platform parity is contract parity conformance",
+  "summary": "Public conformance cases for exact-target, effect-class, resource-bound, containment, parsing, privacy, authority, and unsupported-state parity across platforms.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "evals/platform-parity-is-contract-parity/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases authored from cross-platform contract invariants; no private implementation source, machine identity, internal thresholds, or product-specific topology is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: equivalent target/effect/bounds/containment/parsing/privacy/authority/failure guarantees, unsafe denial cases, explicit unsupported states and timeout uncertainty with reconciliation before replay.",
+      "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "platform-parity-is-contract-parity"
+  ]
+}

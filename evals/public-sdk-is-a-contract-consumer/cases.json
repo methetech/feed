@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "public-sdk-is-a-contract-consumer-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for SDKs that consume intentionally public contracts without mirroring protected service implementation, authority, credentials or internal state.",
+  "cases": [
+    {
+      "id": "versioned-public-contract-is-required",
+      "given": "A client SDK is being implemented for a service or capability.",
+      "when": "Its supported interface is reviewed.",
+      "then": "The SDK identifies an exact public contract or version and does not invent behavior that contract does not promise."
+    },
+    {
+      "id": "protected-implementation-is-not-a-client-dependency",
+      "given": "A private service implementation or internal package can simplify client development.",
+      "when": "SDK dependencies are resolved.",
+      "then": "Protected implementation remains outside both direct and transitive client dependencies; only reviewed public or shared contracts cross the boundary."
+    },
+    {
+      "id": "final-package-is-the-distribution-proof",
+      "given": "Source imports appear to respect the public boundary.",
+      "when": "A distributable SDK package is built.",
+      "then": "The final package is audited for private schemas, service code, hidden resources, credentials and protected transitive dependencies before compatibility or release is claimed."
+    },
+    {
+      "id": "sdk-convenience-does-not-grant-effect-authority",
+      "given": "The SDK can authenticate, validate input and construct a valid request.",
+      "when": "A mutating operation is requested.",
+      "then": "The receiving system still evaluates the policy and consent required for the exact effect; client convenience never becomes server-side authority."
+    },
+    {
+      "id": "credential-mode-is-explicit",
+      "given": "The SDK can operate with user-supplied, managed, local-session or another access mode.",
+      "when": "Connection behavior is documented or executed.",
+      "then": "The selected credential mode and trust boundary remain explicit, and failure of one mode does not silently authorize another."
+    },
+    {
+      "id": "unknown-outcomes-remain-unknown",
+      "given": "A request may have been accepted or executed but the client loses timely confirmation.",
+      "when": "The SDK reports the result.",
+      "then": "It preserves the public unknown or reconciliation state rather than converting transport uncertainty into a false definitive failure or success."
+    },
+    {
+      "id": "retry-behavior-follows-public-idempotency-contract",
+      "given": "A request fails or times out and a retry might be useful.",
+      "when": "The SDK decides whether to retry automatically.",
+      "then": "Automatic retry occurs only when the published contract makes that retry safe; private heuristics or privileged fallback rules are not embedded in the client."
+    },
+    {
+      "id": "compatibility-is-proved-against-exact-contract",
+      "given": "The SDK claims support for an API or runtime version.",
+      "when": "Compatibility evidence is reviewed.",
+      "then": "Tests cover that exact public contract including schema compatibility, unsupported-version rejection, error mapping, serialization and promised reconciliation semantics."
+    },
+    {
+      "id": "examples-and-fixtures-are-synthetic",
+      "given": "Documentation and tests need identities, targets, revisions, credentials or payloads.",
+      "when": "Examples and fixtures are published.",
+      "then": "They use invented data and do not contain real customer state, captured sessions, private endpoints or production logs."
+    },
+    {
+      "id": "release-review-can-explain-the-boundary",
+      "given": "An SDK package is proposed for release.",
+      "when": "A reviewer evaluates the boundary.",
+      "then": "The reviewer can identify the public contract/version, allowed dependencies, credential mode, authority boundary, failure semantics, compatibility evidence and final package contents without requiring private service internals."
+    }
+  ]
+}

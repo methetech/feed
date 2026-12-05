@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "platform-parity-is-contract-parity",
+  "family": "rule",
+  "title": "Platform parity is contract parity, not implementation identity",
+  "summary": "Define cross-platform parity by equivalent target, effect, containment, privacy, authority, and failure guarantees rather than identical source code.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "rules/platform-parity-is-contract-parity.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of cross-platform capability parity invariants validated across independently differing runtime implementations; no private source, machine identity, topology, thresholds, or proprietary orchestration is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_public_contract_debt_verification.py passed all four focused public Rule/Policy pair checks, including exact native path and version binding, non-executable effect declarations, this pair's contract assertions and exact reviewed positive/negative scenario set. Coverage: equivalent target/effect/bounds/containment/parsing/privacy/authority/failure guarantees, unsafe denial cases, explicit unsupported states and timeout uncertainty with reconciliation before replay.",
+      "The full Feed release-candidate validation gate passed. This L1/L2 verification proves declarative contract structure and synthetic fixture coverage only; host runtime enforcement and live model compliance remain separate."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "read-only-is-not-unbounded",
+    "capability-authority-separation"
+  ]
+}

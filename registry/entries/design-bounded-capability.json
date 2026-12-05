@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "design-bounded-capability",
+  "family": "skill",
+  "title": "Design a bounded capability",
+  "summary": "Design agent/tool capabilities with explicit target identity, authority, effects, resource bounds, privacy, receipts, replay/reconciliation, distribution boundaries, and synthetic conformance before implementation.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/design-bounded-capability/SKILL.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of cross-repository capability-contract, bounded-execution, authority-separation, privacy, receipt, and distribution invariants; no private protocol implementation, thresholds, routing logic, or topology is embedded."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Native SKILL.md format validation only; runtime-specific tool availability, permissions and execution behavior are not claimed."
+    }
+  ],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_design_bounded_capability_verification.py binds the exact Skill version to its reviewed capability-contract obligations and safety conformance cases.",
+      "[L1 structural] scripts/validate_skills_ref.py passes with the pinned skills-ref 0.1.1 dependency declared in requirements-validation.txt.",
+      "[L1 structural] scripts/check_skill_integrity.py passes for contained local references, symlink policy and the SKILL.md size bound.",
+      "[L2 contract] evals/design-bounded-capability/cases.json contains the reviewed public conformance suite for the current artifact version. Live version-pinned runtime and paired baseline evaluation (L3-L5) have not yet been recorded."
+    ]
+  },
+  "releaseEligible": false,
+  "related": ["review-capability-contract", "capability-authority-separation", "read-only-is-not-unbounded", "model-context-secret-boundary", "protected-source-stays-out-of-client-artifacts"]
+}

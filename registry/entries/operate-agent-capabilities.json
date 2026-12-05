@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "operate-agent-capabilities",
+  "family": "skill",
+  "title": "Operate agent capabilities",
+  "summary": "Discover and use current agent capabilities, choose bounded execution shapes, preserve partial evidence, reconcile effects and verify outcomes.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/operate-agent-capabilities/SKILL.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original public practice authored from general capability use, dependency and effect reconciliation principles."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Native SKILL.md format validation only; provider-specific tool availability, permissions and runtime behavior are not claimed."
+    }
+  ],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "Live Codex text-only synthetic behavior observed: 8/8 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#operate-agent-capabilities. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "evidence-first-repo-work",
+    "capability-discovery-is-side-effect-free",
+    "composition-does-not-invent-authority",
+    "effect-and-evidence-states"
+  ]
+}

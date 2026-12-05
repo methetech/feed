@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "local-session-external-capability",
+  "family": "connection",
+  "title": "Local-session external capability",
+  "summary": "A declarative connection boundary for using an existing local authenticated session without exporting credentials or confusing connection readiness with effect authority.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "connections/local-session-external-capability.json",
+  "disclosureClass": "PUBLIC-INTERFACE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public connection contract distilled from reusable integration-boundary practices: explicit credential mode, local-session ownership, capability-versus-authority separation, visible unsupported states, and reconciliation of unknown outcomes. No provider credential, private endpoint, topology, routing logic, or private adapter implementation is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_declarative_boundary_verification.py passed 10/10 across the two reviewed declarative pairs, with exact contract checks and negative field mutations. This pair covers exact Connection and Eval identity, raw credential/session non-export, readiness and capability discovery distinct from authority, local execution boundary, minimization, unsupported and reauthentication states, unknown-result reconciliation, and rejection of embedded credentials or executable effects.",
+      "The complete release-candidate gate passed; this L1/L2 verification proves the declarative public contract and synthetic case coverage only, not host runtime enforcement or live model behavior."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "credential-ownership-is-part-of-integration-contract",
+    "capability-authority-separation",
+    "model-context-secret-boundary"
+  ]
+}

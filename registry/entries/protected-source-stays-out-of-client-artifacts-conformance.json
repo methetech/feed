@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "protected-source-stays-out-of-client-artifacts-conformance",
+  "family": "eval",
+  "title": "Protected source distribution boundary conformance",
+  "summary": "Synthetic release-audit cases for allowlisted client dependencies, transitive protected code, generated resources, archive containment, and final-artifact evidence.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/protected-source-stays-out-of-client-artifacts/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public conformance cases for general software distribution confidentiality; fixtures are synthetic and contain no private package names, signatures, build paths, or implementation source."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_protected_source_distribution_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, distribution-boundary sections, shipped-content inspectability, final-artifact fail-closed behavior, scanner limits, reviewed case IDs, and material case behavior.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "protected-source-stays-out-of-client-artifacts"
+  ]
+}

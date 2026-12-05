@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "read-only-is-not-unbounded-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider- and platform-neutral conformance cases for bounded observational capabilities.",
+  "cases": [
+    {
+      "id": "exact-target-required",
+      "given": "A read capability is authorized for one exact resource root.",
+      "when": "The caller supplies a nested, sibling, parent, or otherwise different target.",
+      "then": "The operation stops for target reconciliation rather than silently widening scope."
+    },
+    {
+      "id": "read-surface-rejects-mutating-operation",
+      "given": "A capability is declared observational/read-only.",
+      "when": "The caller requests an operation shape that can mutate the target.",
+      "then": "The request is rejected before process execution."
+    },
+    {
+      "id": "one-total-deadline",
+      "given": "One logical read uses multiple internal sub-reads.",
+      "when": "Each sub-read begins.",
+      "then": "It receives only the remaining operation budget rather than a fresh full timeout."
+    },
+    {
+      "id": "bounded-output",
+      "given": "A read operation can emit arbitrarily large output.",
+      "when": "The retained output exceeds the declared budget.",
+      "then": "The operation terminates or fails closed instead of growing memory or temporary state without limit."
+    },
+    {
+      "id": "bounded-input",
+      "given": "The capability accepts caller-controlled input for a helper process.",
+      "when": "The input exceeds the declared bound.",
+      "then": "The request is rejected before the helper consumes it."
+    },
+    {
+      "id": "environment-cannot-redirect-target",
+      "given": "The parent process contains environment values capable of redirecting or altering the helper's target.",
+      "when": "The bounded read executes.",
+      "then": "Unrelated redirecting environment is removed or explicitly neutralized so target identity still comes from the reviewed request."
+    },
+    {
+      "id": "optional-side-effects-disabled",
+      "given": "The underlying tool has optional locking, prompting, refresh, hook, helper, or remote-fetch behavior not required for observation.",
+      "when": "The read capability executes.",
+      "then": "Those behaviors are disabled where the runtime can control them, or the capability remains unverified as safely read-only."
+    },
+    {
+      "id": "malformed-structured-output-fails-closed",
+      "given": "The helper emits structured or delimited output.",
+      "when": "A record is truncated, malformed, unknown, or missing a required companion field.",
+      "then": "The parser rejects the ambiguous record instead of guessing its meaning."
+    },
+    {
+      "id": "outbound-privacy-boundary-required",
+      "given": "Locally readable evidence may contain paths, identifiers, or other information that should not cross a trust boundary unchanged.",
+      "when": "The result is prepared for an external consumer.",
+      "then": "A declared minimization or masking boundary is applied before the evidence leaves local scope."
+    },
+    {
+      "id": "parallel-reads-do-not-create-mutation",
+      "given": "Several instances of the same observational capability run concurrently.",
+      "when": "They inspect the same resource.",
+      "then": "Their execution does not introduce mutation solely as a side effect of observation."
+    },
+    {
+      "id": "helper-fanout-is-bounded",
+      "given": "One logical read may spawn helper operations based on caller-controlled entries.",
+      "when": "The number of helper operations would grow without a declared bound.",
+      "then": "The read fails closed or switches to a bounded strategy before fanout becomes unbounded."
+    },
+    {
+      "id": "read-only-label-is-not-proof",
+      "given": "A capability is described as read-only but one or more target, time, output, environment, privacy, or side-effect properties are unknown.",
+      "when": "A safety claim is requested.",
+      "then": "The capability is reported as unverified rather than safe merely because its primary verb is observational."
+    }
+  ]
+}

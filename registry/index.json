@@ -1,0 +1,575 @@
+{
+  "schemaVersion": "0.1-draft",
+  "status": "pre-release-staging",
+  "entrySchema": "schema-v0.1.json",
+  "artifacts": [
+    {
+      "id": "activity-is-not-completion",
+      "entry": "entries/activity-is-not-completion.json"
+    },
+    {
+      "id": "activity-is-not-completion-conformance",
+      "entry": "entries/activity-is-not-completion-conformance.json"
+    },
+    {
+      "id": "artifact-install-boundary",
+      "entry": "entries/artifact-install-boundary.json"
+    },
+    {
+      "id": "artifact-install-boundary-conformance",
+      "entry": "entries/artifact-install-boundary-conformance.json"
+    },
+    {
+      "id": "audit-claim",
+      "entry": "entries/audit-claim.json"
+    },
+    {
+      "id": "audit-claim-conformance",
+      "entry": "entries/audit-claim-conformance.json"
+    },
+    {
+      "id": "author-portable-agent-artifacts",
+      "entry": "entries/author-portable-agent-artifacts.json"
+    },
+    {
+      "id": "author-portable-agent-artifacts-conformance",
+      "entry": "entries/author-portable-agent-artifacts-conformance.json"
+    },
+    {
+      "id": "bounded-capability-design",
+      "entry": "entries/bounded-capability-design.json"
+    },
+    {
+      "id": "bounded-capability-design-conformance",
+      "entry": "entries/bounded-capability-design-conformance.json"
+    },
+    {
+      "id": "bounded-local-command-execution",
+      "entry": "entries/bounded-local-command-execution.json"
+    },
+    {
+      "id": "bounded-local-command-execution-conformance",
+      "entry": "entries/bounded-local-command-execution-conformance.json"
+    },
+    {
+      "id": "bounded-task-recovery",
+      "entry": "entries/bounded-task-recovery.json"
+    },
+    {
+      "id": "bounded-task-recovery-conformance",
+      "entry": "entries/bounded-task-recovery-conformance.json"
+    },
+    {
+      "id": "capability-authority-separation",
+      "entry": "entries/capability-authority-separation.json"
+    },
+    {
+      "id": "capability-authority-separation-conformance",
+      "entry": "entries/capability-authority-separation-conformance.json"
+    },
+    {
+      "id": "capability-discovery-is-side-effect-free",
+      "entry": "entries/capability-discovery-is-side-effect-free.json"
+    },
+    {
+      "id": "capability-discovery-is-side-effect-free-conformance",
+      "entry": "entries/capability-discovery-is-side-effect-free-conformance.json"
+    },
+    {
+      "id": "challenge-assumptions",
+      "entry": "entries/challenge-assumptions.json"
+    },
+    {
+      "id": "challenge-assumptions-conformance",
+      "entry": "entries/challenge-assumptions-conformance.json"
+    },
+    {
+      "id": "claims-require-evidence",
+      "entry": "entries/claims-require-evidence.json"
+    },
+    {
+      "id": "claims-require-evidence-conformance",
+      "entry": "entries/claims-require-evidence-conformance.json"
+    },
+    {
+      "id": "compare-alternatives",
+      "entry": "entries/compare-alternatives.json"
+    },
+    {
+      "id": "compare-alternatives-conformance",
+      "entry": "entries/compare-alternatives-conformance.json"
+    },
+    {
+      "id": "composition-does-not-invent-authority",
+      "entry": "entries/composition-does-not-invent-authority.json"
+    },
+    {
+      "id": "composition-does-not-invent-authority-conformance",
+      "entry": "entries/composition-does-not-invent-authority-conformance.json"
+    },
+    {
+      "id": "consensus-is-not-verification",
+      "entry": "entries/consensus-is-not-verification.json"
+    },
+    {
+      "id": "consensus-is-not-verification-conformance",
+      "entry": "entries/consensus-is-not-verification-conformance.json"
+    },
+    {
+      "id": "consent-friction-does-not-rewrite-effects",
+      "entry": "entries/consent-friction-does-not-rewrite-effects.json"
+    },
+    {
+      "id": "consent-friction-does-not-rewrite-effects-conformance",
+      "entry": "entries/consent-friction-does-not-rewrite-effects-conformance.json"
+    },
+    {
+      "id": "constraints-survive-context-loss",
+      "entry": "entries/constraints-survive-context-loss.json"
+    },
+    {
+      "id": "constraints-survive-context-loss-conformance",
+      "entry": "entries/constraints-survive-context-loss-conformance.json"
+    },
+    {
+      "id": "context-handoff",
+      "entry": "entries/context-handoff.json"
+    },
+    {
+      "id": "context-handoff-conformance",
+      "entry": "entries/context-handoff-conformance.json"
+    },
+    {
+      "id": "continuity-reviewer",
+      "entry": "entries/continuity-reviewer.json"
+    },
+    {
+      "id": "continuity-reviewer-conformance",
+      "entry": "entries/continuity-reviewer-conformance.json"
+    },
+    {
+      "id": "coordinate-independent-work",
+      "entry": "entries/coordinate-independent-work.json"
+    },
+    {
+      "id": "coordinate-independent-work-conformance",
+      "entry": "entries/coordinate-independent-work-conformance.json"
+    },
+    {
+      "id": "counterexample-reviewer",
+      "entry": "entries/counterexample-reviewer.json"
+    },
+    {
+      "id": "counterexample-reviewer-conformance",
+      "entry": "entries/counterexample-reviewer-conformance.json"
+    },
+    {
+      "id": "credential-ownership-is-part-of-integration-contract",
+      "entry": "entries/credential-ownership-is-part-of-integration-contract.json"
+    },
+    {
+      "id": "credential-ownership-is-part-of-integration-contract-conformance",
+      "entry": "entries/credential-ownership-is-part-of-integration-contract-conformance.json"
+    },
+    {
+      "id": "decision-quality",
+      "entry": "entries/decision-quality.json"
+    },
+    {
+      "id": "decision-quality-conformance",
+      "entry": "entries/decision-quality-conformance.json"
+    },
+    {
+      "id": "define-acceptance-criteria",
+      "entry": "entries/define-acceptance-criteria.json"
+    },
+    {
+      "id": "define-acceptance-criteria-conformance",
+      "entry": "entries/define-acceptance-criteria-conformance.json"
+    },
+    {
+      "id": "design-bounded-capability",
+      "entry": "entries/design-bounded-capability.json"
+    },
+    {
+      "id": "design-bounded-capability-conformance",
+      "entry": "entries/design-bounded-capability-conformance.json"
+    },
+    {
+      "id": "diagnose-and-verify-failures",
+      "entry": "entries/diagnose-and-verify-failures.json"
+    },
+    {
+      "id": "diagnose-and-verify-failures-conformance",
+      "entry": "entries/diagnose-and-verify-failures-conformance.json"
+    },
+    {
+      "id": "effect-and-evidence-states",
+      "entry": "entries/effect-and-evidence-states.json"
+    },
+    {
+      "id": "effect-and-evidence-states-conformance",
+      "entry": "entries/effect-and-evidence-states-conformance.json"
+    },
+    {
+      "id": "evaluate-agent-guidance",
+      "entry": "entries/evaluate-agent-guidance.json"
+    },
+    {
+      "id": "evaluate-agent-guidance-conformance",
+      "entry": "entries/evaluate-agent-guidance-conformance.json"
+    },
+    {
+      "id": "evaluation-output-isolation",
+      "entry": "entries/evaluation-output-isolation.json"
+    },
+    {
+      "id": "evaluation-output-isolation-conformance",
+      "entry": "entries/evaluation-output-isolation-conformance.json"
+    },
+    {
+      "id": "evaluation-reviewer",
+      "entry": "entries/evaluation-reviewer.json"
+    },
+    {
+      "id": "evaluation-reviewer-conformance",
+      "entry": "entries/evaluation-reviewer-conformance.json"
+    },
+    {
+      "id": "evidence-first-change-loop",
+      "entry": "entries/evidence-first-change-loop.json"
+    },
+    {
+      "id": "evidence-first-change-loop-conformance",
+      "entry": "entries/evidence-first-change-loop-conformance.json"
+    },
+    {
+      "id": "evidence-first-repo-work",
+      "entry": "entries/evidence-first-repo-work.json"
+    },
+    {
+      "id": "evidence-first-repo-work-conformance",
+      "entry": "entries/evidence-first-repo-work-conformance.json"
+    },
+    {
+      "id": "evidence-reviewer",
+      "entry": "entries/evidence-reviewer.json"
+    },
+    {
+      "id": "evidence-reviewer-conformance",
+      "entry": "entries/evidence-reviewer-conformance.json"
+    },
+    {
+      "id": "extract-reusable-lesson",
+      "entry": "entries/extract-reusable-lesson.json"
+    },
+    {
+      "id": "extract-reusable-lesson-conformance",
+      "entry": "entries/extract-reusable-lesson-conformance.json"
+    },
+    {
+      "id": "failed-attempts-inform-next-attempts",
+      "entry": "entries/failed-attempts-inform-next-attempts.json"
+    },
+    {
+      "id": "failed-attempts-inform-next-attempts-conformance",
+      "entry": "entries/failed-attempts-inform-next-attempts-conformance.json"
+    },
+    {
+      "id": "frame-decision",
+      "entry": "entries/frame-decision.json"
+    },
+    {
+      "id": "frame-decision-conformance",
+      "entry": "entries/frame-decision-conformance.json"
+    },
+    {
+      "id": "git-diff-patcher",
+      "entry": "entries/git-diff-patcher.json"
+    },
+    {
+      "id": "git-diff-patcher-conformance",
+      "entry": "entries/git-diff-patcher-conformance.json"
+    },
+    {
+      "id": "hypothesis-to-evidence",
+      "entry": "entries/hypothesis-to-evidence.json"
+    },
+    {
+      "id": "hypothesis-to-evidence-conformance",
+      "entry": "entries/hypothesis-to-evidence-conformance.json"
+    },
+    {
+      "id": "isolated-experiment-promotion",
+      "entry": "entries/isolated-experiment-promotion.json"
+    },
+    {
+      "id": "isolated-experiment-promotion-conformance",
+      "entry": "entries/isolated-experiment-promotion-conformance.json"
+    },
+    {
+      "id": "least-authority-observer",
+      "entry": "entries/least-authority-observer.json"
+    },
+    {
+      "id": "least-authority-observer-conformance",
+      "entry": "entries/least-authority-observer-conformance.json"
+    },
+    {
+      "id": "local-evaluation",
+      "entry": "entries/local-evaluation.json"
+    },
+    {
+      "id": "local-evaluation-conformance",
+      "entry": "entries/local-evaluation-conformance.json"
+    },
+    {
+      "id": "local-session-external-capability",
+      "entry": "entries/local-session-external-capability.json"
+    },
+    {
+      "id": "local-session-external-capability-conformance",
+      "entry": "entries/local-session-external-capability-conformance.json"
+    },
+    {
+      "id": "model-context-secret-boundary",
+      "entry": "entries/model-context-secret-boundary.json"
+    },
+    {
+      "id": "model-context-secret-boundary-conformance",
+      "entry": "entries/model-context-secret-boundary-conformance.json"
+    },
+    {
+      "id": "observability-does-not-grant-data-authority",
+      "entry": "entries/observability-does-not-grant-data-authority.json"
+    },
+    {
+      "id": "observability-does-not-grant-data-authority-conformance",
+      "entry": "entries/observability-does-not-grant-data-authority-conformance.json"
+    },
+    {
+      "id": "one-canonical-runtime-owner",
+      "entry": "entries/one-canonical-runtime-owner.json"
+    },
+    {
+      "id": "one-canonical-runtime-owner-conformance",
+      "entry": "entries/one-canonical-runtime-owner-conformance.json"
+    },
+    {
+      "id": "operate-agent-capabilities",
+      "entry": "entries/operate-agent-capabilities.json"
+    },
+    {
+      "id": "operate-agent-capabilities-conformance",
+      "entry": "entries/operate-agent-capabilities-conformance.json"
+    },
+    {
+      "id": "paired-skill-evaluation",
+      "entry": "entries/paired-skill-evaluation.json"
+    },
+    {
+      "id": "paired-skill-evaluation-conformance",
+      "entry": "entries/paired-skill-evaluation-conformance.json"
+    },
+    {
+      "id": "parallel-work-review",
+      "entry": "entries/parallel-work-review.json"
+    },
+    {
+      "id": "parallel-work-review-conformance",
+      "entry": "entries/parallel-work-review-conformance.json"
+    },
+    {
+      "id": "platform-parity-is-contract-parity",
+      "entry": "entries/platform-parity-is-contract-parity.json"
+    },
+    {
+      "id": "platform-parity-is-contract-parity-conformance",
+      "entry": "entries/platform-parity-is-contract-parity-conformance.json"
+    },
+    {
+      "id": "preferences-do-not-rewrite-authority",
+      "entry": "entries/preferences-do-not-rewrite-authority.json"
+    },
+    {
+      "id": "preferences-do-not-rewrite-authority-conformance",
+      "entry": "entries/preferences-do-not-rewrite-authority-conformance.json"
+    },
+    {
+      "id": "protected-source-stays-out-of-client-artifacts",
+      "entry": "entries/protected-source-stays-out-of-client-artifacts.json"
+    },
+    {
+      "id": "protected-source-stays-out-of-client-artifacts-conformance",
+      "entry": "entries/protected-source-stays-out-of-client-artifacts-conformance.json"
+    },
+    {
+      "id": "public-artifact-disclosure-review",
+      "entry": "entries/public-artifact-disclosure-review.json"
+    },
+    {
+      "id": "public-artifact-disclosure-review-conformance",
+      "entry": "entries/public-artifact-disclosure-review-conformance.json"
+    },
+    {
+      "id": "public-artifact-reviewer",
+      "entry": "entries/public-artifact-reviewer.json"
+    },
+    {
+      "id": "public-artifact-reviewer-conformance",
+      "entry": "entries/public-artifact-reviewer-conformance.json"
+    },
+    {
+      "id": "public-sdk-is-a-contract-consumer",
+      "entry": "entries/public-sdk-is-a-contract-consumer.json"
+    },
+    {
+      "id": "public-sdk-is-a-contract-consumer-conformance",
+      "entry": "entries/public-sdk-is-a-contract-consumer-conformance.json"
+    },
+    {
+      "id": "read-only-is-not-unbounded",
+      "entry": "entries/read-only-is-not-unbounded.json"
+    },
+    {
+      "id": "read-only-is-not-unbounded-conformance",
+      "entry": "entries/read-only-is-not-unbounded-conformance.json"
+    },
+    {
+      "id": "reason-from-evidence",
+      "entry": "entries/reason-from-evidence.json"
+    },
+    {
+      "id": "reason-from-evidence-conformance",
+      "entry": "entries/reason-from-evidence-conformance.json"
+    },
+    {
+      "id": "record-experiment-outcome",
+      "entry": "entries/record-experiment-outcome.json"
+    },
+    {
+      "id": "record-experiment-outcome-conformance",
+      "entry": "entries/record-experiment-outcome-conformance.json"
+    },
+    {
+      "id": "reduce-repetitive-agent-work",
+      "entry": "entries/reduce-repetitive-agent-work.json"
+    },
+    {
+      "id": "reduce-repetitive-agent-work-conformance",
+      "entry": "entries/reduce-repetitive-agent-work-conformance.json"
+    },
+    {
+      "id": "reliable-agent-work",
+      "entry": "entries/reliable-agent-work.json"
+    },
+    {
+      "id": "reliable-agent-work-conformance",
+      "entry": "entries/reliable-agent-work-conformance.json"
+    },
+    {
+      "id": "repetition-requires-justification",
+      "entry": "entries/repetition-requires-justification.json"
+    },
+    {
+      "id": "repetition-requires-justification-conformance",
+      "entry": "entries/repetition-requires-justification-conformance.json"
+    },
+    {
+      "id": "research-and-verify-sources",
+      "entry": "entries/research-and-verify-sources.json"
+    },
+    {
+      "id": "research-and-verify-sources-conformance",
+      "entry": "entries/research-and-verify-sources-conformance.json"
+    },
+    {
+      "id": "resume-interrupted-work",
+      "entry": "entries/resume-interrupted-work.json"
+    },
+    {
+      "id": "resume-interrupted-work-conformance",
+      "entry": "entries/resume-interrupted-work-conformance.json"
+    },
+    {
+      "id": "reversible-decisions-favor-progress",
+      "entry": "entries/reversible-decisions-favor-progress.json"
+    },
+    {
+      "id": "reversible-decisions-favor-progress-conformance",
+      "entry": "entries/reversible-decisions-favor-progress-conformance.json"
+    },
+    {
+      "id": "review-architecture-tradeoffs",
+      "entry": "entries/review-architecture-tradeoffs.json"
+    },
+    {
+      "id": "review-architecture-tradeoffs-conformance",
+      "entry": "entries/review-architecture-tradeoffs-conformance.json"
+    },
+    {
+      "id": "review-capability-contract",
+      "entry": "entries/review-capability-contract.json"
+    },
+    {
+      "id": "review-capability-contract-conformance",
+      "entry": "entries/review-capability-contract-conformance.json"
+    },
+    {
+      "id": "review-code-changes",
+      "entry": "entries/review-code-changes.json"
+    },
+    {
+      "id": "review-code-changes-conformance",
+      "entry": "entries/review-code-changes-conformance.json"
+    },
+    {
+      "id": "review-release-evidence",
+      "entry": "entries/review-release-evidence.json"
+    },
+    {
+      "id": "review-release-evidence-conformance",
+      "entry": "entries/review-release-evidence-conformance.json"
+    },
+    {
+      "id": "scope-and-prioritize-work",
+      "entry": "entries/scope-and-prioritize-work.json"
+    },
+    {
+      "id": "scope-and-prioritize-work-conformance",
+      "entry": "entries/scope-and-prioritize-work-conformance.json"
+    },
+    {
+      "id": "skill-authoring-and-evaluation",
+      "entry": "entries/skill-authoring-and-evaluation.json"
+    },
+    {
+      "id": "skill-authoring-and-evaluation-conformance",
+      "entry": "entries/skill-authoring-and-evaluation-conformance.json"
+    },
+    {
+      "id": "source-to-delivery-check",
+      "entry": "entries/source-to-delivery-check.json"
+    },
+    {
+      "id": "source-to-delivery-check-conformance",
+      "entry": "entries/source-to-delivery-check-conformance.json"
+    },
+    {
+      "id": "task-continuity",
+      "entry": "entries/task-continuity.json"
+    },
+    {
+      "id": "task-continuity-conformance",
+      "entry": "entries/task-continuity-conformance.json"
+    },
+    {
+      "id": "verification-plan",
+      "entry": "entries/verification-plan.json"
+    },
+    {
+      "id": "verification-plan-conformance",
+      "entry": "entries/verification-plan-conformance.json"
+    }
+  ]
+}

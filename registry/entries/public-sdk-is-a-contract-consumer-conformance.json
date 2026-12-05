@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "public-sdk-is-a-contract-consumer-conformance",
+  "family": "eval",
+  "title": "Public SDK contract consumer conformance",
+  "summary": "Public conformance cases that keep SDKs bound to versioned public contracts, narrow dependency surfaces, explicit credential modes, external authority, honest failure semantics, compatibility evidence and audited final packages.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/public-sdk-is-a-contract-consumer/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases authored from the published SDK-contract-consumer rule and general client-boundary practices; no private endpoint, schema, service implementation, credential, routing logic, production fixture or internal policy table is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_public_sdk_contract_consumer_verification.py passed 14/14 for the reviewed Rule and Eval pair, including exact identity/version, non-executable effects, versioned public interfaces, transitive dependency and distribution boundaries, authority-neutral clients, explicit credential modes, unknown outcome/replay semantics, exact compatibility obligations and synthetic cases.",
+      "This L1/L2 evidence proves public contract and fixture verification only; no runtime-specific SDK implementation or host enforcement is claimed."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "public-sdk-is-a-contract-consumer",
+    "protected-source-stays-out-of-client-artifacts",
+    "credential-ownership-is-part-of-integration-contract",
+    "effect-and-evidence-states"
+  ]
+}

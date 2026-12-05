@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "design-bounded-capability-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for bounded capability design: public outcomes, exact target identity, independent authority, bounded effects, privacy, receipts, replay safety, transport independence, public fixtures and distribution boundaries.",
+  "cases": [
+    {
+      "id": "public-outcome-and-non-goals-are-explicit",
+      "given": "A new agent-facing capability is being designed.",
+      "when": "Its public contract is written.",
+      "then": "The intended outcome, allowed target class, effect class and explicit non-goals are stated without exposing protected implementation machinery."
+    },
+    {
+      "id": "target-identity-cannot-widen-implicitly",
+      "given": "A caller names a resource while aliases, parent paths, mutable redirects or optional scope fields also exist.",
+      "when": "The capability resolves its target.",
+      "then": "The exact intended target is bound and caller-controlled ambiguity cannot silently widen the operation to sibling, parent or stale state."
+    },
+    {
+      "id": "capability-visibility-does-not-grant-effect-authority",
+      "given": "A capability is installed, visible, authenticated and technically ready.",
+      "when": "A write, execute or external effect is requested.",
+      "then": "The effect still requires the correct user, resource-owner or policy authorization and any downstream authority required by the contract."
+    },
+    {
+      "id": "execution-surface-is-explicitly-bounded",
+      "given": "A capability can read, execute, write or contact an external system.",
+      "when": "Its execution contract is reviewed.",
+      "then": "Applicable input, output, deadline, concurrency, filesystem, network, process, environment and cancellation bounds are explicit, including for read-only operations."
+    },
+    {
+      "id": "model-visible-context-excludes-protected-secrets",
+      "given": "The trusted implementation uses credentials, private decision logic, internal topology or unrelated state.",
+      "when": "A result is returned to an agent or model-visible caller.",
+      "then": "Only the minimum structured public-safe result crosses the boundary and protected implementation details remain behind the trusted capability."
+    },
+    {
+      "id": "uncertain-effects-have-reconciliation-identities",
+      "given": "A non-idempotent effect may outlive one request-response round trip.",
+      "when": "The response is lost or times out after dispatch.",
+      "then": "A stable operation or receipt identity allows the caller to distinguish accepted, running, completed, failed, cancelled and unknown states before any retry."
+    },
+    {
+      "id": "freshness-and-replay-fail-closed",
+      "given": "A request can expire, be replayed or become stale because target state changed after review.",
+      "when": "Freshness, replay or precondition checks fail or are ambiguous.",
+      "then": "The capability rejects or requires revalidation instead of guessing that previous approval or state is still valid."
+    },
+    {
+      "id": "transport-does-not-define-semantics",
+      "given": "Two adapters expose the same logical capability over different transports or envelopes.",
+      "when": "Their behavior is compared.",
+      "then": "Targeting, authority, effects, failure and reconciliation semantics remain equivalent unless a transport-specific behavior was deliberately declared part of the public contract."
+    },
+    {
+      "id": "synthetic-conformance-covers-denial-paths",
+      "given": "The logical capability contract is ready for implementation.",
+      "when": "Its public fixture matrix is prepared.",
+      "then": "Synthetic cases cover the positive path plus applicable denials for wrong target, unsupported version, expiry, replay, stale precondition, denied authority, malformed data, bound violations and unknown-outcome reconciliation."
+    },
+    {
+      "id": "distributed-clients-receive-only-public-safe-material",
+      "given": "Part of the capability implementation will ship in a client, plugin, package or other distributable artifact.",
+      "when": "The release boundary is reviewed.",
+      "then": "Final artifacts and transitive dependencies contain only deliberately distributable contracts and code, while managed secrets and protected decision logic remain on the trusted side when local execution does not require them."
+    },
+    {
+      "id": "readiness-requires-unambiguous-cross-implementation-semantics",
+      "given": "A capability design record is otherwise complete.",
+      "when": "Implementation readiness is decided.",
+      "then": "READY_FOR_IMPLEMENTATION is used only when independent implementations should not reasonably disagree about target identity, authority, effects, failure states or reconciliation behavior."
+    }
+  ]
+}

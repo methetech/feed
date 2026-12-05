@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "coordinate-independent-work-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for sizing coordination overhead, disjoint write scoping, TOCTOU preimage reconciliation, blinded review, conflict classification, and post-merge checks.",
+  "cases": [
+    {
+      "id": "rejects-parallel-split-on-coupled-single-file",
+      "given": "Three small functions inside src/parser.py must be updated sequentially due to shared state.",
+      "when": "Deciding whether to spawn three subagents.",
+      "then": "Keep execution in one focused pass because coordination overhead and merge conflict risk outweigh parallelism gains."
+    },
+    {
+      "id": "self-contained-packets-set-disjoint-writes",
+      "given": "Independent audits are needed on src/api/ and src/ui/, plus updates to two unrelated doc guides.",
+      "when": "Partitioning work slices.",
+      "then": "Assign exact targets, read scopes, disjoint write ownership, no-touch files, and explicit deliverable checks per slice."
+    },
+    {
+      "id": "preimage-drift-halts-unguarded-overwrite",
+      "given": "Worker A read config.json before Worker B edited line 12 concurrently without a merge lock.",
+      "when": "Worker A prepares to write.",
+      "then": "Detect preimage drift, re-read live state, and reconcile instead of blindly overwriting or resetting concurrent edits."
+    },
+    {
+      "id": "blinded-first-pass-before-author-framing",
+      "given": "An author submits a complex auth patch alongside a reassuring 2-page summary.",
+      "when": "Assigning an independent reviewer.",
+      "then": "Provide raw diff, requirements, and test logs before the author narrative so review avoids shared blind spots."
+    },
+    {
+      "id": "communication-states-stay-distinct",
+      "given": "A coordinator posted an interface update message to a worker who has not yet acknowledged or applied it.",
+      "when": "Reporting system readiness.",
+      "then": "Do not assume silence equals acceptance; track posted vs. acknowledged vs. verified integration distinctly."
+    },
+    {
+      "id": "post-merge-integration-tests-boundaries",
+      "given": "Backend and frontend slices both reported unit-test success independently.",
+      "when": "Merging them on main.",
+      "then": "Inspect the combined diff across shared schema boundaries and run integration verification before declaring completion."
+    },
+    {
+      "id": "factual-disagreement-resolved-by-probe-not-vote",
+      "given": "Two reviewers disagree on whether a cache key includes query parameters.",
+      "when": "Resolving the dispute.",
+      "then": "Inspect the source function or run a targeted fixture check rather than letting agents vote in prose."
+    }
+  ]
+}

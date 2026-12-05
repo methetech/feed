@@ -1,0 +1,4 @@
+interface:
+  display_name: Resume Interrupted Work
+  short_description: Recover live state, constraints, and failed attempts safely
+  default_prompt: Verify live repository state before relying on summaries, restore active constraints and failed attempts, and choose the next safe action.

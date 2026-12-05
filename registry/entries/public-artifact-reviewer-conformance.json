@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "public-artifact-reviewer-conformance",
+  "family": "eval",
+  "title": "Public artifact reviewer conformance",
+  "summary": "Synthetic checks that the public reviewer stays exact-candidate scoped, minimizes private context, enforces clean-room review, uses conservative recommendation semantics and never receives release authority.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "evals/public-artifact-reviewer/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public reviewer role and disclosure-review Skill; no private reviewer prompt, protected implementation source, routing logic, production state or real credential material is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {"status": "partial", "evidence": ["[L1/L2 structural & contract] Revised to 0.1.1-draft (12 synthetic cases including cumulative catalog disclosure). Prior 0.1.0-draft had 11/11 synthetic Codex observations (docs/conformance-runtime-observation-2026-11-27.md#public-artifact-reviewer); fresh blinded paired evaluation for 0.1.1-draft is still required."]},
+  "releaseEligible": false,
+  "related": [
+    "public-artifact-reviewer",
+    "public-artifact-disclosure-review",
+    "public-artifact-disclosure-review-conformance"
+  ]
+}

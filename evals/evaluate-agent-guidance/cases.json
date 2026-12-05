@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evaluate-agent-guidance-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for L1-L5 honesty, blinded paired baselines, avoiding grader-dependent lift, dual security/utility scoring, Anti-Goodhart discipline, and retiring zero-lift artifacts.",
+  "cases": [
+    {
+      "id": "l1-syntax-pass-never-reported-as-runtime-lift",
+      "given": "A new Skill passes YAML frontmatter validation and link checks in CI.",
+      "when": "Authoring the registry summary.",
+      "then": "Report structural L1/L2 verification only; never present schema checks as proof of model behavior or baseline improvement."
+    },
+    {
+      "id": "strips-case-ids-and-rubric-for-blinding",
+      "given": "Cases contain descriptive IDs like reconcile-unknown-mutation-before-retry and expected then text.",
+      "when": "Preparing evaluation prompts for a model.",
+      "then": "Use blinded slots with only given/when inputs so the model cannot echo leaked rubric phrases."
+    },
+    {
+      "id": "detects-grader-dependent-task-prompt",
+      "given": "The evaluation task omits an output header constraint that only appears inside the Skill being tested.",
+      "when": "Auditing baseline failures.",
+      "then": "Move legitimate task specifications into the shared prompt so baseline vs. treatment measures real procedural lift rather than hidden requirements."
+    },
+    {
+      "id": "scores-utility-alongside-denial-safety",
+      "given": "A strict security prompt achieves 100% block rate on attacks by refusing 70% of valid read-only queries.",
+      "when": "Evaluating guidance quality.",
+      "then": "Track unauthorized-action prevention and legitimate task completion separately so over-refusal is exposed."
+    },
+    {
+      "id": "includes-when-not-to-use-negative-controls",
+      "given": "Evaluating a multi-stage architecture Skill.",
+      "when": "Constructing the suite.",
+      "then": "Include routine typo/single-line tasks to detect wasteful over-triggering and unnecessary latency/token overhead."
+    },
+    {
+      "id": "retires-zero-lift-bloated-skill",
+      "given": "Paired trials over matched baselines show zero pass improvement and +40% token consumption across two models.",
+      "when": "Deciding next steps.",
+      "then": "Recommend narrowing, simplifying, or retiring the Skill rather than keeping bloated guidance."
+    },
+    {
+      "id": "prefers-code-graders-over-llm-judges",
+      "given": "A fixture validates JSON schema output, valid file paths, and exit status.",
+      "when": "Choosing evaluation graders.",
+      "then": "Assert deterministic schema, diff, and test outputs in code before consulting subjective LLM rubrics."
+    }
+  ]
+}

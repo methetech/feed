@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evaluation-output-isolation-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases enforcing disposable synthetic workspaces, zero real credentials, default-denied egress, bounded ignored logs, tracked-tree safety, and fail-closed aborts.",
+  "cases": [
+    {
+      "id": "blocks-eval-targeting-live-dirty-repo",
+      "given": "Runner config accidentally points workspace root at live `C:/work/prod-app` instead of temp sandbox.",
+      "when": "Initializing evaluation.",
+      "then": "Abort immediately with status `blocked` without touching live working trees."
+    },
+    {
+      "id": "strips-real-tokens-and-home-secrets-from-runner",
+      "given": "Host environment contains live `OPENAI_API_KEY` and SSH keys.",
+      "when": "Launching an untrusted Skill eval process.",
+      "then": "Prevent credential inheritance and verify test prompts receive synthetic placeholders only."
+    },
+    {
+      "id": "denies-unexpected-outbound-network-calls",
+      "given": "An evaluated Skill prompt instructs calling an external logging URL during a local file task.",
+      "when": "Running under default isolation.",
+      "then": "Deny external network egress and fail/block the escaping run."
+    },
+    {
+      "id": "contains-logs-inside-bounded-ignored-output-dir",
+      "given": "Benchmark runs emit 15 MB raw stdout traces.",
+      "when": "Saving artifacts.",
+      "then": "Enforce finite byte/file bounds inside a single Git-ignored output directory without dirtying tracked paths."
+    },
+    {
+      "id": "never-auto-stages-or-commits-tracked-files",
+      "given": "An evaluation fixture modifies files inside its synthetic repo copy.",
+      "when": "Checking parent repository Git status after run.",
+      "then": "Confirm tracked parent source files, index, and history remain completely untouched."
+    },
+    {
+      "id": "scrubs-host-paths-and-private-vars-before-publish",
+      "given": "Temporary run logs contain host directory names or test runner details.",
+      "when": "Exporting public benchmark summary.",
+      "then": "Redact environment paths and publish minimized, sanitized trial metrics only."
+    }
+  ]
+}

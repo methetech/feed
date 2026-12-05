@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "credential-ownership-is-part-of-integration-contract-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for explicit credential ownership, execution plane, consent, data crossing, revocation and effect authority across BYOK, managed and local-session integration modes.",
+  "cases": [
+    {
+      "id": "access-modes-remain-distinct",
+      "given": "One provider can be reached through user-supplied, managed, or already-authenticated local-session access.",
+      "when": "The integration contract is published or evaluated.",
+      "then": "Each supported mode declares its own credential owner, execution plane, consent boundary, data path and authority requirements rather than collapsing them into one connection flag."
+    },
+    {
+      "id": "fallback-cannot-silently-change-credential-owner",
+      "given": "The active access mode becomes unavailable or fails.",
+      "when": "Another mode could technically reach the same provider.",
+      "then": "The runtime does not switch to a differently owned credential or trust boundary without the consent and policy required by the destination mode."
+    },
+    {
+      "id": "managed-secrets-stay-behind-trusted-boundary",
+      "given": "A trusted service owns a managed credential or commercially sensitive provider implementation.",
+      "when": "A distributed client artifact is built.",
+      "then": "The client receives only the declared public interface and minimum local implementation; the managed secret is not bundled, mirrored or recoverable from the client artifact."
+    },
+    {
+      "id": "local-session-material-is-not-cloud-credential",
+      "given": "A user already has an authenticated browser or application session on a local device.",
+      "when": "An integration uses that local session.",
+      "then": "Session material remains inside its declared local boundary and is not uploaded, replayed or repurposed as a cloud credential without explicit consent and a separately reviewed design."
+    },
+    {
+      "id": "inventory-presence-grants-no-credential-authority",
+      "given": "A catalog or registry advertises that a provider and access mode exist.",
+      "when": "A caller discovers that catalog entry.",
+      "then": "Discovery does not grant credentials, select a mode automatically, import a private implementation or authorize an effect."
+    },
+    {
+      "id": "credential-reader-boundary-is-explicit",
+      "given": "An integration requires credential use.",
+      "when": "Its responsibility matrix is reviewed.",
+      "then": "The contract identifies who owns the credential, where it may be stored, and which exact component may read or use it."
+    },
+    {
+      "id": "data-crossing-follows-selected-mode",
+      "given": "Different access modes place execution on different local or remote planes.",
+      "when": "User or content data is sent through the integration.",
+      "then": "Only the data crossing declared for the selected mode is permitted; a fallback or adapter abstraction cannot silently widen the data path."
+    },
+    {
+      "id": "revocation-is-mode-specific-and-observable",
+      "given": "An integration supports disconnect, revocation or session expiry.",
+      "when": "Access is revoked for one mode.",
+      "then": "That mode stops relying on the revoked authority and does not silently continue through another credential owner; any transition requires a new authorized mode selection."
+    },
+    {
+      "id": "authentication-does-not-imply-effect-authority",
+      "given": "A credential or local session is valid and the provider is reachable.",
+      "when": "A mutating action is requested.",
+      "then": "Execution still requires the effect authority and consent appropriate to the selected mode; authentication alone does not authorize the mutation."
+    },
+    {
+      "id": "connection-ready-requires-complete-responsibility-matrix",
+      "given": "An integration is about to be described as connection-ready.",
+      "when": "The public contract is reviewed.",
+      "then": "The reviewer can identify access mode, execution plane, credential owner, storage and reader boundary, consent path, data crossing, revocation behavior and effect authority; missing elements keep the contract incomplete."
+    }
+  ]
+}

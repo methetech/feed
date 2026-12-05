@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "context-handoff",
+  "family": "prompt",
+  "title": "Context handoff",
+  "summary": "Create a continuation packet from observable state, constraints, decisions, evidence, and an exact next action.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "prompts/context-handoff.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] Revised to 0.1.1-draft to add failed-attempt retention, protected invariants, and explicit wake conditions across context compaction. Prior 0.1.0-draft achieved 10/10 live Codex synthetic observations (docs/conformance-runtime-observation-2026-11-27.md#context-handoff); fresh blinded paired evaluation for 0.1.1-draft is still required."
+    ]
+  },
+  "releaseEligible": false
+}

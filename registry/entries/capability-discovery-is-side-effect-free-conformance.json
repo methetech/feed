@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "capability-discovery-is-side-effect-free-conformance",
+  "family": "eval",
+  "title": "Capability discovery is side-effect-free conformance",
+  "summary": "Public conformance cases for descriptive catalogs, non-activating descriptor inspection, exact identity, separate readiness/authority, and effect-free refresh.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/capability-discovery-is-side-effect-free/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases authored from the public discovery rule and general catalog/descriptor safety practices; no private provider inventory, runtime status, module identity, credential flow, topology, or selection strategy is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "Artifact-specific verifier tests/test_capability_discovery_verification.py passed 10/10 against the current Rule/Eval pair, covering exact registry binding, version parity, explicit Eval relation, non-executable effect declarations, declarative discovery boundaries, exact identity and fail-closed lookup, readiness/authority separation, explicit live-inspection bounds, effect-free refresh, reviewed case IDs, and material case behavior.",
+      "Feed registry determinism, native-path integrity, Eval integrity, publication-readiness, release-readiness, and diff checks passed for this promotion."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "capability-discovery-is-side-effect-free",
+    "capability-authority-separation"
+  ]
+}

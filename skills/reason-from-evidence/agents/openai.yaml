@@ -1,0 +1,4 @@
+interface:
+  display_name: Reason from Evidence
+  short_description: Separate observations, inferences, hypotheses, and decisions
+  default_prompt: Separate observed facts, inferences, competing hypotheses, unknowns, and value choices before drawing a conclusion.

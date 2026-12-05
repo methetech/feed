@@ -1,0 +1,4 @@
+interface:
+  display_name: Diagnose and Verify Failures
+  short_description: Isolate root causes with discriminating checks and full-recovery verification
+  default_prompt: Separate co-occurring symptoms from root causes, run a minimal discriminating check, fix the cause without masking it, and verify full recovery.

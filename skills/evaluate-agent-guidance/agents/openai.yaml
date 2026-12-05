@@ -1,0 +1,4 @@
+interface:
+  display_name: Evaluate Agent Guidance
+  short_description: Measure real Skill and prompt lift with blinded paired comparisons
+  default_prompt: Design or audit a blinded baseline-vs-treatment evaluation with code-first graders, negative controls, and anti-Goodhart metrics.

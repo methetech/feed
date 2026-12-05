@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "skill-authoring-and-evaluation",
+  "family": "pack",
+  "title": "Skill authoring and evaluation",
+  "summary": "References-only Pack composing Feed Skills, prompts, rule, reviewer roles, workflow, security policies, and evaluation preset for authoring portable agent artifacts and testing paired baseline-vs-treatment lift safely.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "packs/skill-authoring-and-evaluation.json",
+  "disclosureClass": "PUBLIC-INTERFACE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room references-only composition of Feed-native public artifacts; adds ordering and constraints only, with no private implementation, credentials, or widened authority."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative pack to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "author-portable-agent-artifacts",
+    "evaluate-agent-guidance",
+    "public-artifact-disclosure-review",
+    "extract-reusable-lesson",
+    "record-experiment-outcome",
+    "review-release-evidence",
+    "repetition-requires-justification",
+    "evaluation-reviewer",
+    "public-artifact-reviewer",
+    "paired-skill-evaluation",
+    "artifact-install-boundary",
+    "evaluation-output-isolation",
+    "local-evaluation"
+  ]
+}

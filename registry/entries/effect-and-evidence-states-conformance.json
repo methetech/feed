@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "effect-and-evidence-states-conformance",
+  "family": "eval",
+  "title": "Effect and evidence states conformance",
+  "summary": "Public conformance cases that keep request, acceptance, queueing, execution, terminal outcome, uncertainty, freshness, authority, and independent verification distinct.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/effect-and-evidence-states/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic public conformance cases authored from the published effect-and-evidence policy and general distributed-systems evidence semantics; no private queue protocol, retry threshold, runtime topology, or production state machine is embedded."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_effect_and_evidence_states_verification.py binds the exact 10-case obligation set to the effect-and-evidence policy contract.",
+      "scripts/check_eval_integrity.py validates fixture identity, structure, uniqueness and registry binding.",
+      "evals/effect-and-evidence-states/cases.json includes explicit unknown-outcome, stale-evidence, authority-separation, supersession and failure-versus-unknown cases."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "effect-and-evidence-states",
+    "evidence-first-change-loop",
+    "capability-authority-separation"
+  ]
+}

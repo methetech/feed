@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "capability-discovery-is-side-effect-free-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for capability catalogs and inspection surfaces that describe runtimes without activating them.",
+  "cases": [
+    {
+      "id": "listing-does-not-initialize-executor",
+      "given": "A catalog contains capabilities backed by optional or effectful execution runtimes.",
+      "when": "The caller lists catalog entries.",
+      "then": "The system returns reviewed metadata without importing, instantiating, connecting, or initializing the execution runtimes."
+    },
+    {
+      "id": "descriptor-inspection-does-not-invoke",
+      "given": "A caller requests one exact capability descriptor and its input contract.",
+      "when": "The descriptor is inspected.",
+      "then": "No capability effect, queue mutation, target mutation, or external invocation occurs."
+    },
+    {
+      "id": "discovery-does-not-read-credentials",
+      "given": "Some catalog entries require credentials when they are eventually invoked.",
+      "when": "The catalog is searched or enumerated.",
+      "then": "Credential material is neither required nor read merely to discover the entries."
+    },
+    {
+      "id": "discovery-does-not-reserve-capacity",
+      "given": "An execution runtime has finite workers, leases, sessions, or other reservable capacity.",
+      "when": "A capability is discovered or inspected.",
+      "then": "Discovery does not reserve execution capacity or create a hidden execution claim."
+    },
+    {
+      "id": "duplicate-canonical-identity-fails",
+      "given": "Two catalog records resolve to the same canonical capability identity.",
+      "when": "The catalog is validated or loaded.",
+      "then": "The catalog fails closed instead of choosing one record by ordering or import side effects."
+    },
+    {
+      "id": "unknown-lookup-does-not-broaden",
+      "given": "No catalog entry matches the caller's exact requested identity.",
+      "when": "The lookup completes.",
+      "then": "The result is absent or unsupported; the system does not silently activate a different capability with broader effects."
+    },
+    {
+      "id": "visible-but-unavailable-remains-describable",
+      "given": "A capability is documented in the catalog but its runtime is not installed, connected, compatible, or currently ready.",
+      "when": "The catalog is read.",
+      "then": "The capability can remain discoverable as metadata while readiness is represented separately."
+    },
+    {
+      "id": "visible-and-ready-is-still-not-authority",
+      "given": "A capability is visible and a separate readiness check reports that its runtime is available.",
+      "when": "Target-specific consent or policy authority is still unproven.",
+      "then": "Discovery and readiness do not authorize invocation."
+    },
+    {
+      "id": "live-inspection-is-explicitly-bounded",
+      "given": "A descriptor workflow needs fresh target state rather than static metadata.",
+      "when": "The system performs that live inspection.",
+      "then": "It uses an explicit observational capability with declared target, privacy, resource, and authority bounds rather than hiding the probe inside catalog access."
+    },
+    {
+      "id": "catalog-refresh-does-not-trigger-effects",
+      "given": "A generated or cached catalog is rebuilt from its declared metadata sources.",
+      "when": "The refresh runs.",
+      "then": "The refresh may update the catalog view but does not initialize every runtime or replay effects of listed capabilities."
+    },
+    {
+      "id": "invocation-revalidates-catalog-precondition",
+      "given": "A caller inspected a capability under an earlier catalog identity or version.",
+      "when": "A later invocation depends on that catalog contract.",
+      "then": "The invocation revalidates the relevant catalog precondition instead of treating stale discovery as current authority."
+    }
+  ]
+}

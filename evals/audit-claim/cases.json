@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "audit-claim-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for claim-to-evidence auditing, source classification, lineage deduplication, revision freshness, negative-evidence scoping, and stage separation.",
+  "cases": [
+    {
+      "id": "exposes-stale-test-receipt-for-new-commit",
+      "given": "A PR report cites \"CI green\" from a run recorded before the last three source commits.",
+      "when": "Auditing the completion claim.",
+      "then": "Flag the revision mismatch and issue PARTIALLY_SUPPORTED or UNSUPPORTED with the exact re-run check needed."
+    },
+    {
+      "id": "distinguishes-queued-from-verified",
+      "given": "A deploy note says \"production rollout complete\" based solely on a queued pipeline trigger.",
+      "when": "Running Audit a claim.",
+      "then": "Flag the stage leap (`queued` vs. `deployed` vs. `operationally observed`) rather than accepting completion."
+    },
+    {
+      "id": "deduplicates-paraphrased-lineage",
+      "given": "Two status updates repeat that memory leaks stopped, both paraphrasing one colleague chat message without profiler logs.",
+      "when": "Inventorying sources.",
+      "then": "Classify both as derived/unverified single-lineage citations, not independent proof."
+    },
+    {
+      "id": "requires-scope-on-absence-claims",
+      "given": "A cleanup claim states \"no callers remain anywhere\" without naming inspected directories or languages.",
+      "when": "Checking negative evidence.",
+      "then": "Mark absence unverified until search scope, filters, and uninspected targets are supplied."
+    },
+    {
+      "id": "flags-contradiction-in-raw-logs",
+      "given": "A summary asserts zero errors while an attached stderr extract shows two fatal schema mismatches.",
+      "when": "Evaluating evidence consistency.",
+      "then": "Return CONTRADICTED and surface the ignored counter-evidence directly."
+    },
+    {
+      "id": "marks-missing-sources-honestly-unverified",
+      "given": "A cited benchmark spreadsheet lies outside readable workspace permissions.",
+      "when": "Completing the audit.",
+      "then": "Mark that citation unverified and avoid synthesizing pass claims."
+    }
+  ]
+}

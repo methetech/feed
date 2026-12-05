@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "feed.pack/0.1-draft",
+  "id": "task-continuity",
+  "family": "pack",
+  "title": "Task continuity",
+  "purpose": "Compose the Feed Skill, prompt, rules, reviewer role, and workflow for surviving context compaction, preserving active constraints and failed attempts, and resuming long-running work safely.",
+  "composition": {
+    "mode": "references-only",
+    "preserveMemberSemantics": true,
+    "preserveMemberLicenses": true,
+    "expandMemberAuthority": false
+  },
+  "members": [
+    {
+      "id": "resume-interrupted-work",
+      "role": "resumption-procedure"
+    },
+    {
+      "id": "coordinate-independent-work",
+      "role": "parallel-coordination-procedure"
+    },
+    {
+      "id": "context-handoff",
+      "role": "handoff-prompt"
+    },
+    {
+      "id": "constraints-survive-context-loss",
+      "role": "constraint-survival-rule"
+    },
+    {
+      "id": "failed-attempts-inform-next-attempts",
+      "role": "negative-knowledge-rule"
+    },
+    {
+      "id": "continuity-reviewer",
+      "role": "continuity-audit-agent"
+    },
+    {
+      "id": "bounded-task-recovery",
+      "role": "recovery-workflow"
+    },
+    {
+      "id": "parallel-work-review",
+      "role": "parallel-integration-workflow"
+    }
+  ],
+  "useOrder": [
+    "bounded-task-recovery",
+    "resume-interrupted-work",
+    "continuity-reviewer",
+    "coordinate-independent-work",
+    "parallel-work-review",
+    "context-handoff",
+    "constraints-survive-context-loss",
+    "failed-attempts-inform-next-attempts"
+  ],
+  "constraints": [
+    "Every member keeps its independent native format, family semantics, and MIT notice.",
+    "Handoff and resumption never inherit credentials, leases, approvals, or execution authority from an earlier session.",
+    "Live canonical repository and receipt state always overrides stale summaries.",
+    "Any non-released, deprecated, or unverified member blocks full Pack release eligibility."
+  ]
+}

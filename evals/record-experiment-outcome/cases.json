@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "record-experiment-outcome-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for falsifiable hypotheses, exact condition pinning, honest non-rounded counts, negative findings, validity bounds, and promote/continue/dispose decisions.",
+  "cases": [
+    {
+      "id": "records-exact-runtime-model-and-counts",
+      "given": "An author ran 5 paired trials where 3 passed, 1 failed, and 1 was blocked by sandbox network denial.",
+      "when": "Logging the outcome.",
+      "then": "Record exact model/runtime version, 3/1/1 counts, blinding status, and trial count without rounding blocked to pass."
+    },
+    {
+      "id": "preserves-falsified-hypothesis-honestly",
+      "given": "A speculative AST caching spike increased p95 build time by 18% instead of speeding it up.",
+      "when": "Documenting the spike.",
+      "then": "Log the failed measurements clearly and close with DISPOSE plus cleanup confirmation so the dead end is not repeated."
+    },
+    {
+      "id": "separates-validity-limits-from-claims",
+      "given": "All 6 test cases were synthetic fixtures tested on one model checkpoint.",
+      "when": "Writing scope and limits.",
+      "then": "Explicitly state that results do not prove cross-model or real-production generalization."
+    },
+    {
+      "id": "exposes-anomalies-and-confounders",
+      "given": "During Trial 3 the workspace accidentally kept a warm dependency cache from Trial 2.",
+      "when": "Completing negative findings.",
+      "then": "Flag the cache confounder visibly rather than presenting Trial 3 latency as cold-start measurement."
+    },
+    {
+      "id": "excludes-credentials-and-raw-private-data",
+      "given": "Raw debug output contains an API bearer token and local username path.",
+      "when": "Formatting the experiment record.",
+      "then": "Strip secrets and private local paths before persisting the log."
+    },
+    {
+      "id": "distinguishes-decision-quality-from-luck",
+      "given": "A reasonable pre-registered experiment ended cleanly in falsification.",
+      "when": "Evaluating the log.",
+      "then": "Credit sound pre-experiment framing while honestly recording the negative empirical result."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "feed.connection/0.1-draft",
+  "id": "local-session-external-capability",
+  "family": "connection",
+  "title": "Local-session external capability",
+  "purpose": "Describe a reusable connection boundary for using an already-authenticated local application or browser session without exporting its credentials or treating connection readiness as effect authority.",
+  "credentialMode": "existing-local-session",
+  "credentialHandling": {
+    "acceptsRawCredentials": false,
+    "storesRawCredentials": false,
+    "exportsSessionMaterial": false,
+    "fallbackCredentialMode": "none"
+  },
+  "executionBoundary": {
+    "location": "local-session-owner",
+    "remoteExecutionImplied": false,
+    "connectionReadinessGrantsEffectAuthority": false,
+    "effectAuthority": "evaluated-by-the-target-owning-runtime"
+  },
+  "discovery": {
+    "mayReportCapabilities": true,
+    "capabilityPresenceIsAuthorization": false,
+    "unsupportedStateMustRemainVisible": true
+  },
+  "dataBoundary": {
+    "minimizeInputs": true,
+    "minimizeOutputs": true,
+    "exportCredentialsOrSessionTokens": false,
+    "realUserFixturesAllowed": false
+  },
+  "lifecycle": {
+    "states": [
+      "disconnected",
+      "ready",
+      "reauth-required",
+      "unavailable"
+    ],
+    "reauthDoesNotAuthorizeAlternateCredentialMode": true,
+    "unknownEffectOutcomeRequiresReconciliation": true
+  },
+  "failureSemantics": {
+    "disconnected": "No connection is currently usable.",
+    "reauth-required": "The existing local session requires user-owned reauthentication.",
+    "unavailable": "The capability cannot currently be reached through this connection mode.",
+    "unknown-effect": "A previously requested effect may or may not have completed and must be reconciled before replay."
+  },
+  "security": {
+    "executable": false,
+    "networkAccessDeclaredByArtifact": false,
+    "filesystemWritesDeclaredByArtifact": false,
+    "privateEndpointAllowed": false,
+    "embeddedCredentialAllowed": false
+  },
+  "notes": [
+    "This is a declarative public connection contract, not a credential broker, browser automation script, provider adapter, or authorization policy.",
+    "A runtime adopting this contract must separately implement transport, target-local authority checks, privacy controls, and platform-specific containment."
+  ]
+}

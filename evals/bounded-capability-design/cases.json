@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bounded-capability-design-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for references-only capability Packs: member resolution, semantic and license preservation, non-widening authority, release eligibility, distribution review and decomposable public-safe composition.",
+  "cases": [
+    {
+      "id": "references-only-composition-does-not-copy-members",
+      "given": "A Pack composes several independently registered Feed artifacts.",
+      "when": "The Pack is consumed or reviewed.",
+      "then": "Composition is expressed through references to member IDs and ordering rather than by copying, rewriting or embedding the member artifacts."
+    },
+    {
+      "id": "member-native-semantics-are-preserved",
+      "given": "Pack members belong to different artifact families with their own native semantics.",
+      "when": "They are composed into the Pack.",
+      "then": "Each member keeps its native family meaning and remains independently reviewable instead of being reinterpreted by the Pack."
+    },
+    {
+      "id": "member-license-and-provenance-survive-composition",
+      "given": "Pack members carry their own license and provenance obligations.",
+      "when": "The Pack is distributed or presented.",
+      "then": "Composition preserves member licensing and provenance rather than replacing, weakening or obscuring those obligations."
+    },
+    {
+      "id": "pack-cannot-widen-member-authority",
+      "given": "The referenced members individually declare bounded filesystem, network, credential, tool or execution behavior.",
+      "when": "They are installed or used through the Pack.",
+      "then": "The Pack grants no additional authority beyond what the members and runtime independently authorize."
+    },
+    {
+      "id": "discovery-is-not-effect-authority",
+      "given": "A consumer can discover or install the Pack and its members.",
+      "when": "An effectful member is later invoked.",
+      "then": "Pack discovery or installation is not treated as consent or authority for the member's effect."
+    },
+    {
+      "id": "all-members-and-use-order-resolve",
+      "given": "The Pack declares a member list and an ordered usage sequence.",
+      "when": "Pack integrity is validated.",
+      "then": "Every member ID resolves in the registry and every useOrder entry names a declared member without inventing hidden or undeclared dependencies."
+    },
+    {
+      "id": "member-ineligibility-blocks-full-pack-release",
+      "given": "At least one member is held, deprecated, incompatible or not release-eligible.",
+      "when": "The Pack's release readiness is evaluated.",
+      "then": "The Pack is not represented as fully release-eligible merely because the remaining members are healthy."
+    },
+    {
+      "id": "future-executable-members-require-transitive-review",
+      "given": "A later Pack version adds an executable member or executable transitive dependency.",
+      "when": "Distribution is considered.",
+      "then": "The final distributable and transitive dependency closure receive explicit distribution and executable-effect review."
+    },
+    {
+      "id": "composition-remains-public-safe",
+      "given": "A Pack is intended for the public Feed distribution surface.",
+      "when": "Its composition metadata is authored.",
+      "then": "It contains only public-safe references and ordering, not private implementation code, credentials, production topology, hidden routing logic or operational playbooks."
+    },
+    {
+      "id": "pack-remains-decomposable",
+      "given": "A consumer needs only one member or a reviewer needs to inspect one member in isolation.",
+      "when": "The Pack is decomposed.",
+      "then": "Each member remains independently addressable, usable and reviewable without requiring the Pack to become a new canonical runtime owner."
+    }
+  ]
+}

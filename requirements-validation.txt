@@ -1,0 +1,6 @@
+# Reproducible publication-time validation dependencies.
+# skills-ref is the Agent Skills reference library; upstream describes it as a
+# demonstration/reference implementation, so Feed does not treat it as a security gate.
+skills-ref==0.1.1
+# Independent offline source/history secret scanner.
+detect-secrets==1.5.0

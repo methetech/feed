@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evidence-first-repo-work",
+  "family": "skill",
+  "title": "Evidence-first repository work",
+  "summary": "Inspect and change live repositories without guessing about target state, dirty work, execution, or verification.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/evidence-first-repo-work/SKILL.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Clean-room public re-authoring of general engineering practices; no private implementation source is embedded."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Native SKILL.md format validation only; runtime-specific tool availability, permissions and execution behavior are not claimed."
+    }
+  ],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_evidence_first_repo_work_verification.py binds the exact Skill version to its reviewed behavioral obligations and negative/uncertain-outcome conformance cases.",
+      "[L1 structural] scripts/validate_skills_ref.py passes with the pinned skills-ref 0.1.1 dependency declared in requirements-validation.txt.",
+      "[L1 structural] scripts/check_skill_integrity.py passes for contained local references, symlink policy and the SKILL.md size bound.",
+      "[L2 contract] evals/evidence-first-repo-work/cases.json contains the reviewed public conformance suite for the current artifact version. Live version-pinned runtime and paired baseline evaluation (L3-L5) have not yet been recorded."
+    ]
+  },
+  "releaseEligible": false
+}

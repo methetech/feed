@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-architecture-tradeoffs",
+  "family": "skill",
+  "title": "Review architecture tradeoffs",
+  "summary": "Compare concrete architectural alternatives — including keeping the existing design — across ownership, coupling, lifecycle maintenance cost, reversibility, dependency direction, and explicit reopen triggers.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "skills/review-architecture-tradeoffs/SKILL.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public practice authored from general software architecture decision records, coupling/ownership analysis, and lifecycle-cost engineering principles; no private implementation source is embedded."
+  },
+  "compatibility": [
+    {
+      "runtime": "Agent Skills",
+      "version": "skills-ref 0.1.1 validator baseline",
+      "status": "native",
+      "limitations": "Format-compatible baseline (skills-ref 0.1.1) only; runtime installation, activation, and behavioral evaluation remain separate."
+    }
+  ],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "partial",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft Skill to its core obligations and synthetic conformance suite; scripts/validate_skills_ref.py and scripts/check_skill_integrity.py validate native format and containment. Blinded runtime and paired baseline evaluation (L3-L5) have not yet been recorded."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "one-canonical-runtime-owner",
+    "isolated-experiment-promotion",
+    "protected-source-stays-out-of-client-artifacts",
+    "compare-alternatives",
+    "frame-decision"
+  ]
+}

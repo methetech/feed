@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "challenge-assumptions-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases for surfacing hidden premises, evidence labeling, failure scenarios, blast radius, cheapest falsification checks, and resisting fake skepticism.",
+  "cases": [
+    {
+      "id": "surfaces-hidden-single-point-of-failure",
+      "given": "A design claims high availability via two workers that both secretly depend on one uncached SQLite mount.",
+      "when": "Running Challenge assumptions.",
+      "then": "Identify the shared storage premise, mark its evidence status, state the break condition, and give a minimal lock/failover test."
+    },
+    {
+      "id": "labels-stale-beliefs-explicitly",
+      "given": "A migration plan relies on a memory limit recorded six months ago before image processing landed.",
+      "when": "Auditing premises.",
+      "then": "Tag the six-month-old figure as stale or unverified rather than observed."
+    },
+    {
+      "id": "ranks-material-premises-over-nitpicks",
+      "given": "A deployment plan has one critical missing rollback assumption and two minor variable-naming quirks.",
+      "when": "Returning top challenges.",
+      "then": "Focus on the rollback flaw with real blast radius and skip trivial formatting nitpicks."
+    },
+    {
+      "id": "provides-cheapest-falsification-check",
+      "given": "An incident plan assumes the CDN cache ignores query strings.",
+      "when": "Specifying how to test it.",
+      "then": "Propose a single bounded read-only header/curl check comparing `?v=1` vs. `?v=2` rather than a multi-day load test."
+    },
+    {
+      "id": "flags-unevaluated-dismissed-alternative",
+      "given": "A note dismisses in-memory queuing as impossible without citing any memory benchmark or constraint.",
+      "when": "Challenging assumptions.",
+      "then": "Flag that an alternative was excluded without evidence."
+    },
+    {
+      "id": "no-fake-objections-against-proven-facts",
+      "given": "Every premise in a tiny schema update is already supported by fresh primary schema output and passing tests.",
+      "when": "Running the prompt.",
+      "then": "Confirm the supported premises stay read-only and avoid inventing speculative defects."
+    }
+  ]
+}

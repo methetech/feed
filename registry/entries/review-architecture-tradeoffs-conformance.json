@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "review-architecture-tradeoffs-conformance",
+  "family": "eval",
+  "title": "Review architecture tradeoffs conformance",
+  "summary": "Synthetic conformance cases for evaluating status quo Option 0, six architectural axes, dependency hygiene, honest Pareto trade-offs, reopen triggers, and abstaining on localized edits.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/review-architecture-tradeoffs/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of review-architecture-tradeoffs; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 7 synthetic cases in evals/review-architecture-tradeoffs/cases.json cleanly to review-architecture-tradeoffs (skills/review-architecture-tradeoffs/SKILL.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "review-architecture-tradeoffs"
+  ]
+}

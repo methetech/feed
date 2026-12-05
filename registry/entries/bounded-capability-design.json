@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bounded-capability-design",
+  "family": "pack",
+  "title": "Bounded capability design",
+  "summary": "A references-only Pack that composes public-safe capability design, contract review, authority separation, bounded-read, cross-platform parity, and conformance artifacts without widening member authority.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "packs/bounded-capability-design.json",
+  "disclosureClass": "PUBLIC-INTERFACE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Composition of existing Feed-native public-safe artifacts only. The Pack adds references and ordering, not private implementation, hidden authority, credentials, topology, or operational logic."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "tests/test_bounded_pack_verification.py passed 11/11 against the exact current Pack and Eval: references-only composition, native member resolution, exact relation and order, non-widening authority, semantics and license preservation, nested cycle rejection, blocked ineligible/deprecated/unsupported members, and fail-closed effectful distribution.",
+      "The shared Pack validator runs from both publication readiness and catalog generation; the complete staging gate passed. This verifies declarative composition, not behavior of an installing runtime or authorization to release."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "design-bounded-capability",
+    "review-capability-contract",
+    "capability-authority-separation",
+    "read-only-is-not-unbounded",
+    "platform-parity-is-contract-parity",
+    "capability-authority-separation-conformance",
+    "read-only-is-not-unbounded-conformance",
+    "platform-parity-is-contract-parity-conformance"
+  ]
+}

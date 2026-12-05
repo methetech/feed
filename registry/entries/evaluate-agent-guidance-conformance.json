@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "evaluate-agent-guidance-conformance",
+  "family": "eval",
+  "title": "Evaluate agent guidance conformance",
+  "summary": "Synthetic conformance cases for L1-L5 honesty, blinded paired baselines, avoiding grader-dependent lift, dual security/utility scoring, Anti-Goodhart discipline, and retiring zero-lift artifacts.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/evaluate-agent-guidance/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of evaluate-agent-guidance; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 7 synthetic cases in evals/evaluate-agent-guidance/cases.json cleanly to evaluate-agent-guidance (skills/evaluate-agent-guidance/SKILL.md).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "evaluate-agent-guidance"
+  ]
+}

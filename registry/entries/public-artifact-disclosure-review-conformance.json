@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "public-artifact-disclosure-review-conformance",
+  "family": "eval",
+  "title": "Public artifact disclosure review conformance",
+  "summary": "Synthetic public checks that disclosure review is exact-candidate, provenance-aware, fail-closed across all five tests, explicit about model-visible and executable risk, and separate from release authority.",
+  "artifactVersion": "0.1.1-draft",
+  "nativePath": "evals/public-artifact-disclosure-review/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": ["Mete Avcı", "Me the Tech"],
+  "license": {"status": "approved", "identifier": "MIT"},
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Synthetic conformance cases authored from the deliberately public disclosure-review Skill and publication policy; no private implementation source, hidden prompt, operational transcript, protected topology or secret-bearing fixture is embedded."
+  },
+  "compatibility": [],
+  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_public_artifact_disclosure_review_verification.py binds the exact 12-case obligation set (including cumulative catalog disclosure) to the public disclosure-review Skill contract.",
+      "[L1 structural] scripts/check_eval_integrity.py validates fixture identity, structure, uniqueness and registry binding.",
+      "[L2 contract] evals/public-artifact-disclosure-review/cases.json includes exact-candidate, provenance, five-test fail-closed, cumulative catalog risk, unknown-result, model-visible secret, executable-effect, fresh-review and release-authority separation cases."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "public-artifact-disclosure-review",
+    "model-context-secret-boundary",
+    "capability-authority-separation"
+  ]
+}

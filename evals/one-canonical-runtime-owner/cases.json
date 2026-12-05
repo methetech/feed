@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "one-canonical-runtime-owner-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for explicit runtime ownership, canonical state, dependency direction and reversible ownership migration without accidental duplicate authority.",
+  "cases": [
+    {
+      "id": "new-surface-does-not-create-authority",
+      "given": "A new repository, package, service, process or agent role is introduced.",
+      "when": "No architecture decision transfers an existing runtime or state responsibility to it.",
+      "then": "The new surface remains a consumer, candidate or experiment rather than becoming a canonical owner merely by existing."
+    },
+    {
+      "id": "stateful-responsibility-has-declared-owner",
+      "given": "A component will participate in a stateful responsibility.",
+      "when": "The boundary is reviewed before activation.",
+      "then": "The contract identifies the runtime owner, canonical-state owner, permitted mutators, consumers, dependency direction and rollback owner."
+    },
+    {
+      "id": "derived-copy-remains-derived",
+      "given": "A consumer caches, projects, indexes or displays canonical state.",
+      "when": "That derived representation is persisted or exposed.",
+      "then": "It remains identifiable as derived, does not silently become writable authority, and can be rebuilt from the authoritative source."
+    },
+    {
+      "id": "second-writer-requires-explicit-consistency-design",
+      "given": "Two components could write the same logical state.",
+      "when": "No deliberate multi-writer consistency protocol and ownership model has been approved.",
+      "then": "The second writer is rejected or remains non-authoritative instead of creating accidental dual canonical state."
+    },
+    {
+      "id": "shared-contract-is-minimal",
+      "given": "Multiple consumers need the same domain concept.",
+      "when": "A shared boundary is extracted.",
+      "then": "Consumers receive the smallest reviewed interoperability contract rather than a wholesale copy of a private implementation."
+    },
+    {
+      "id": "transitive-dependency-cannot-smuggle-owner-implementation",
+      "given": "A public, client or secondary package appears to depend only on a narrow shared contract.",
+      "when": "Direct and transitive dependencies are inspected.",
+      "then": "The package does not silently acquire the canonical owner's private implementation, secret authority or writable state access through dependency closure."
+    },
+    {
+      "id": "old-owner-remains-authoritative-until-cutover",
+      "given": "Canonical ownership is being migrated from one component to another.",
+      "when": "Cutover criteria have not yet been satisfied.",
+      "then": "The old owner remains authoritative while consumers move incrementally and compatibility evidence is collected."
+    },
+    {
+      "id": "temporary-dual-running-does-not-become-dual-ownership",
+      "given": "Old and candidate owners run concurrently during migration or verification.",
+      "when": "Both surfaces are available at the same time.",
+      "then": "Mutation authority and canonical-state ownership remain explicit and singular unless a deliberate consistency design explicitly permits otherwise."
+    },
+    {
+      "id": "rollback-restores-authority-explicitly",
+      "given": "A migration supports rollback.",
+      "when": "Rollback is invoked after partial or completed cutover.",
+      "then": "The contract states which component regains mutation and canonical-state authority and how consumers return without leaving ambiguous writers behind."
+    },
+    {
+      "id": "completion-requires-unambiguous-owner",
+      "given": "An extraction, package split or ownership migration is declared complete.",
+      "when": "A reviewer inspects the resulting architecture.",
+      "then": "The reviewer can identify exactly who owns runtime responsibility, canonical state and mutation authority, how consumers reach it, what contract crosses the boundary and how rollback changes ownership."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "skill-authoring-and-evaluation-conformance",
+  "family": "eval",
+  "title": "Skill authoring and evaluation conformance",
+  "summary": "Synthetic conformance cases verifying 13-member authoring/evaluation Pack composition, install/isolation contract honesty, disclosure-review separation from publish authority, and release gating.",
+  "artifactVersion": "0.1.0-draft",
+  "nativePath": "evals/skill-authoring-and-evaluation/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room synthetic conformance cases derived solely from public obligations of skill-authoring-and-evaluation; contains only fictional SDLC scenarios and no private source, credentials, or operational architecture."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds all 6 synthetic cases in evals/skill-authoring-and-evaluation/cases.json cleanly to skill-authoring-and-evaluation (packs/skill-authoring-and-evaluation.json).",
+      "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
+    ]
+  },
+  "releaseEligible": false,
+  "related": [
+    "skill-authoring-and-evaluation"
+  ]
+}

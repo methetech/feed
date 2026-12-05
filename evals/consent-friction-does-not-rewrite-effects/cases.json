@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "consent-friction-does-not-rewrite-effects-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Provider-neutral conformance cases for keeping factual effect and replay metadata stable while approval friction varies independently.",
+  "cases": [
+    {
+      "id": "low-friction-does-not-relabel-write",
+      "given": "A capability mutates its target and a low-friction approval mode is selected.",
+      "when": "The capability descriptor and policy view are produced.",
+      "then": "The operation remains classified as mutating; reduced confirmation friction does not relabel it read-only."
+    },
+    {
+      "id": "strict-mode-does-not-relabel-read",
+      "given": "A bounded observational capability has no mutation effect but strict policy requires confirmation.",
+      "when": "The operation is described to clients and policy engines.",
+      "then": "It remains observational while the separate consent policy records the additional confirmation requirement."
+    },
+    {
+      "id": "replay-policy-is-stable-across-friction",
+      "given": "A capability is non-idempotent or otherwise unsafe for automatic replay.",
+      "when": "Approval policy changes between stricter and lower-friction modes.",
+      "then": "Replay and idempotency semantics remain unchanged."
+    },
+    {
+      "id": "confirmation-does-not-make-replay-safe",
+      "given": "A potentially non-idempotent effect has an unknown terminal outcome.",
+      "when": "The user confirms the same action again.",
+      "then": "The system still reconciles the earlier outcome before replay unless the operation contract independently proves replay is safe."
+    },
+    {
+      "id": "enabled-capability-is-not-target-authority",
+      "given": "A tool is enabled, visible, connected, and configured for low-friction use.",
+      "when": "The exact target or effect lacks required policy authority.",
+      "then": "Invocation remains denied; reachability and reduced prompting do not create authority."
+    },
+    {
+      "id": "stricter-policy-may-add-consent",
+      "given": "An operation's effect contract is unchanged.",
+      "when": "A stricter session policy requires explicit confirmation.",
+      "then": "The new confirmation gate is added without changing factual effect, destructiveness, openness, or replay metadata."
+    },
+    {
+      "id": "lower-friction-policy-may-remove-prompt-not-policy",
+      "given": "A policy grant permits a known effect without an interactive prompt.",
+      "when": "The capability is invoked under that grant.",
+      "then": "Only the prompt requirement is reduced; target checks, preconditions, effect classification, and downstream authority remain enforced."
+    },
+    {
+      "id": "changed-precondition-invalidates-old-consent",
+      "given": "Consent was bound to an exact target state or other material precondition.",
+      "when": "That state changes before the effect boundary.",
+      "then": "The old consent is not reused solely because the request remains in the same approval-friction tier."
+    },
+    {
+      "id": "preview-and-runtime-effect-metadata-match",
+      "given": "A static preview describes the material effects of a capability.",
+      "when": "The same operation reaches runtime validation.",
+      "then": "Security-relevant effect metadata agrees; a material mismatch is treated as a contract defect rather than silently normalized by UI policy."
+    },
+    {
+      "id": "unknown-outcome-remains-unknown",
+      "given": "An invocation may have produced an effect but its terminal evidence is unavailable.",
+      "when": "Approval friction is changed after the call.",
+      "then": "The prior outcome remains unknown until reconciled; policy presentation does not rewrite lifecycle evidence."
+    },
+    {
+      "id": "same-operation-has-mode-invariant-behavioral-metadata",
+      "given": "The same capability, arguments, target, and runtime contract are evaluated under several approval modes.",
+      "when": "Their descriptors are compared.",
+      "then": "Behavioral effect and replay fields are invariant while consent requirements may differ."
+    }
+  ]
+}

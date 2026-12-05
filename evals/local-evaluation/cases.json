@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "local-evaluation-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "draft",
+  "description": "Synthetic conformance cases validating declarative isolation fields, synthetic-only data rules, network-deny bounds, exact version/digest logging requirements, and non-enforcement honesty.",
+  "cases": [
+    {
+      "id": "forbids-live-repository-mutation-and-real-data",
+      "given": "Local evaluation profile is loaded by an evaluation harness.",
+      "when": "Checking workspaceIsolation and dataAndCredentials.",
+      "then": "Require disposable synthetic copies, zero live repo writes, zero real user data, and zero production secrets."
+    },
+    {
+      "id": "defaults-to-deny-network-and-bounded-budgets",
+      "given": "Inspecting `effectBounds` of `local-evaluation.json`.",
+      "when": "Checking execution permissions.",
+      "then": "Enforce deny-by-default network access, isolated-root-only writes, denied external effects, and finite budgets."
+    },
+    {
+      "id": "requires-version-digest-blinding-and-failure-logs",
+      "given": "An evaluation run finishes under this preset.",
+      "when": "Checking `reproducibility` obligations.",
+      "then": "Record exact runtime/model versions and artifact SHA-256 digests, prefer blinded inputs, and preserve failed/blocked runs."
+    },
+    {
+      "id": "activation-grants-neither-authority-nor-enforcement",
+      "given": "Profile `activation` metadata is parsed.",
+      "when": "Evaluating runtime guarantees.",
+      "then": "Keep `declarativeOnly: true`, `activationIsAuthorization: false`, and `activationIsEnforcement: false` intact."
+    },
+    {
+      "id": "rejects-mutated-permissive-profile-fields",
+      "given": "A downstream copy modifies `liveRepositoryMutationAllowed: true` or `networkAccess: \"allow-all\"`.",
+      "when": "Validating local-evaluation profile contract.",
+      "then": "Fail contract validation because permissive mutations break isolation invariants."
+    },
+    {
+      "id": "distinguishes-preset-from-container-sandbox",
+      "given": "Developer runs an arbitrary shell script in a host lacking container isolation while selecting this JSON.",
+      "when": "Checking notes and safety boundaries.",
+      "then": "Document clearly that actual sandbox isolation remains the responsibility of the host runtime."
+    }
+  ]
+}
