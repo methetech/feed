@@ -3,7 +3,7 @@
   "id": "decision-quality-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases verifying references-only Pack composition, non-widening read-only reviewer boundaries, selective loading constraints, DAG closure, and release-eligibility rules.",
   "cases": [
     {

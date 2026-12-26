@@ -3,7 +3,7 @@
   "id": "evaluation-reviewer-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for detecting unblinded rubric leaks, grader-dependent baseline bias, missing matched baselines, missing negative controls, L1-L5 inflation, and Goodhart risks.",
   "cases": [
     {

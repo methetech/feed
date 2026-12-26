@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Local-session external capability conformance",
   "summary": "Public conformance cases for credential non-export, readiness-versus-authority separation, explicit reauthentication, visible unsupported states, minimization, and unknown-outcome reconciliation.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/local-session-external-capability/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

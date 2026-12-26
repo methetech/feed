@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Evaluation output isolation conformance",
   "summary": "Synthetic conformance cases enforcing disposable synthetic workspaces, zero real credentials, default-denied egress, bounded ignored logs, tracked-tree safety, and fail-closed aborts.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/evaluation-output-isolation/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

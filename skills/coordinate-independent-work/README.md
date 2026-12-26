@@ -2,7 +2,7 @@
 
 Split and merge parallel engineering or review work safely by sizing coordination overhead, preventing concurrent write collisions, blinding independent reviews, and verifying real completion before integration.
 
-**Best for:** Multi-stream tasks, parallel subagents, separate branches/worktrees, and independent code or design reviews. **When not to use:** Small, tightly coupled, or single-file edits where splitting work adds more overhead and conflict risk than a single focused pass. **Status:** Source draft, not a supported catalog release.
+**Best for:** Multi-stream tasks, parallel subagents, separate branches/worktrees, and independent code or design reviews. **When not to use:** Small, tightly coupled, or single-file edits where splitting work adds more overhead and conflict risk than a single focused pass. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Split and merge parallel engineering or review work safely by sizing coordinatio
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 

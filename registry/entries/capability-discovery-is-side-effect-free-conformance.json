@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Capability discovery is side-effect-free conformance",
   "summary": "Public conformance cases for descriptive catalogs, non-activating descriptor inspection, exact identity, separate readiness/authority, and effect-free refresh.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/capability-discovery-is-side-effect-free/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

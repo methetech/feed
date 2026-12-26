@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Evaluate agent guidance conformance",
   "summary": "Synthetic conformance cases for L1-L5 honesty, blinded paired baselines, avoiding grader-dependent lift, dual security/utility scoring, Anti-Goodhart discipline, and retiring zero-lift artifacts.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/evaluate-agent-guidance/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "evaluate-agent-guidance"
   ]

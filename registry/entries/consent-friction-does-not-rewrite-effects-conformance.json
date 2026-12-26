@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Consent friction does not rewrite effects conformance",
   "summary": "Public conformance cases proving that approval friction may change consent requirements without falsifying effect, replay, or lifecycle semantics.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/consent-friction-does-not-rewrite-effects/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

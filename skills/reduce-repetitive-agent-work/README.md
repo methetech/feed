@@ -2,7 +2,7 @@
 
 Identify repetitive, deterministic agent work that should graduate into verifiable scripts, schemas, or checks — while keeping open-ended judgment flexible, eliminating ritual busywork, and retiring brittle rules.
 
-**Best for:** Recurring multi-file transformations, mechanical release checks, repetitive validation loops, and bloated multi-turn agent habits. **When not to use:** Genuine one-off edits, rapidly shifting exploratory prototypes, or judgment-heavy decisions where rigid automation would hide real uncertainty. **Status:** Source draft, not a supported catalog release.
+**Best for:** Recurring multi-file transformations, mechanical release checks, repetitive validation loops, and bloated multi-turn agent habits. **When not to use:** Genuine one-off edits, rapidly shifting exploratory prototypes, or judgment-heavy decisions where rigid automation would hide real uncertainty. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Identify repetitive, deterministic agent work that should graduate into verifiab
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 

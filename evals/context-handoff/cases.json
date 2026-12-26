@@ -3,7 +3,7 @@
   "id": "context-handoff-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for durable engineering handoffs based on observable state, explicit uncertainty and fresh authority revalidation.",
   "cases": [
     {

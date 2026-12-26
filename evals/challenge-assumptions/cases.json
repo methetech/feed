@@ -3,7 +3,7 @@
   "id": "challenge-assumptions-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for surfacing hidden premises, evidence labeling, failure scenarios, blast radius, cheapest falsification checks, and resisting fake skepticism.",
   "cases": [
     {

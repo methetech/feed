@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Artifact install boundary conformance",
   "summary": "Synthetic conformance cases for immutable source pinning, SHA-256 manifest verification, target path containment, undeclared script detection, non-widening authority, and fail-closed aborts.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/artifact-install-boundary/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

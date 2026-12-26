@@ -4,10 +4,10 @@
   "family": "profile",
   "title": "Least-authority observer",
   "summary": "A declarative observational runtime Profile whose effective capabilities are computed by non-widening intersection and whose activation grants neither mutation nor effect authority.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "profiles/least-authority-observer.json",
   "disclosureClass": "PUBLIC-INTERFACE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

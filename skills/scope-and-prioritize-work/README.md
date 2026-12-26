@@ -2,7 +2,7 @@
 
 Right-size engineering work to the user's real goal by calibrating exploration, verification, and reversibility while preventing scope creep, ritual busywork, and sunk-cost drift.
 
-**Best for:** Ambiguous, multi-part, or open-ended engineering requests that risk over-engineering or silent scope expansion. **When not to use:** Single, unambiguous, low-risk local edits (such as a one-line typo or pinned unit test fix) where scoping ceremony would only add overhead. **Status:** Source draft, not a supported catalog release.
+**Best for:** Ambiguous, multi-part, or open-ended engineering requests that risk over-engineering or silent scope expansion. **When not to use:** Single, unambiguous, low-risk local edits (such as a one-line typo or pinned unit test fix) where scoping ceremony would only add overhead. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Right-size engineering work to the user's real goal by calibrating exploration, 
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 

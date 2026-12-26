@@ -3,7 +3,7 @@
   "id": "consensus-is-not-verification-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases separating independent evidence from shared-lineage echoes, self-review, majority override of evidence/policy, blinded diff inspection, and deterministic checks.",
   "cases": [
     {

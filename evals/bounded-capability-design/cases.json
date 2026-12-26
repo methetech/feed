@@ -3,7 +3,7 @@
   "id": "bounded-capability-design-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for references-only capability Packs: member resolution, semantic and license preservation, non-widening authority, release eligibility, distribution review and decomposable public-safe composition.",
   "cases": [
     {

@@ -4,10 +4,10 @@
   "family": "policy",
   "title": "Effect and evidence states",
   "summary": "Keep requested, queued, executed, unknown, stale, and verified states distinct in agent and operator systems.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "policies/effect-and-evidence-states.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

@@ -4,10 +4,10 @@
   "family": "rule",
   "title": "Protected source stays out of client artifacts",
   "summary": "Protect private implementation at the distribution boundary by allowlisting client dependencies and inspecting final artifacts, not by relying on repository privacy or import conventions.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "rules/protected-source-stays-out-of-client-artifacts.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

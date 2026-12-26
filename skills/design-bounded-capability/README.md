@@ -2,7 +2,7 @@
 
 Design agent/tool capabilities with explicit target identity, authority, effects, resource bounds, privacy, receipts, replay/reconciliation, distribution boundaries, and synthetic conformance before implementation.
 
-**Best for:** Specifying an agent-facing tool before implementation. **When not to use:** Minor internal refactors inside an already-approved tool contract where target identity, permissions, and effects do not change. **Status:** Source draft, not a supported catalog release.
+**Best for:** Specifying an agent-facing tool before implementation. **When not to use:** Minor internal refactors inside an already-approved tool contract where target identity, permissions, and effects do not change. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Design agent/tool capabilities with explicit target identity, authority, effects
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -35,7 +35,7 @@ No. It produces a design and review plan; implementation and effect authority ar
 
 ### Is this a verified release?
 
-The current registry records `partial` verification for this draft (Level 1–2 structural and contract validation only; blinded runtime and paired baseline evaluation are pending). Inspect the [registry record](../../registry/entries/design-bounded-capability.json) for the current evidence and limitations.
+The current registry records `passing` verification for this released v1.0.0 MIT catalog artifact (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately). Inspect the [registry record](../../registry/entries/design-bounded-capability.json) for the current evidence and limitations.
 
 ### Can I adapt it for my team or commercial project?
 

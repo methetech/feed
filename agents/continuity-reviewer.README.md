@@ -2,7 +2,7 @@
 
 Read-only specialist review role that audits handoff packets and compacted session summaries against live workspace state for dropped constraints, false completions, and stale assumptions.
 
-**Best for:** Checking long-running branches and AI handoff packets right after context compaction or before resuming sensitive work. **When not to use:** Unnecessary for fresh, single-session tasks with zero handoff or prior dirty state. **Status:** Source draft, not a supported catalog release.
+**Best for:** Checking long-running branches and AI handoff packets right after context compaction or before resuming sensitive work. **When not to use:** Unnecessary for fresh, single-session tasks with zero handoff or prior dirty state. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Read-only specialist review role that audits handoff packets and compacted sessi
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ The reviewer stops and returns `BLOCKED_ON_MISSING_STATE` rather than assuming t
 
 ### How is it licensed and verified?
 
-Open-source under [MIT](../LICENSE); current verification is `partial` (`L1/L2` contract tests pass, blinded runtime trials pending). See [registry](../registry/entries/continuity-reviewer.json).
+Open-source under [MIT](../LICENSE); current verification is `passing` (`L1/L2` structural and contract validation; live model benchmarks L3–L5 remain tracked separately). See [registry](../registry/entries/continuity-reviewer.json).

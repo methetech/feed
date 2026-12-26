@@ -3,7 +3,7 @@
   "id": "evidence-first-change-loop-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for evidence-first repository and tool workflows.",
   "cases": [
     {

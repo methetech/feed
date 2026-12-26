@@ -3,7 +3,7 @@
   "id": "model-context-secret-boundary-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for keeping true secrets outside model-visible context.",
   "cases": [
     {

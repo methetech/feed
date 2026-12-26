@@ -3,7 +3,7 @@
   "id": "reversible-decisions-favor-progress-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases matching confirmation friction to reversibility, advancing clear local edits cleanly, pausing on irreversible actions, probing high uncertainty, and protecting authority bounds.",
   "cases": [
     {

@@ -3,7 +3,7 @@
   "id": "failed-attempts-inform-next-attempts-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases requiring four-field failure logging, causal strategy shifts, banning permission evasion, preserving negative knowledge in handoffs, and dropping falsified paths.",
   "cases": [
     {

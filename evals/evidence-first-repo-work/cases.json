@@ -3,7 +3,7 @@
   "id": "evidence-first-repo-work-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for evidence-first repository work: exact target identity, bounded reading, dirty-state preservation, effect/evidence separation, explicit verification and uncertain-outcome reconciliation.",
   "cases": [
     {

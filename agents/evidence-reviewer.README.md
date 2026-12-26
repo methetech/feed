@@ -2,7 +2,7 @@
 
 Read-only specialist review role that audits status reports, PR claims, and diagnoses for source independence, stage honesty, freshness, and scoped negative findings.
 
-**Best for:** High-impact PR reviews, release readiness checks, and incident postmortems where false confidence is costly. **When not to use:** Avoid spawning an extra review role when a deterministic test or linter directly verifies the claim. **Status:** Source draft, not a supported catalog release.
+**Best for:** High-impact PR reviews, release readiness checks, and incident postmortems where false confidence is costly. **When not to use:** Avoid spawning an extra review role when a deterministic test or linter directly verifies the claim. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Read-only specialist review role that audits status reports, PR claims, and diag
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ No. It returns auditable findings and verdicts so the responsible owner or gatek
 
 ### What is the current verification level?
 
-Status is `partial` (`L1/L2` structural and contract checks pass; blinded runtime trials pending). See [registry](../registry/entries/evidence-reviewer.json) and [MIT license](../LICENSE).
+Verification status is `passing` (`L1/L2` structural and contract validation; live model benchmarks L3–L5 remain tracked separately). See [registry](../registry/entries/evidence-reviewer.json) and [MIT license](../LICENSE).

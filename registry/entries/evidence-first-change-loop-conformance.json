@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Evidence-first change loop conformance",
   "summary": "Public conformance cases for target identity, dirty state, uncertainty, handoff, and postcondition verification.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/evidence-first-change-loop/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

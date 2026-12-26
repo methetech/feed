@@ -3,7 +3,7 @@
   "id": "reduce-repetitive-agent-work-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for compiling stable mechanical repetition into deterministic scripts, eliminating micro-turn rituals, shadow-verifying automation, and retiring brittle rules.",
   "cases": [
     {

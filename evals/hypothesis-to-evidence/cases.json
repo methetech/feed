@@ -3,7 +3,7 @@
   "id": "hypothesis-to-evidence-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases covering failure classification, competing hypotheses, bounded discriminating probes, clean falsification loops, minimal root fix, and full recovery checks.",
   "cases": [
     {

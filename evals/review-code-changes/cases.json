@@ -3,7 +3,7 @@
   "id": "review-code-changes-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance scenarios for review code changes; these are draft obligations, not provider-runtime test results.",
   "cases": [
     {

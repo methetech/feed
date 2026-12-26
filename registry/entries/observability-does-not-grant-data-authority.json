@@ -4,10 +4,10 @@
   "family": "rule",
   "title": "Observability does not grant data authority",
   "summary": "Require explicit data ownership, minimization, export, redaction, retention, correlation, and reader authority before collecting telemetry or evidence.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "rules/observability-does-not-grant-data-authority.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

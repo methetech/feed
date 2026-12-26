@@ -3,7 +3,7 @@
   "id": "frame-decision-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for falsifiable decision statements, separating evidence from assumptions, hard constraints vs. preferences, reversibility classification, Option 0, and decision-flipping signals.",
   "cases": [
     {

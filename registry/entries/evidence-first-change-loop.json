@@ -4,10 +4,10 @@
   "family": "workflow",
   "title": "Evidence-first change loop",
   "summary": "A provider-neutral observe, plan, propose, effect, verify, and reconcile workflow for auditable changes.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "workflows/evidence-first-change-loop.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

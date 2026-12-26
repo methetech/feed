@@ -4,18 +4,28 @@
   "family": "eval",
   "title": "Bounded capability Pack conformance",
   "summary": "Synthetic checks for references-only Pack composition, member resolution, semantic and license preservation, non-widening authority, release eligibility, distribution review and decomposable public-safe composition.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/bounded-capability-design/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
-  "authors": ["Mete Avcı", "Me the Tech"],
-  "license": {"status": "approved", "identifier": "MIT"},
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
   "provenance": {
     "type": "original",
     "authoringBoundary": "Synthetic conformance cases authored from the deliberately public references-only Pack contract and general composition/supply-chain invariants; no private implementation, credentials, production topology, hidden authority or operational logic is embedded."
   },
   "compatibility": [],
-  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
   "verification": {
     "status": "passing",
     "evidence": [
@@ -23,7 +33,7 @@
       "The shared Pack validator runs from both publication readiness and catalog generation; the complete staging gate passed. This verifies declarative composition, not behavior of an installing runtime or authorization to release."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "bounded-capability-design",
     "design-bounded-capability",

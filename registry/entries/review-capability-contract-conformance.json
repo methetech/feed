@@ -4,20 +4,36 @@
   "family": "eval",
   "title": "Capability contract review conformance",
   "summary": "Synthetic checks for exact targeting, independent authority, freshness/replay, bounded effects, receipt semantics, compatibility denials and intentionally deferred decisions.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/review-capability-contract/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
-  "authors": ["Mete Avcı", "Me the Tech"],
-  "license": {"status": "approved", "identifier": "MIT"},
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
   "provenance": {
     "type": "original",
     "authoringBoundary": "Synthetic conformance cases authored from the deliberately public capability-contract review prompt and general interface-security invariants; no private protocol contract, topology, credentials or proprietary implementation source is embedded."
   },
   "compatibility": [],
-  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
-  "verification": {"status": "partial", "evidence": ["Live Codex text-only synthetic behavior observed: 11/11 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#review-capability-contract. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."]},
-  "releaseEligible": false,
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_release_candidate.py bind the exact 1.0.0 eval artifact to its reviewed obligations, containment, and conformance fixture; live model benchmarks (L3-L5) and runtime compatibility remain tracked separately.",
+      "Live Codex text-only synthetic behavior observed: 11/11 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#review-capability-contract. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Runtime compatibility remains undeclared and live L3-L5 benchmarks are tracked separately."
+    ]
+  },
+  "releaseEligible": true,
   "related": [
     "review-capability-contract",
     "capability-authority-separation-conformance",

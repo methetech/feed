@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Repetition requires justification conformance",
   "summary": "Synthetic conformance cases blocking blind retries, redundant unchanged test runs, ritual multi-option loops, config duplication across tiers, and automating stable mechanical edits.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/repetition-requires-justification/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

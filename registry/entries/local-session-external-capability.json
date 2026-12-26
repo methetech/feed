@@ -4,10 +4,10 @@
   "family": "connection",
   "title": "Local-session external capability",
   "summary": "A declarative connection boundary for using an existing local authenticated session without exporting credentials or confusing connection readiness with effect authority.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "connections/local-session-external-capability.json",
   "disclosureClass": "PUBLIC-INTERFACE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

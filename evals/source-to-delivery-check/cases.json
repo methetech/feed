@@ -3,7 +3,7 @@
   "id": "source-to-delivery-check-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases tying source digest binding to built output inspection, boundary integrity checks, interactive preview verification including 404s, and post-deploy live digest parity.",
   "cases": [
     {

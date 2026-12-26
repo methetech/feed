@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Activity is not completion conformance",
   "summary": "Synthetic conformance cases decoupling activity from postconditions, distinguishing changed files from affected behavior, reducing micro-turn busywork, and verifying real delivery.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/activity-is-not-completion/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

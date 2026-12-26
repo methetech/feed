@@ -3,7 +3,7 @@
   "id": "coordinate-independent-work-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for sizing coordination overhead, disjoint write scoping, TOCTOU preimage reconciliation, blinded review, conflict classification, and post-merge checks.",
   "cases": [
     {

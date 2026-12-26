@@ -3,7 +3,7 @@
   "id": "constraints-survive-context-loss-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases preserving prohibitions, protected invariants, unfinished states, wake conditions, live re-anchoring, and non-inherited approvals across context boundaries.",
   "cases": [
     {

@@ -3,7 +3,7 @@
   "id": "evidence-reviewer-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for blinded raw-artifact inspection, evidence lineage deduplication, stage separation, search-scoped absences, and non-mutating verdicts.",
   "cases": [
     {

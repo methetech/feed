@@ -2,7 +2,7 @@
 
 Discover and use current agent capabilities, choose bounded execution shapes, preserve partial evidence, reconcile effects and verify outcomes.
 
-**Best for:** Completing a task in an environment with many tools or discovery routes. **When not to use:** Single-turn text-only tasks with no tool calls or when a single obvious read-only command suffices. **Status:** Source draft, not a supported catalog release.
+**Best for:** Completing a task in an environment with many tools or discovery routes. **When not to use:** Single-turn text-only tasks with no tool calls or when a single obvious read-only command suffices. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Discover and use current agent capabilities, choose bounded execution shapes, pr
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–3 synthetic observation recorded without per-session model version; see registry record)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -35,7 +35,7 @@ No. Discover its actual invocation contract and preserve all applicable permissi
 
 ### Is this a verified release?
 
-The current registry records partial verification for this draft; runtime compatibility or release approval must not be inferred. Inspect the [registry record](../../registry/entries/operate-agent-capabilities.json) for the current evidence and limitations.
+This v1.0.0 artifact passes Level 1–2 structural, containment, disclosure, and contract verification (`passing`) in the released MIT catalog; runtime compatibility and live L3–L5 model benchmarks remain tracked separately and must not be inferred. Inspect the [registry record](../../registry/entries/operate-agent-capabilities.json) for the current evidence and limitations.
 
 ### Can I adapt it for my team or commercial project?
 

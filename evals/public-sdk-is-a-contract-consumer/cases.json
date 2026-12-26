@@ -3,7 +3,7 @@
   "id": "public-sdk-is-a-contract-consumer-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for SDKs that consume intentionally public contracts without mirroring protected service implementation, authority, credentials or internal state.",
   "cases": [
     {

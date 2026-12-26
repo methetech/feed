@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Source to delivery check conformance",
   "summary": "Synthetic conformance cases tying source digest binding to built output inspection, boundary integrity checks, interactive preview verification including 404s, and post-deploy live digest parity.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/source-to-delivery-check/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

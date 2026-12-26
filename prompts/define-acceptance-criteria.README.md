@@ -2,7 +2,7 @@
 
 Convert a vague feature request or fix goal into falsifiable functional postconditions, negative/fail-closed cases, protected invariants, and right-sized proof checks.
 
-**Best for:** Turning broad user asks into concrete verification contracts before writing code or delegating sub-tasks. **When not to use:** Avoid ceremony when acceptance is already pinned by a failing deterministic test case. **Status:** Source draft, not a supported catalog release.
+**Best for:** Turning broad user asks into concrete verification contracts before writing code or delegating sub-tasks. **When not to use:** Avoid ceremony when acceptance is already pinned by a failing deterministic test case. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Convert a vague feature request or fix goal into falsifiable functional postcond
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ Happy-path tests alone fail to catch broken permissions, malformed input handlin
 
 ### What is the verification and license state of this prompt?
 
-Status is `partial` (`L1/L2` only; runtime trials pending); original content is [MIT-licensed](../LICENSE). See the [registry record](../registry/entries/define-acceptance-criteria.json).
+Verification status is `passing` (`L1/L2` structural and contract validation; live model benchmarks L3–L5 remain tracked separately); original content is [MIT-licensed](../LICENSE). See the [registry record](../registry/entries/define-acceptance-criteria.json).

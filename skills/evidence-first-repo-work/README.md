@@ -2,7 +2,7 @@
 
 Inspect and change live repositories without guessing about target state, dirty work, execution, or verification.
 
-**Best for:** Changing a live software repository without losing existing work. **When not to use:** Pure conceptual questions, greenfield snippets with no live checkout, or read-only brainstorming where repository state is irrelevant. **Status:** Source draft, not a supported catalog release.
+**Best for:** Changing a live software repository without losing existing work. **When not to use:** Pure conceptual questions, greenfield snippets with no live checkout, or read-only brainstorming where repository state is irrelevant. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Inspect and change live repositories without guessing about target state, dirty 
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; live runtime and paired baseline evaluation not yet recorded)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -35,7 +35,7 @@ No. It uses the authority and evidence provided by the actual environment.
 
 ### Is this a verified release?
 
-The current registry records `partial` verification (structural and contract validation only; live runtime evaluation has not yet been recorded) and `releaseEligible: false`. Inspect the [registry record](../../registry/entries/evidence-first-repo-work.json) for current evidence and limitations.
+The current registry records `passing` verification for this released v1.0.0 MIT catalog artifact (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately). Inspect the [registry record](../../registry/entries/evidence-first-repo-work.json) for current evidence and limitations.
 
 ### Can I adapt it for my team or commercial project?
 

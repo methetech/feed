@@ -3,7 +3,7 @@
   "id": "review-capability-contract-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for capability-contract review across identity, authority, freshness, bounded effects, receipts, compatibility, denial fixtures and explicit deferred decisions.",
   "cases": [
     {

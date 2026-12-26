@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Read-only is not unbounded conformance",
   "summary": "Public conformance cases for exact targeting, bounded time/input/output/fanout, environment minimization, defensive parsing, privacy boundaries, and side-effect-free observation.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/read-only-is-not-unbounded/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

@@ -4,10 +4,10 @@
   "family": "rule",
   "title": "Platform parity is contract parity, not implementation identity",
   "summary": "Define cross-platform parity by equivalent target, effect, containment, privacy, authority, and failure guarantees rather than identical source code.",
-  "artifactVersion": "0.1.1-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "rules/platform-parity-is-contract-parity.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

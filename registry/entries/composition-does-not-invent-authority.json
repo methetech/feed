@@ -4,10 +4,10 @@
   "family": "rule",
   "title": "Composition does not invent authority",
   "summary": "Require coordinators and composition layers to preserve downstream authority boundaries rather than silently acquiring execution, proof, credential, approval, mutation, or publication authority.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "rules/composition-does-not-invent-authority.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

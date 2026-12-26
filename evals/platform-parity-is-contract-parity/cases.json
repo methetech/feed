@@ -3,7 +3,7 @@
   "id": "platform-parity-is-contract-parity-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Platform-neutral conformance cases for proving equivalent capability and security contracts across different implementations.",
   "cases": [
     {

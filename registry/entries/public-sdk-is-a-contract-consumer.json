@@ -4,10 +4,10 @@
   "family": "rule",
   "title": "A public SDK is a contract consumer, not a service mirror",
   "summary": "Keep public SDKs bound to versioned public contracts, narrow dependencies, explicit credential modes, authority-neutral clients, honest failure semantics, compatibility evidence, and audited final packages.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "rules/public-sdk-is-a-contract-consumer.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

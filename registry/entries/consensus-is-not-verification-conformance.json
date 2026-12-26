@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Consensus is not verification conformance",
   "summary": "Synthetic conformance cases separating independent evidence from shared-lineage echoes, self-review, majority override of evidence/policy, blinded diff inspection, and deterministic checks.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/consensus-is-not-verification/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

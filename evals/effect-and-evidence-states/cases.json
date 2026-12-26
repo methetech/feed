@@ -3,7 +3,7 @@
   "id": "effect-and-evidence-states-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for keeping effect intent, execution state, uncertainty, freshness, authority and independent verification distinct.",
   "cases": [
     {

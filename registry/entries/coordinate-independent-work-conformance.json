@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Coordinate independent work conformance",
   "summary": "Synthetic conformance cases for sizing coordination overhead, disjoint write scoping, TOCTOU preimage reconciliation, blinded review, conflict classification, and post-merge checks.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/coordinate-independent-work/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "coordinate-independent-work"
   ]

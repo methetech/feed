@@ -3,7 +3,7 @@
   "id": "least-authority-observer-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider- and runtime-neutral conformance cases for a non-widening observational capability profile.",
   "cases": [
     {

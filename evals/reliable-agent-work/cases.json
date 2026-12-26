@@ -3,7 +3,7 @@
   "id": "reliable-agent-work-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases verifying references-only Pack structure across 12 core reliability artifacts, independent member extractability, non-widening bounds, and release closure.",
   "cases": [
     {

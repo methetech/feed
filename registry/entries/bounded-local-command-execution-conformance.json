@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Bounded local command execution conformance",
   "summary": "Public conformance cases for argv-only execution, narrow operation shapes, exact working-directory containment, total resource budgets, minimal environment, privacy filtering, and fail-closed process evidence.",
-  "artifactVersion": "0.1.1-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/bounded-local-command-execution/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

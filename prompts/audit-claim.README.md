@@ -2,7 +2,7 @@
 
 Audit a technical status report, completion claim, compatibility note, or benchmark assertion against primary sources, lineage independence, freshness, and exact scope.
 
-**Best for:** Checking PR readiness summaries, incident root-cause reports, benchmark claims, and handoff completion packets. **When not to use:** Unnecessary when you are already reading raw primary test output directly for a single local line fix. **Status:** Source draft, not a supported catalog release.
+**Best for:** Checking PR readiness summaries, incident root-cause reports, benchmark claims, and handoff completion packets. **When not to use:** Unnecessary when you are already reading raw primary test output directly for a single local line fix. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Audit a technical status report, completion claim, compatibility note, or benchm
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ Blocked or missing checks must stay `unverified` or `PARTIALLY_SUPPORTED` rather
 
 ### Does Feed license this prompt for commercial team workflows?
 
-Yes. Original material is under [MIT](../LICENSE); current verification is `partial` (`L1/L2` contract only). Inspect the [registry record](../registry/entries/audit-claim.json).
+Yes. Original material is under [MIT](../LICENSE); current verification is `passing` (`L1/L2` structural and contract validation; live model benchmarks L3–L5 remain tracked separately). Inspect the [registry record](../registry/entries/audit-claim.json).

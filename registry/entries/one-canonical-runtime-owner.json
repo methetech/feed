@@ -4,10 +4,10 @@
   "family": "rule",
   "title": "One canonical runtime owner",
   "summary": "Require an explicit runtime and canonical-state owner before adding another repository, package, service, or agent surface.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "rules/one-canonical-runtime-owner.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

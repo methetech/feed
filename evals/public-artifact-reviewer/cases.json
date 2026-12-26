@@ -3,7 +3,7 @@
   "id": "public-artifact-reviewer-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for the public artifact reviewer role, emphasizing bounded review context, conservative disclosure recommendations and authority separation.",
   "cases": [
     {

@@ -3,7 +3,7 @@
   "id": "activity-is-not-completion-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases decoupling activity from postconditions, distinguishing changed files from affected behavior, reducing micro-turn busywork, and verifying real delivery.",
   "cases": [
     {

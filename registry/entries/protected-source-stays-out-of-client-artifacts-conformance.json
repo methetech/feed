@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Protected source distribution boundary conformance",
   "summary": "Synthetic release-audit cases for allowlisted client dependencies, transitive protected code, generated resources, archive containment, and final-artifact evidence.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/protected-source-stays-out-of-client-artifacts/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

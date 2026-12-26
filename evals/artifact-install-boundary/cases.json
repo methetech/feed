@@ -3,7 +3,7 @@
   "id": "artifact-install-boundary-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for immutable source pinning, SHA-256 manifest verification, target path containment, undeclared script detection, non-widening authority, and fail-closed aborts.",
   "cases": [
     {

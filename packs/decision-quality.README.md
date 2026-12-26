@@ -2,7 +2,7 @@
 
 References-only Pack composing Feed Skills, prompts, rules, and read-only reviewer roles for framing problems, verifying primary sources, challenging assumptions, and comparing technical tradeoffs honestly.
 
-**Best for:** High-stakes architectural choices, RFC reviews, claim audits, and technology comparisons where bad framing or echo chambers waste weeks. **When not to use:** Do not load all 11 members for routine local edits; pull only the specific prompt, Skill, or reviewer needed. **Status:** Source draft, not a supported catalog release.
+**Best for:** High-stakes architectural choices, RFC reviews, claim audits, and technology comparisons where bad framing or echo chambers waste weeks. **When not to use:** Do not load all 11 members for routine local edits; pull only the specific prompt, Skill, or reviewer needed. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -25,7 +25,7 @@ Evaluating whether to extract a microservice starts with `frame-decision` (inclu
 
 ## Known limitations
 
-References-only composition (`expandMemberAuthority: false`); all reviewer members are advisory and read-only, and full Pack release awaits member-level verification.
+References-only composition (`expandMemberAuthority: false`); all reviewer members are advisory and read-only, and all member artifacts are released at v1.0.0 under L1/L2 structural and contract verification while L3–L5 live model benchmarks remain tracked separately.
 
 ## FAQ
 
@@ -37,6 +37,6 @@ No. Its own constraints specify loading only the relevant members for consequent
 
 No. Both `evidence-reviewer` and `counterexample-reviewer` remain strictly read-only advisors.
 
-### Why is the Pack verification passing while releaseEligible stays false?
+### What does the v1.0.0 Pack release certify?
 
-Declarative Pack structure, DAG closure, member resolution, and non-widening contracts pass `L1/L2` (`tests/test_strategic_revision_verification.py`) under [MIT](../LICENSE), while several model-dependent member Skills/Prompts/Agents remain `partial` until L3–L5 trials run. See [registry](../registry/entries/decision-quality.json).
+Declarative Pack structure, DAG closure, member resolution, release closure across all members, and non-widening contracts pass `L1/L2` (`tests/test_strategic_revision_verification.py` and `tests/test_v1_catalog_release_verification.py`) under [MIT](../LICENSE); live L3–L5 model benchmarks remain tracked separately. See [registry](../registry/entries/decision-quality.json).

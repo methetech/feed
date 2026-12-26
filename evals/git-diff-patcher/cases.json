@@ -3,7 +3,7 @@
   "id": "git-diff-patcher-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance scenarios for git diff patcher; these are draft obligations, not provider-runtime test results.",
   "cases": [
     {

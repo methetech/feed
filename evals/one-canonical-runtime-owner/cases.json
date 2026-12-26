@@ -3,7 +3,7 @@
   "id": "one-canonical-runtime-owner-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for explicit runtime ownership, canonical state, dependency direction and reversible ownership migration without accidental duplicate authority.",
   "cases": [
     {

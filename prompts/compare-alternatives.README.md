@@ -2,7 +2,7 @@
 
 Compare genuinely distinct technical or workflow options — including keeping or refining the status quo — across ownership, lifecycle cost, reversibility, and Pareto trade-offs.
 
-**Best for:** Selecting storage layers, repo splits, dependency choices, or rollout strategies with lasting maintenance impact. **When not to use:** Skip for minor local refactors with a single obvious, easily reversible implementation path. **Status:** Source draft, not a supported catalog release.
+**Best for:** Selecting storage layers, repo splits, dependency choices, or rollout strategies with lasting maintenance impact. **When not to use:** Skip for minor local refactors with a single obvious, easily reversible implementation path. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Compare genuinely distinct technical or workflow options — including keeping o
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ Without evaluating the current baseline, proposals routinely overlook low-cost l
 
 ### Where is the current verification status tracked?
 
-In the [registry record](../registry/entries/compare-alternatives.json) (`partial`, `L1/L2` contract checks only; licensed [MIT](../LICENSE)).
+In the [registry record](../registry/entries/compare-alternatives.json) (`passing`, `L1/L2` structural and contract checks; live model benchmarks L3–L5 tracked separately; licensed [MIT](../LICENSE)).

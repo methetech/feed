@@ -4,10 +4,10 @@
   "family": "policy",
   "title": "Evaluation output isolation",
   "summary": "Reference isolation policy keeping Skill and agent evaluations strictly inside disposable synthetic workspaces with zero real credentials, default-denied egress, bounded ignored output logs, and fail-closed blocking.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "policies/evaluation-output-isolation.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -29,7 +29,7 @@
   "verification": {
     "status": "passing",
     "evidence": [
-      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative policy to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 1.0.0 declarative policy to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
     ]
   },
   "releaseEligible": true,

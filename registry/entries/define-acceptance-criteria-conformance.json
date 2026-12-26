@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Define acceptance criteria conformance",
   "summary": "Synthetic conformance cases for exact target scoping, falsifiable criteria, negative fail-closed criteria, protected invariants, right-sized proof checks, and unresolved ambiguities.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/define-acceptance-criteria/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "define-acceptance-criteria"
   ]

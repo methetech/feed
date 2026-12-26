@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Hypothesis to evidence conformance",
   "summary": "Synthetic conformance cases covering failure classification, competing hypotheses, bounded discriminating probes, clean falsification loops, minimal root fix, and full recovery checks.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/hypothesis-to-evidence/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

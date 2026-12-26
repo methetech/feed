@@ -3,7 +3,7 @@
   "id": "author-portable-agent-artifacts-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for checking existing owners first, instruction economy, positive operational criteria, clean-room portability, and pairing with conformance tests.",
   "cases": [
     {

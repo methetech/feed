@@ -2,7 +2,7 @@
 
 References-only Pack composing core Feed Skills, rules, prompts, and workflows for scoping work cleanly, reasoning from evidence, diagnosing failures, reducing mechanical repetition, and verifying delivered outcomes.
 
-**Best for:** Day-to-day coding agents, incident responders, and engineering teams building dependable agent work habits without bloat. **When not to use:** Do not unconditionally stuff every member into base system prompts; select procedures by task archetype. **Status:** Source draft, not a supported catalog release.
+**Best for:** Day-to-day coding agents, incident responders, and engineering teams building dependable agent work habits without bloat. **When not to use:** Do not unconditionally stuff every member into base system prompts; select procedures by task archetype. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -25,7 +25,7 @@ On a broken production build fix, the team scopes the fix cleanly, traces sympto
 
 ## Known limitations
 
-References-only Pack; adds zero execution tools or permissions, and individual Skill members remain `partial` pending blinded L5 evaluation.
+References-only Pack; adds zero execution tools or permissions, and every composed member is released v1.0.0 with `passing` L1/L2 verification (L3–L5 live model benchmarks tracked separately).
 
 ## FAQ
 
@@ -39,4 +39,4 @@ No. All 12 members are clean-room `PUBLIC-PRACTICE` resources usable across any 
 
 ### What is verified right now?
 
-Pack integrity, member resolution, non-widening flags, and DAG invariants pass `L1/L2` (`tests/test_strategic_revision_verification.py`) under [MIT](../LICENSE), while Skill/Prompt members stay `partial` pending blinded runtime evaluation. See [registry](../registry/entries/reliable-agent-work.json).
+Pack integrity, member resolution, non-widening flags, and DAG invariants pass `L1/L2` (`tests/test_strategic_revision_verification.py`) under [MIT](../LICENSE), and every composed Skill/Prompt member is released v1.0.0 with `passing` L1/L2 verification (L3–L5 live model benchmarks tracked separately). See [registry](../registry/entries/reliable-agent-work.json).

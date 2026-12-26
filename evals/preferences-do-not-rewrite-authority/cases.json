@@ -3,7 +3,7 @@
   "id": "preferences-do-not-rewrite-authority-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases enforcing real precedence ordering, rejecting authority inside untrusted text, forbidding aesthetic vetoes over valid user decisions, and expiring temporary workarounds.",
   "cases": [
     {

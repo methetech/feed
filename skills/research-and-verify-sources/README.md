@@ -2,7 +2,7 @@
 
 Research changing technical interfaces, standards, and empirical claims using primary sources, version/date anchoring, independent triangulation, and honest uncertainty limits.
 
-**Best for:** External API/SDK migrations, evolving specifications, recent empirical claims, security advisories, and conflicting technical docs. **When not to use:** Local code behavior directly observable in the working tree or timeless fundamentals where searching adds latency without changing the decision. **Status:** Source draft, not a supported catalog release.
+**Best for:** External API/SDK migrations, evolving specifications, recent empirical claims, security advisories, and conflicting technical docs. **When not to use:** Local code behavior directly observable in the working tree or timeless fundamentals where searching adds latency without changing the decision. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Research changing technical interfaces, standards, and empirical claims using pr
 - **Network / credential access required:** No (uses only whatever search or read tools the host runtime already authorizes)
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 

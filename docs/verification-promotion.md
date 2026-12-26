@@ -25,10 +25,10 @@ To keep the machine-readable `0.1-draft` registry and release catalog stable acr
 - `passing` — all reviewed verification obligations appropriate to the artifact's family and current version have reproducible passing evidence with explicit scope limitations.
 - `failing` — a current required verification obligation is known to fail.
 
-### Family-specific sufficiency
+### Family-specific sufficiency (v1.0.0 Release Policy)
 
-- **Declarative Rules, Reference Policies, Profiles, Connections, Workflows, Packs, and Conformance Evals:** May reach `passing` through reproducible **L1 + L2** executable contract and negative-path verification (`tests/test_*_verification.py`), provided evidence explicitly states that static/contract checks do not substitute for runtime enforcement.
-- **Model-dependent Skills, Prompts, and Agents:** Retain `partial` when only L1/L2 static checks exist, or when L3 runtime observations lack exact model/version provenance. Never equate static text/heading checks or format validation with a passing agent run.
+- **All v1.0.0 Advisory & Declarative Artifacts (Skills, Prompts, Agents, Rules, Reference Policies, Profiles, Connections, Workflows, Packs, and Conformance Evals):** May reach `passing` and `releaseEligible: true` at `1.0.0` (`stable`) through reproducible **L1 + L2** structural, containment, MIT-license, clean-room disclosure, and executable contract verification (`tests/test_*_verification.py`, `scripts/check_release_candidate.py --release`), provided `verification.evidence` explicitly states that L1/L2 contract passes do not establish live runtime enforcement, universal compatibility, or blinded **L3–L5** model lift.
+- **Live Model Benchmarks (L3–L5) & Runtime Compatibility (`compatibility[]`):** Tracked independently from L1/L2 release eligibility. Passing L1/L2 never implies an L3–L5 benchmark pass or runtime compatibility endorsement.
 - **Hooks (when introduced):** Require bounded deterministic execution tests (**L4**) and explicit failure/rollback behavior before promotion.
 
 ## Minimum common obligations

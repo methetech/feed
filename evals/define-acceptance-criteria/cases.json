@@ -3,7 +3,7 @@
   "id": "define-acceptance-criteria-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for exact target scoping, falsifiable criteria, negative fail-closed criteria, protected invariants, right-sized proof checks, and unresolved ambiguities.",
   "cases": [
     {

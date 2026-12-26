@@ -2,7 +2,7 @@
 
 Decide after solving an incident or bottleneck whether the durable fix belongs in code/tests, focused docs, a narrow portable artifact, or nowhere at all.
 
-**Best for:** Post-incident learning and avoiding instruction bloat when turning tricky debugging sessions into lasting fixes. **When not to use:** Do not invoke after trivial, self-explanatory fixes where adding documentation or rules creates pure noise. **Status:** Source draft, not a supported catalog release.
+**Best for:** Post-incident learning and avoiding instruction bloat when turning tricky debugging sessions into lasting fixes. **When not to use:** Do not invoke after trivial, self-explanatory fixes where adding documentation or rules creates pure noise. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Decide after solving an incident or bottleneck whether the durable fix belongs i
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ Deterministic types, schema validators, linters, and automated tests sit above d
 
 ### Is this prompt verified and open source?
 
-It is [MIT-licensed](../LICENSE) and currently `partial` (`L1/L2` structural/contract checks; runtime lift tests pending). See [registry entry](../registry/entries/extract-reusable-lesson.json).
+It is [MIT-licensed](../LICENSE) and released v1.0.0 with `passing` verification (`L1/L2` structural and contract validation; live model benchmarks L3–L5 tracked separately). See [registry entry](../registry/entries/extract-reusable-lesson.json).

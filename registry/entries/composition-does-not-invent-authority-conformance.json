@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Composition does not invent authority conformance",
   "summary": "Public conformance cases for construction without hidden effects, coordination without implicit execution, evidence-bound completion, bounded stage advancement, and preserved release authority.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/composition-does-not-invent-authority/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

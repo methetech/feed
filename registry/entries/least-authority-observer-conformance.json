@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Least-authority observer conformance",
   "summary": "Public conformance cases for non-widening capability intersection, explicit-deny precedence, attested context, bounded observation, unsupported states, and activation-versus-authority separation.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/least-authority-observer/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

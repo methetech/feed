@@ -3,7 +3,7 @@
   "id": "scope-and-prioritize-work-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for task-archetype calibration, intent-distance triage, sunk-cost immunity, reversibility calibration, and skipping ceremony on simple edits.",
   "cases": [
     {

@@ -3,7 +3,7 @@
   "id": "evaluation-output-isolation-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases enforcing disposable synthetic workspaces, zero real credentials, default-denied egress, bounded ignored logs, tracked-tree safety, and fail-closed aborts.",
   "cases": [
     {

@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Bounded task recovery conformance",
   "summary": "Synthetic conformance cases covering live-state inspection first, summary reconciliation, constraint restoration, authority revalidation, bounded slicing, and handoff checkpointing.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/bounded-task-recovery/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

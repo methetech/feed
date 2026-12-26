@@ -3,7 +3,7 @@
   "id": "resume-interrupted-work-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for reading live canonical state first, restoring constraints and failed attempts, keeping temporal states honest, reconciling unknown effects, and revalidating authority.",
   "cases": [
     {

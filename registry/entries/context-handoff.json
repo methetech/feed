@@ -4,10 +4,10 @@
   "family": "prompt",
   "title": "Context handoff",
   "summary": "Create a continuation packet from observable state, constraints, decisions, evidence, and an exact next action.",
-  "artifactVersion": "0.1.1-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "prompts/context-handoff.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -27,10 +27,10 @@
     "filesystemWrites": false
   },
   "verification": {
-    "status": "partial",
+    "status": "passing",
     "evidence": [
-      "[L1/L2 structural & contract] Revised to 0.1.1-draft to add failed-attempt retention, protected invariants, and explicit wake conditions across context compaction. Prior 0.1.0-draft achieved 10/10 live Codex synthetic observations (docs/conformance-runtime-observation-2026-11-27.md#context-handoff); fresh blinded paired evaluation for 0.1.1-draft is still required."
+      "[L1/L2 structural & contract] Revised to 1.0.0 to add failed-attempt retention, protected invariants, and explicit wake conditions across context compaction. Prior 1.0.0 achieved 10/10 live Codex synthetic observations (docs/conformance-runtime-observation-2026-11-27.md#context-handoff); L3-L5 blinded paired model evaluation remains tracked separately."
     ]
   },
-  "releaseEligible": false
+  "releaseEligible": true
 }

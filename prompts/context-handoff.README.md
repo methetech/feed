@@ -2,7 +2,7 @@
 
 Create a continuation packet from observable state, active constraints, decisions, failed attempts, evidence, wake conditions, and an exact next action.
 
-**Best for:** Handing a partially completed or context-compacted task to another agent or session. **When not to use:** Single-turn tasks that finish cleanly with no pending work or downstream consumer. **Status:** Source draft, not a supported catalog release.
+**Best for:** Handing a partially completed or context-compacted task to another agent or session. **When not to use:** Single-turn tasks that finish cleanly with no pending work or downstream consumer. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -10,7 +10,7 @@ Create a continuation packet from observable state, active constraints, decision
 - **Executable scripts:** None
 - **Network / credential access required:** No
 - **External dependencies:** None
-- **Verification:** `partial` (0.1.1-draft upgraded from 0.1.0-draft; fresh blinded paired evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -38,7 +38,7 @@ No. The next session must revalidate target identity and current authorization b
 
 ### Is this a verified release?
 
-The current registry records `partial` verification for `0.1.1-draft`; runtime compatibility or release approval must not be inferred. Inspect the [registry record](../registry/entries/context-handoff.json) for current evidence and limitations.
+This v1.0.0 artifact passes Level 1–2 structural, containment, disclosure, and contract verification (`passing`) in the released MIT catalog; runtime compatibility and live L3–L5 model benchmarks remain tracked separately and must not be inferred. Inspect the [registry record](../registry/entries/context-handoff.json) for current evidence and limitations.
 
 ### Can I adapt it for my team or commercial project?
 

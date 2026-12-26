@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Claims require evidence conformance",
   "summary": "Synthetic conformance cases ensuring technical claims bind to exact revision/scope, keep stages separate, distinguish exit 0/HTTP 200 from semantic behavior, scope absences, and never fake passes.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/claims-require-evidence/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

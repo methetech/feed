@@ -3,7 +3,7 @@
   "id": "review-release-evidence-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for binding release checks to exact candidate bytes, separating build/preview/live stages, checking cumulative disclosure, and keeping review read-only.",
   "cases": [
     {

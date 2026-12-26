@@ -4,18 +4,28 @@
   "family": "pack",
   "title": "Bounded capability design",
   "summary": "A references-only Pack that composes public-safe capability design, contract review, authority separation, bounded-read, cross-platform parity, and conformance artifacts without widening member authority.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "packs/bounded-capability-design.json",
   "disclosureClass": "PUBLIC-INTERFACE",
-  "maturity": "draft",
-  "authors": ["Mete Avcı", "Me the Tech"],
-  "license": {"status": "approved", "identifier": "MIT"},
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
   "provenance": {
     "type": "original",
     "authoringBoundary": "Composition of existing Feed-native public-safe artifacts only. The Pack adds references and ordering, not private implementation, hidden authority, credentials, topology, or operational logic."
   },
   "compatibility": [],
-  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
   "verification": {
     "status": "passing",
     "evidence": [
@@ -23,7 +33,7 @@
       "The shared Pack validator runs from both publication readiness and catalog generation; the complete staging gate passed. This verifies declarative composition, not behavior of an installing runtime or authorization to release."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "design-bounded-capability",
     "review-capability-contract",

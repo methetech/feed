@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Capability and authority separation conformance",
   "summary": "Public conformance cases proving that visibility, authentication, readiness, execution, and verification do not silently collapse into authority.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/capability-authority-separation/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

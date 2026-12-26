@@ -3,7 +3,7 @@
   "id": "isolated-experiment-promotion-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for isolating experiments until falsifiable evidence, ownership, dependency direction and reversible promotion criteria are explicit.",
   "cases": [
     {

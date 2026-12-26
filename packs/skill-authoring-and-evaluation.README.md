@@ -2,7 +2,7 @@
 
 References-only Pack composing Feed Skills, prompts, rule, reviewer roles, workflow, security policies, and evaluation preset for authoring portable agent artifacts and testing paired baseline-vs-treatment lift safely.
 
-**Best for:** Teams authoring internal or open-source Skills, enforcing disclosure/install hygiene, and running blinded paired evaluations. **When not to use:** Unnecessary for one-off application coding tasks that do not author or benchmark reusable agent artifacts. **Status:** Source draft, not a supported catalog release.
+**Best for:** Teams authoring internal or open-source Skills, enforcing disclosure/install hygiene, and running blinded paired evaluations. **When not to use:** Unnecessary for one-off application coding tasks that do not author or benchmark reusable agent artifacts. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -39,4 +39,4 @@ Through `evaluate-agent-guidance`, `paired-skill-evaluation`, and `evaluation-re
 
 ### How is the Pack verified?
 
-Pack contract, non-widening authority, DAG acyclicity, and exact member binding pass `L1/L2` (`tests/test_strategic_revision_verification.py`) under [MIT](../LICENSE); model-dependent members keep `partial`. See [registry](../registry/entries/skill-authoring-and-evaluation.json).
+Pack contract, non-widening authority, DAG acyclicity, and exact member binding pass `L1/L2` (`tests/test_strategic_revision_verification.py`) under [MIT](../LICENSE), and every composed member is released v1.0.0 with `passing` L1/L2 verification (L3–L5 live model benchmarks tracked separately). See [registry](../registry/entries/skill-authoring-and-evaluation.json).

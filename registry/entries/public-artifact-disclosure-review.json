@@ -4,10 +4,10 @@
   "family": "skill",
   "title": "Public artifact disclosure review",
   "summary": "Review public agent artifacts for useful disclosure while protecting confidential implementation know-how, secrets, and unsafe operational detail.",
-  "artifactVersion": "0.1.1-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "skills/public-artifact-disclosure-review/SKILL.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -34,15 +34,15 @@
     "filesystemWrites": false
   },
   "verification": {
-    "status": "partial",
+    "status": "passing",
     "evidence": [
-      "[L1/L2 structural & contract] tests/test_public_artifact_disclosure_review_verification.py binds the 0.1.1-draft Skill version to its reviewed disclosure, cumulative-catalog, provenance, fail-closed and release-separation obligations.",
+      "[L1/L2 structural & contract] tests/test_public_artifact_disclosure_review_verification.py binds the 1.0.0 Skill version to its reviewed disclosure, cumulative-catalog, provenance, fail-closed and release-separation obligations.",
       "[L1 structural] scripts/validate_skills_ref.py passes with the pinned skills-ref 0.1.1 dependency declared in requirements-validation.txt.",
       "[L1 structural] scripts/check_skill_integrity.py passes for contained local references, symlink policy and the SKILL.md size bound.",
-      "[L2 contract] evals/public-artifact-disclosure-review/cases.json contains 12 reviewed public conformance cases. Live version-pinned runtime and paired baseline evaluation (L3-L5) have not yet been recorded."
+      "[L2 contract] evals/public-artifact-disclosure-review/cases.json contains 12 reviewed public conformance cases. Live version-pinned runtime and paired baseline evaluations (L3-L5) remain tracked separately."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "model-context-secret-boundary",
     "capability-authority-separation"

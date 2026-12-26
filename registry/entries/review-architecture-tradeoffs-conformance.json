@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Review architecture tradeoffs conformance",
   "summary": "Synthetic conformance cases for evaluating status quo Option 0, six architectural axes, dependency hygiene, honest Pareto trade-offs, reopen triggers, and abstaining on localized edits.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/review-architecture-tradeoffs/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "review-architecture-tradeoffs"
   ]

@@ -369,13 +369,13 @@ class StrategicRevisionVerificationTests(unittest.TestCase):
         suite_entry = self.entries[eval_id]
 
         self.assertEqual(entry["family"], family)
-        self.assertEqual(entry["artifactVersion"], "0.1.0-draft")
+        self.assertEqual(entry["artifactVersion"], "1.0.0")
+        self.assertEqual(entry["maturity"], "stable")
         self.assertEqual(suite_entry["artifactVersion"], entry["artifactVersion"])
         self.assertEqual(entry["license"], {"status": "approved", "identifier": "MIT"})
         self.assertEqual(suite_entry["license"], {"status": "approved", "identifier": "MIT"})
-        expected_release = family in {"rule", "workflow", "policy", "profile", "connection"}
-        self.assertEqual(entry["releaseEligible"], expected_release)
-        self.assertEqual(suite_entry["releaseEligible"], expected_release)
+        self.assertTrue(entry["releaseEligible"])
+        self.assertTrue(suite_entry["releaseEligible"])
         self.assertEqual(
             entry["security"],
             {"executable": False, "networkAccess": False, "filesystemWrites": False},
@@ -398,7 +398,7 @@ class StrategicRevisionVerificationTests(unittest.TestCase):
 
     def test_all_10_new_skills_and_bundles(self):
         for skill_id, phrases in NEW_SKILLS.items():
-            self._assert_pair_binding(skill_id, "skill", "partial", phrases)
+            self._assert_pair_binding(skill_id, "skill", "passing", phrases)
             skill_dir = ROOT / "skills" / skill_id
             self.assertTrue((skill_dir / "LICENSE").is_file())
             self.assertTrue((skill_dir / "README.md").is_file())
@@ -408,7 +408,7 @@ class StrategicRevisionVerificationTests(unittest.TestCase):
 
     def test_all_8_new_prompts(self):
         for prompt_id, phrases in NEW_PROMPTS.items():
-            self._assert_pair_binding(prompt_id, "prompt", "partial", phrases)
+            self._assert_pair_binding(prompt_id, "prompt", "passing", phrases)
 
     def test_all_8_new_rules(self):
         for rule_id, phrases in NEW_RULES.items():
@@ -416,7 +416,7 @@ class StrategicRevisionVerificationTests(unittest.TestCase):
 
     def test_all_4_new_agents(self):
         for agent_id, phrases in NEW_AGENTS.items():
-            self._assert_pair_binding(agent_id, "agent", "partial", phrases)
+            self._assert_pair_binding(agent_id, "agent", "passing", phrases)
 
     def test_all_5_new_workflows(self):
         for wf_id, phrases in NEW_WORKFLOWS.items():
@@ -463,9 +463,10 @@ class StrategicRevisionVerificationTests(unittest.TestCase):
             with self.assertRaises(pack_gate.PackIntegrityError):
                 pack_gate.validate_graph(self.entries, bad_packs)
 
-            # Reject premature Pack release while members remain unreleased
+            # Reject premature Pack release if any referenced member becomes unreleased
             bad_entries = copy.deepcopy(self.entries)
-            bad_entries[pack_id]["releaseEligible"] = True
+            first_member_id = all_packs[pack_id]["members"][0]["id"]
+            bad_entries[first_member_id]["releaseEligible"] = False
             with self.assertRaises(pack_gate.PackIntegrityError):
                 pack_gate.validate_graph(bad_entries, all_packs)
 

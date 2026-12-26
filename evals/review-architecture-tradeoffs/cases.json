@@ -3,7 +3,7 @@
   "id": "review-architecture-tradeoffs-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for evaluating status quo Option 0, six architectural axes, dependency hygiene, honest Pareto trade-offs, reopen triggers, and abstaining on localized edits.",
   "cases": [
     {

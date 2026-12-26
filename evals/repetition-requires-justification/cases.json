@@ -3,7 +3,7 @@
   "id": "repetition-requires-justification-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases blocking blind retries, redundant unchanged test runs, ritual multi-option loops, config duplication across tiers, and automating stable mechanical edits.",
   "cases": [
     {

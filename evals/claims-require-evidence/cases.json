@@ -3,7 +3,7 @@
   "id": "claims-require-evidence-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases ensuring technical claims bind to exact revision/scope, keep stages separate, distinguish exit 0/HTTP 200 from semantic behavior, scope absences, and never fake passes.",
   "cases": [
     {

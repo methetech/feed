@@ -6,7 +6,7 @@ Blog publishes thought. Source publishes code. Feed publishes capability.
 
 Feed helps developers, researchers, and AI agents **reason better**, **work effectively**, **operate responsibly**, **verify outcomes**, and **preserve continuity** across projects and runtimes. Instead of dumping bloated prompt walls into every session, Feed packages focused native Skills, prompts, rules, read-only review roles, workflows, synthetic evaluations, policies, profiles, connections, and references-only Packs — inspect the source, understand the limits, and adopt only what earns its place.
 
-**License: [MIT](LICENSE).** All original Feed material is open-source under MIT, including documentation, validation tooling, registry metadata, and synthetic conformance fixtures. Source drafts are not supported catalog releases.
+**License: [MIT](LICENSE).** All 142 original Feed v1.0.0 artifacts are open-source under MIT and published in the released catalog (`registry/catalog.json`), including documentation, validation tooling, registry metadata, and synthetic conformance fixtures. L1/L2 structural and contract verification is enforced for every released artifact, while live model runtime benchmarks (`L3–L5`) and runtime compatibility remain tracked separately.
 
 **Browse online at [feed.methe.tech](https://feed.methe.tech):** inspect every MIT artifact directly in the interactive web viewer across [Skills](https://feed.methe.tech/skills), [Prompts](https://feed.methe.tech/prompts), [Rules](https://feed.methe.tech/rules), [Agents](https://feed.methe.tech/agents), [Workflows](https://feed.methe.tech/workflows), [Evaluations](https://feed.methe.tech/evals), [Policies](https://feed.methe.tech/policies), [Profiles](https://feed.methe.tech/profiles), [Connections](https://feed.methe.tech/connections), and [Packs](https://feed.methe.tech/packs). Machine discovery endpoints: [`llms.txt`](https://feed.methe.tech/llms.txt), [`llms-full.txt`](https://feed.methe.tech/llms-full.txt), [`catalog.json`](https://feed.methe.tech/catalog.json), [`inventory.json`](https://feed.methe.tech/inventory.json), and [`atom.xml`](https://feed.methe.tech/atom.xml).
 
@@ -64,9 +64,9 @@ This repository owns canonical truth: native artifacts, registry sidecars, usage
 
 Syntax and schema checks (`L1/L2`) verify file contracts and test coverage, whereas behavioral utility (`L3–L5`) requires blinded, baseline-compared model trials with pinned versions. Feed tracks those levels separately so passing formatting checks never masquerades as runtime lift.
 
-### Why may there be more source artifacts than official catalog releases?
+### Why are all 142 artifacts in the v1.0.0 release catalog?
 
-MIT-licensed source drafts are open for inspection and testing, while catalog promotion in [registry/catalog.json](registry/catalog.json) requires explicit owner release approval after verification and disclosure clearance.
+Every artifact in Feed v1.0.0 has passed MIT license approval, clean-room disclosure review, native-format validation (`L1`), and executable contract/conformance binding (`L2`), plus Pack release closure. Structural/contract passing does not claim universal runtime support or live `L3–L5` model lift — those layers remain tracked separately in `compatibility[]` and blinded `eval_review.py` runs.
 
 ### Can I contribute a rule, prompt, evaluation, or Skill?
 

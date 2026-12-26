@@ -4,18 +4,28 @@
   "family": "eval",
   "title": "Evidence-first repository work conformance",
   "summary": "Synthetic checks for exact live-target binding, bounded source reading, dirty-state preservation, effect/evidence separation, explicit verification, unknown-outcome reconciliation and semantic handoff.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/evidence-first-repo-work/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
-  "authors": ["Mete Avcı", "Me the Tech"],
-  "license": {"status": "approved", "identifier": "MIT"},
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
   "provenance": {
     "type": "original",
     "authoringBoundary": "Synthetic conformance cases authored from the deliberately public evidence-first repository-work Skill and general software engineering invariants; no private orchestration logic, production state, credentials or protected implementation source is embedded."
   },
   "compatibility": [],
-  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
   "verification": {
     "status": "passing",
     "evidence": [
@@ -24,7 +34,7 @@
       "evals/evidence-first-repo-work/cases.json includes explicit negative and uncertain-outcome cases for the reviewed safety claims."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "evidence-first-repo-work",
     "evidence-first-change-loop-conformance",

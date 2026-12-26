@@ -4,10 +4,10 @@
   "family": "prompt",
   "title": "Compare alternatives",
   "summary": "Compare genuinely distinct technical or workflow options — including keeping or refining the status quo — across ownership, lifecycle cost, reversibility, and Pareto trade-offs.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "prompts/compare-alternatives.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -27,12 +27,12 @@
     "filesystemWrites": false
   },
   "verification": {
-    "status": "partial",
+    "status": "passing",
     "evidence": [
-      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft prompt contract to its required clauses and synthetic conformance suite; scripts/check_publication_readiness.py and scripts/check_readme_integrity.py pass. Blinded runtime and paired baseline evaluations (L3-L5) have not yet been recorded."
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 1.0.0 prompt contract to its required clauses and synthetic conformance suite; scripts/check_publication_readiness.py and scripts/check_readme_integrity.py pass. Blinded runtime and paired baseline evaluations (L3-L5) have not yet been recorded."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "review-architecture-tradeoffs",
     "frame-decision",

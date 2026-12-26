@@ -2,7 +2,7 @@
 
 Use the public Git Diff Patcher interface to inspect the selected workspace, propose reviewed patches, and verify actual local effects.
 
-**Best for:** Inspecting a selected Git Diff Patcher workspace and making a reviewable change. **When not to use:** Workflows that do not use the public Git Diff Patcher interface or purely read-only discussions outside any workspace. **Status:** Source draft, not a supported catalog release.
+**Best for:** Inspecting a selected Git Diff Patcher workspace and making a reviewable change. **When not to use:** Workflows that do not use the public Git Diff Patcher interface or purely read-only discussions outside any workspace. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Use the public Git Diff Patcher interface to inspect the selected workspace, pro
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -35,7 +35,7 @@ No. The connector, workspace selection, local policy and permissions must alread
 
 ### Is this a verified release?
 
-The current registry records partial verification for this draft; runtime compatibility or release approval must not be inferred. Inspect the [registry record](../../registry/entries/git-diff-patcher.json) for the current evidence and limitations.
+This v1.0.0 artifact passes Level 1–2 structural, containment, disclosure, and contract verification (`passing`) in the released MIT catalog; runtime compatibility and live L3–L5 model benchmarks remain tracked separately and must not be inferred. Inspect the [registry record](../../registry/entries/git-diff-patcher.json) for the current evidence and limitations.
 
 ### Can I adapt it for my team or commercial project?
 

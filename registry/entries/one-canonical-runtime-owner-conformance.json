@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "One canonical runtime owner conformance",
   "summary": "Public conformance cases for explicit runtime and canonical-state ownership, non-authoritative derived copies, deliberate multi-writer design, narrow contracts, dependency hygiene, and reversible migration.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/one-canonical-runtime-owner/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

@@ -3,7 +3,7 @@
   "id": "verification-plan-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for bounded verification planning with explicit commands, scope, expected results, side effects and uncertainty handling.",
   "cases": [
     {

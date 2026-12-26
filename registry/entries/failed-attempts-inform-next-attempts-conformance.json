@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Failed attempts inform next attempts conformance",
   "summary": "Synthetic conformance cases requiring four-field failure logging, causal strategy shifts, banning permission evasion, preserving negative knowledge in handoffs, and dropping falsified paths.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/failed-attempts-inform-next-attempts/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

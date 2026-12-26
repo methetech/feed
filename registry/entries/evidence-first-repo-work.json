@@ -4,10 +4,10 @@
   "family": "skill",
   "title": "Evidence-first repository work",
   "summary": "Inspect and change live repositories without guessing about target state, dirty work, execution, or verification.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "skills/evidence-first-repo-work/SKILL.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -34,13 +34,13 @@
     "filesystemWrites": false
   },
   "verification": {
-    "status": "partial",
+    "status": "passing",
     "evidence": [
       "[L1/L2 structural & contract] tests/test_evidence_first_repo_work_verification.py binds the exact Skill version to its reviewed behavioral obligations and negative/uncertain-outcome conformance cases.",
       "[L1 structural] scripts/validate_skills_ref.py passes with the pinned skills-ref 0.1.1 dependency declared in requirements-validation.txt.",
       "[L1 structural] scripts/check_skill_integrity.py passes for contained local references, symlink policy and the SKILL.md size bound.",
-      "[L2 contract] evals/evidence-first-repo-work/cases.json contains the reviewed public conformance suite for the current artifact version. Live version-pinned runtime and paired baseline evaluation (L3-L5) have not yet been recorded."
+      "[L2 contract] evals/evidence-first-repo-work/cases.json contains the reviewed public conformance suite for the current artifact version. Live version-pinned runtime and paired baseline evaluations (L3-L5) remain tracked separately."
     ]
   },
-  "releaseEligible": false
+  "releaseEligible": true
 }

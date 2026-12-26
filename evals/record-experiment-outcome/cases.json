@@ -3,7 +3,7 @@
   "id": "record-experiment-outcome-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for falsifiable hypotheses, exact condition pinning, honest non-rounded counts, negative findings, validity bounds, and promote/continue/dispose decisions.",
   "cases": [
     {

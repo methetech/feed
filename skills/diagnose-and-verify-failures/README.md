@@ -2,7 +2,7 @@
 
 Diagnose software and system failures using evidence-guided localization, competing causal hypotheses, bounded discriminating checks, and full-recovery verification without masking symptoms.
 
-**Best for:** Debugging bugs, test failures, regressions, routing/build mismatches, and multi-symptom incidents. **When not to use:** Obvious single-line syntax or compiler errors whose exact file, line, and cause are already unambiguous. **Status:** Source draft, not a supported catalog release.
+**Best for:** Debugging bugs, test failures, regressions, routing/build mismatches, and multi-symptom incidents. **When not to use:** Obvious single-line syntax or compiler errors whose exact file, line, and cause are already unambiguous. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Diagnose software and system failures using evidence-guided localization, compet
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 

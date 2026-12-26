@@ -3,7 +3,7 @@
   "id": "observability-does-not-grant-data-authority-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for explicit telemetry ownership, minimization, export, retention, correlation and reader authority without turning evidence into execution authority.",
   "cases": [
     {

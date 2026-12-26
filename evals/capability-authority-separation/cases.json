@@ -3,7 +3,7 @@
   "id": "capability-authority-separation-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for keeping capability discovery, authentication, authority, execution, and verification distinct.",
   "cases": [
     {

@@ -4,10 +4,10 @@
   "family": "profile",
   "title": "Local evaluation",
   "summary": "Declarative runtime preset for executing repeatable, blinded agent and Skill evaluations in disposable synthetic workspaces without mutating live repositories, accessing real secrets, or opening default network egress.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "profiles/local-evaluation.json",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -29,7 +29,7 @@
   "verification": {
     "status": "passing",
     "evidence": [
-      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative profile to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 1.0.0 declarative profile to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
     ]
   },
   "releaseEligible": true,

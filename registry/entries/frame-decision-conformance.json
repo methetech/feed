@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Frame a decision conformance",
   "summary": "Synthetic conformance cases for falsifiable decision statements, separating evidence from assumptions, hard constraints vs. preferences, reversibility classification, Option 0, and decision-flipping signals.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/frame-decision/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "frame-decision"
   ]

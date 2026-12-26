@@ -3,7 +3,7 @@
   "id": "paired-skill-evaluation-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases enforcing frozen behavioral digests, blinded case export, matched baseline vs. treatment conditions, code-first grading, and honest retirement decisions.",
   "cases": [
     {

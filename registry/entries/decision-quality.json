@@ -4,10 +4,10 @@
   "family": "pack",
   "title": "Decision quality",
   "summary": "References-only Pack composing Feed Skills, prompts, rules, and read-only reviewer roles for framing problems, verifying primary sources, challenging assumptions, and comparing technical tradeoffs honestly.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "packs/decision-quality.json",
   "disclosureClass": "PUBLIC-INTERFACE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -29,10 +29,10 @@
   "verification": {
     "status": "passing",
     "evidence": [
-      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative pack to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 1.0.0 declarative pack to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "reason-from-evidence",
     "research-and-verify-sources",

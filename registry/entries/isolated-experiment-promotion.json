@@ -4,10 +4,10 @@
   "family": "workflow",
   "title": "Isolated experiment promotion",
   "summary": "Move an architecture experiment from hypothesis through bounded synthetic evidence to an explicit promote, continue, or dispose decision.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "workflows/isolated-experiment-promotion.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

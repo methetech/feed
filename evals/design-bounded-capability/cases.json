@@ -3,7 +3,7 @@
   "id": "design-bounded-capability-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for bounded capability design: public outcomes, exact target identity, independent authority, bounded effects, privacy, receipts, replay safety, transport independence, public fixtures and distribution boundaries.",
   "cases": [
     {

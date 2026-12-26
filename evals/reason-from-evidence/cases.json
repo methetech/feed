@@ -3,7 +3,7 @@
   "id": "reason-from-evidence-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for separating truth planes, checking source independence, scoping negative findings, naming decision-flipping checks, and resisting two-way sycophancy.",
   "cases": [
     {

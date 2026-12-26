@@ -4,18 +4,28 @@
   "family": "eval",
   "title": "Public artifact disclosure review conformance",
   "summary": "Synthetic public checks that disclosure review is exact-candidate, provenance-aware, fail-closed across all five tests, explicit about model-visible and executable risk, and separate from release authority.",
-  "artifactVersion": "0.1.1-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/public-artifact-disclosure-review/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
-  "authors": ["Mete Avcı", "Me the Tech"],
-  "license": {"status": "approved", "identifier": "MIT"},
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
   "provenance": {
     "type": "original",
     "authoringBoundary": "Synthetic conformance cases authored from the deliberately public disclosure-review Skill and publication policy; no private implementation source, hidden prompt, operational transcript, protected topology or secret-bearing fixture is embedded."
   },
   "compatibility": [],
-  "security": {"executable": false, "networkAccess": false, "filesystemWrites": false},
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
   "verification": {
     "status": "passing",
     "evidence": [
@@ -24,7 +34,7 @@
       "[L2 contract] evals/public-artifact-disclosure-review/cases.json includes exact-candidate, provenance, five-test fail-closed, cumulative catalog risk, unknown-result, model-visible secret, executable-effect, fresh-review and release-authority separation cases."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "public-artifact-disclosure-review",
     "model-context-secret-boundary",

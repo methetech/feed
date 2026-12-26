@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Skill authoring and evaluation conformance",
   "summary": "Synthetic conformance cases verifying 13-member authoring/evaluation Pack composition, install/isolation contract honesty, disclosure-review separation from publish authority, and release gating.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/skill-authoring-and-evaluation/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "skill-authoring-and-evaluation"
   ]

@@ -3,7 +3,7 @@
   "id": "credential-ownership-is-part-of-integration-contract-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for explicit credential ownership, execution plane, consent, data crossing, revocation and effect authority across BYOK, managed and local-session integration modes.",
   "cases": [
     {

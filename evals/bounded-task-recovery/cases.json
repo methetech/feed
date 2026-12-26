@@ -3,7 +3,7 @@
   "id": "bounded-task-recovery-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases covering live-state inspection first, summary reconciliation, constraint restoration, authority revalidation, bounded slicing, and handoff checkpointing.",
   "cases": [
     {

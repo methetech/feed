@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Local evaluation conformance",
   "summary": "Synthetic conformance cases validating declarative isolation fields, synthetic-only data rules, network-deny bounds, exact version/digest logging requirements, and non-enforcement honesty.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/local-evaluation/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

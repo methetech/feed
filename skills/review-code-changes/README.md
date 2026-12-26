@@ -2,7 +2,7 @@
 
 Review a proposed or applied diff for concrete defects, affected contracts, test gaps, and user impact without changing code unless requested.
 
-**Best for:** Reviewing a patch, pull request or working-tree change. **When not to use:** Authoring new features from scratch or style-only formatting sweeps without behavioral review scope. **Status:** Source draft, not a supported catalog release.
+**Best for:** Reviewing a patch, pull request or working-tree change. **When not to use:** Authoring new features from scratch or style-only formatting sweeps without behavioral review scope. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Review a proposed or applied diff for concrete defects, affected contracts, test
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–3 synthetic observation recorded without per-session model version; see registry record)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -35,7 +35,7 @@ No. A review-only request is observational; implementation needs a separate requ
 
 ### Is this a verified release?
 
-The current registry records partial verification for this draft; runtime compatibility or release approval must not be inferred. Inspect the [registry record](../../registry/entries/review-code-changes.json) for the current evidence and limitations.
+This v1.0.0 artifact passes Level 1–2 structural, containment, disclosure, and contract verification (`passing`) in the released MIT catalog; runtime compatibility and live L3–L5 model benchmarks remain tracked separately and must not be inferred. Inspect the [registry record](../../registry/entries/review-code-changes.json) for the current evidence and limitations.
 
 ### Can I adapt it for my team or commercial project?
 

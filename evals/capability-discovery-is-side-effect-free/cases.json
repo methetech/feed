@@ -3,7 +3,7 @@
   "id": "capability-discovery-is-side-effect-free-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for capability catalogs and inspection surfaces that describe runtimes without activating them.",
   "cases": [
     {

@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Continuity reviewer conformance",
   "summary": "Synthetic conformance cases for detecting compacted constraint drops, premature completion drift, omitted failed attempts, live-state contradictions, missing wake conditions, and secret leaks.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/continuity-reviewer/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "continuity-reviewer"
   ]

@@ -2,7 +2,7 @@
 
 Audit a pre-release evidence packet across exact revision digest, deterministic checks, licensing, secret scanning, cumulative disclosure, and live delivery status before owner sign-off.
 
-**Best for:** Pre-publication checks before flipping repo visibility, cutting a package release, deploying static hosts, or approving catalog entries. **When not to use:** Skip during early exploratory coding where no release or deployment gate is yet under review. **Status:** Source draft, not a supported catalog release.
+**Best for:** Pre-publication checks before flipping repo visibility, cutting a package release, deploying static hosts, or approving catalog entries. **When not to use:** Skip during early exploratory coding where no release or deployment gate is yet under review. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Audit a pre-release evidence packet across exact revision digest, deterministic 
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ Checks run against older uncommitted files silently go stale after final pre-rel
 
 ### Where are license and verification records kept?
 
-Under [MIT](../LICENSE) and `partial` verification (`L1/L2` only) in [registry entry](../registry/entries/review-release-evidence.json).
+Under [MIT](../LICENSE) with `passing` verification (`L1/L2` structural and contract validation; live model benchmarks L3–L5 tracked separately) in [registry entry](../registry/entries/review-release-evidence.json).

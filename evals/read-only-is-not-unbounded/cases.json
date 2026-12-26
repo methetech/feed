@@ -3,7 +3,7 @@
   "id": "read-only-is-not-unbounded-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider- and platform-neutral conformance cases for bounded observational capabilities.",
   "cases": [
     {

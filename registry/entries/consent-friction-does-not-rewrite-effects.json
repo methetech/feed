@@ -4,10 +4,10 @@
   "family": "rule",
   "title": "Consent friction does not rewrite effects",
   "summary": "Keep factual effect, destructiveness, openness, idempotency, and replay semantics stable while approval and confirmation policy varies independently.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "rules/consent-friction-does-not-rewrite-effects.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

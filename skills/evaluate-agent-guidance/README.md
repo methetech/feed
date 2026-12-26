@@ -2,7 +2,7 @@
 
 Measure whether a Skill, prompt, rule, or agent role actually improves behavior using blinded scenarios, paired baseline-vs-treatment comparisons, code-first graders, and anti-Goodhart metrics.
 
-**Best for:** Validating new or revised Skills, prompts, rules, and agent workflows before claiming they improve quality or reliability. **When not to use:** Typo edits or mechanical validator bugs already proven by a single deterministic unit test. **Status:** Source draft, not a supported catalog release.
+**Best for:** Validating new or revised Skills, prompts, rules, and agent workflows before claiming they improve quality or reliability. **When not to use:** Typo edits or mechanical validator bugs already proven by a single deterministic unit test. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Measure whether a Skill, prompt, rule, or agent role actually improves behavior 
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 

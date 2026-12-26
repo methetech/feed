@@ -4,10 +4,10 @@
   "family": "workflow",
   "title": "Bounded task recovery",
   "summary": "Ordered six-stage recovery workflow (`INSPECT_LIVE_STATE -> RECONCILE_SUMMARY -> RESTORE_CONSTRAINTS -> REVALIDATE_AUTHORITY -> EXECUTE_NEXT_SLICE -> CHECKPOINT`) for resuming interrupted tasks.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "workflows/bounded-task-recovery.md",
   "disclosureClass": "PUBLIC-PRACTICE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -29,7 +29,7 @@
   "verification": {
     "status": "passing",
     "evidence": [
-      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 0.1.0-draft declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
+      "[L1/L2 structural & contract] tests/test_strategic_revision_verification.py binds the 1.0.0 declarative workflow to its required obligations, negative fail-closed cases, and conformance fixtures. Declarative contract verification proves structural/contract alignment only, not host runtime enforcement or live model compliance."
     ]
   },
   "releaseEligible": true,

@@ -3,7 +3,7 @@
   "id": "extract-reusable-lesson-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for choosing deterministic code/tests before prose, accepting no-artifact outcomes on one-offs, stripping private noise, and defining negative triggers.",
   "cases": [
     {

@@ -3,7 +3,7 @@
   "id": "skill-authoring-and-evaluation-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases verifying 13-member authoring/evaluation Pack composition, install/isolation contract honesty, disclosure-review separation from publish authority, and release gating.",
   "cases": [
     {

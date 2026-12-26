@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Evidence reviewer conformance",
   "summary": "Synthetic conformance cases for blinded raw-artifact inspection, evidence lineage deduplication, stage separation, search-scoped absences, and non-mutating verdicts.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/evidence-reviewer/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "evidence-reviewer"
   ]

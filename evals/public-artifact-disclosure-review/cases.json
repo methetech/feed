@@ -3,7 +3,7 @@
   "id": "public-artifact-disclosure-review-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for reviewing an exact public artifact without weakening disclosure, provenance, security or release-authority boundaries.",
   "cases": [
     {

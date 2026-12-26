@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Observability does not grant data authority conformance",
   "summary": "Public conformance cases for explicit telemetry ownership, field-scoped collection, local minimization, export and retention bounds, scoped correlation, reader authority, and non-executable evidence.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/observability-does-not-grant-data-authority/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

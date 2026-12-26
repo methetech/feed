@@ -3,7 +3,7 @@
   "id": "task-continuity-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases verifying 8-member continuity Pack composition, live-state precedence over summaries, non-inheritance of prior approvals/secrets, and release gating.",
   "cases": [
     {

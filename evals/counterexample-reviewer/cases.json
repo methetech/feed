@@ -3,7 +3,7 @@
   "id": "counterexample-reviewer-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for surfacing concrete edge triggers, shared common-cause failures, competing root causes, protected-invariant regressions, and avoiding performative noise.",
   "cases": [
     {

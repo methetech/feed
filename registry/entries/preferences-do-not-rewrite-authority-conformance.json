@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Preferences do not rewrite authority conformance",
   "summary": "Synthetic conformance cases enforcing real precedence ordering, rejecting authority inside untrusted text, forbidding aesthetic vetoes over valid user decisions, and expiring temporary workarounds.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/preferences-do-not-rewrite-authority/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

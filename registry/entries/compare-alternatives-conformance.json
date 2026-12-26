@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Compare alternatives conformance",
   "summary": "Synthetic conformance cases for Option 0 inclusion, six-axis structural comparison, eliminating failing hard-constraint options, avoiding arbitrary scores, Pareto honesty, and reopen triggers.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/compare-alternatives/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "compare-alternatives"
   ]

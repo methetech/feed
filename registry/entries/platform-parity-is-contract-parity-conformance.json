@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Platform parity is contract parity conformance",
   "summary": "Public conformance cases for exact-target, effect-class, resource-bound, containment, parsing, privacy, authority, and unsupported-state parity across platforms.",
-  "artifactVersion": "0.1.1-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/platform-parity-is-contract-parity/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

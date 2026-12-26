@@ -2,7 +2,7 @@
 
 Read-only specialist review role that hunts for concrete failure triggers, shared-root dependencies, competing causes, and invariant regressions without manufacturing fake objections.
 
-**Best for:** Stress-testing architecture proposals, outage diagnoses, edge-case security changes, and failover plans. **When not to use:** Skip on trivial typo or formatting edits where counterfactual stress analysis adds pure latency. **Status:** Source draft, not a supported catalog release.
+**Best for:** Stress-testing architecture proposals, outage diagnoses, edge-case security changes, and failover plans. **When not to use:** Skip on trivial typo or formatting edits where counterfactual stress analysis adds pure latency. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Read-only specialist review role that hunts for concrete failure triggers, share
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ When two backups or checks appear independent at the service layer yet share one
 
 ### Is this role runtime-verified?
 
-Verification is `partial` (`L1/L2` contract bindings only; runtime trials pending); licensed [MIT](../LICENSE). See [registry](../registry/entries/counterexample-reviewer.json).
+Verification is `passing` (`L1/L2` structural and contract validation; live model benchmarks L3–L5 remain tracked separately); licensed [MIT](../LICENSE). See [registry](../registry/entries/counterexample-reviewer.json).

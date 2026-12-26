@@ -3,7 +3,7 @@
   "id": "composition-does-not-invent-authority-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for coordination and composition layers that preserve downstream authority instead of silently acquiring it.",
   "cases": [
     {

@@ -2,7 +2,7 @@
 
 A references-only Pack that composes public-safe capability design, contract review, authority separation, bounded-read, cross-platform parity, and conformance artifacts without widening member authority.
 
-**Best for:** Designing a new tool contract from scratch. **When not to use:** Simple single-function helpers with no external side effects, untrusted inputs, or permission boundaries. **Status:** Source draft, not a supported catalog release.
+**Best for:** Designing a new tool contract from scratch. **When not to use:** Simple single-function helpers with no external side effects, untrusted inputs, or permission boundaries. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -35,7 +35,7 @@ No. It is a references-only composition; each member's effect, eligibility and l
 
 ### Is this a verified release?
 
-The current registry records passing verification for this draft; that is not catalog release approval. Inspect the [registry record](../registry/entries/bounded-capability-design.json) for the current evidence and limitations.
+The current registry records `passing` verification for this released v1.0.0 MIT catalog artifact (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately). Inspect the [registry record](../registry/entries/bounded-capability-design.json) for the current evidence and limitations.
 
 ### Can I adapt it for my team or commercial project?
 

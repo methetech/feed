@@ -2,7 +2,7 @@
 
 Compare concrete architectural alternatives — including keeping the existing design — across ownership, coupling, lifecycle maintenance cost, reversibility, dependency direction, and explicit reopen triggers.
 
-**Best for:** Evaluating repository splits, new services, storage or caching layers, dependency boundaries, framework migrations, or structural refactors before committing. **When not to use:** Localized bug fixes, small internal refactors, or cheap-to-reverse edits inside an existing boundary. **Status:** Source draft, not a supported catalog release.
+**Best for:** Evaluating repository splits, new services, storage or caching layers, dependency boundaries, framework migrations, or structural refactors before committing. **When not to use:** Localized bug fixes, small internal refactors, or cheap-to-reverse edits inside an existing boundary. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Compare concrete architectural alternatives — including keeping the existing d
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Installation side effects:** Declared files only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 

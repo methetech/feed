@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Paired skill evaluation conformance",
   "summary": "Synthetic conformance cases enforcing frozen behavioral digests, blinded case export, matched baseline vs. treatment conditions, code-first grading, and honest retirement decisions.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/paired-skill-evaluation/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

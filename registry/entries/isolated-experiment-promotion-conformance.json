@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Isolated experiment promotion conformance",
   "summary": "Synthetic checks for falsifiable hypotheses, isolated synthetic state, dependency-direction review, explicit promotion decisions and reversible adoption.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/isolated-experiment-promotion/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

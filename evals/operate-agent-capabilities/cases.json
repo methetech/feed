@@ -3,7 +3,7 @@
   "id": "operate-agent-capabilities-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance scenarios for efficient, bounded capability selection, composition, evidence and effect reconciliation.",
   "cases": [
     {

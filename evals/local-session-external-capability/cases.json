@@ -3,7 +3,7 @@
   "id": "local-session-external-capability-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for a connection that uses an existing local authenticated session without exporting credentials or conflating readiness with authority.",
   "cases": [
     {

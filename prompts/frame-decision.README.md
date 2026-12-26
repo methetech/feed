@@ -2,7 +2,7 @@
 
 Frame an engineering or workflow choice around observed evidence, hard constraints, protected invariants, reversibility, and non-intervention options before evaluating solutions.
 
-**Best for:** Consequential, ambiguous, or multi-option decisions before writing implementation plans. **When not to use:** Skip for obvious, low-risk local fixes where requirements and solution shape are already clear. **Status:** Source draft, not a supported catalog release.
+**Best for:** Consequential, ambiguous, or multi-option decisions before writing implementation plans. **When not to use:** Skip for obvious, low-risk local fixes where requirements and solution shape are already clear. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -11,7 +11,7 @@ Frame an engineering or workflow choice around observed evidence, hard constrain
 - **Network / credential access required:** No
 - **External dependencies:** None
 - **Use side effects:** Advisory / declarative contract only
-- **Verification:** `partial` (Level 1–2 structural and contract validation; blinded runtime and paired baseline evaluation pending)
+- **Verification:** `passing` (Level 1–2 structural and contract validation; live model benchmarks L3–L5 and runtime compatibility remain tracked separately)
 
 ## How to use
 
@@ -39,4 +39,4 @@ No. Separating constraints from preferences prevents security contracts, schemas
 
 ### Is this prompt runtime-verified or release-eligible?
 
-Verification is currently `partial` (`L1/L2` structural and contract checks pass; blinded runtime comparison pending). Inspect the [registry record](../registry/entries/frame-decision.json) and [MIT license](../LICENSE).
+Verification is `passing` (`L1/L2` structural and contract validation; live model benchmarks L3–L5 remain tracked separately). Inspect the [registry record](../registry/entries/frame-decision.json) and [MIT license](../LICENSE).

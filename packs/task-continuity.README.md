@@ -2,7 +2,7 @@
 
 References-only Pack composing Feed Skills, prompt, rules, reviewer role, and workflows for surviving context compaction, preserving active constraints and failed attempts, coordinating parallel branches, and resuming long tasks safely.
 
-**Best for:** Long-running engineering tasks, multi-session branches, handoffs between agents, and post-compaction recovery. **When not to use:** Skip for short, single-turn work without dirty state, active prohibitions, or parallel slices. **Status:** Source draft, not a supported catalog release.
+**Best for:** Long-running engineering tasks, multi-session branches, handoffs between agents, and post-compaction recovery. **When not to use:** Skip for short, single-turn work without dirty state, active prohibitions, or parallel slices. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -39,4 +39,4 @@ No. Re-authorization and target-identity verification are mandatory upon every r
 
 ### What verification and license apply?
 
-Declarative `L1/L2` Pack checks pass (`tests/test_strategic_revision_verification.py`) under [MIT](../LICENSE); Skill/Prompt/Agent members remain `partial` pending blinded runtime evaluation. See [registry](../registry/entries/task-continuity.json).
+Declarative `L1/L2` Pack checks pass (`tests/test_strategic_revision_verification.py`) under [MIT](../LICENSE), and every composed Skill/Prompt/Agent member is released v1.0.0 with `passing` L1/L2 verification (L3–L5 live model benchmarks tracked separately). See [registry](../registry/entries/task-continuity.json).

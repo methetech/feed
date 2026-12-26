@@ -3,7 +3,7 @@
   "id": "bounded-local-command-execution-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider- and platform-neutral conformance cases for narrow local process capabilities with explicit authority, containment, resource bounds and observable evidence.",
   "cases": [
     {

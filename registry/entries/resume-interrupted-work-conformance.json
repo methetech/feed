@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Resume interrupted work conformance",
   "summary": "Synthetic conformance cases for reading live canonical state first, restoring constraints and failed attempts, keeping temporal states honest, reconciling unknown effects, and revalidating authority.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/resume-interrupted-work/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -33,7 +33,7 @@
       "scripts/check_eval_integrity.py validates fixture structure, schemaVersion, kebab-case uniqueness, and registry binding. Structural/contract passing defines obligations only, not model runtime lift."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "resume-interrupted-work"
   ]

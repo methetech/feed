@@ -3,7 +3,7 @@
   "id": "research-and-verify-sources-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for preferring primary sources, tracking three timestamps, resolving contradictions without blending, propagating corrections, and bounded search termination.",
   "cases": [
     {

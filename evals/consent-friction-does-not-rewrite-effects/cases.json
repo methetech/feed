@@ -3,7 +3,7 @@
   "id": "consent-friction-does-not-rewrite-effects-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Provider-neutral conformance cases for keeping factual effect and replay metadata stable while approval friction varies independently.",
   "cases": [
     {

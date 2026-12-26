@@ -3,7 +3,7 @@
   "id": "compare-alternatives-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for Option 0 inclusion, six-axis structural comparison, eliminating failing hard-constraint options, avoiding arbitrary scores, Pareto honesty, and reopen triggers.",
   "cases": [
     {

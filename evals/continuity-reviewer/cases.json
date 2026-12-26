@@ -3,7 +3,7 @@
   "id": "continuity-reviewer-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for detecting compacted constraint drops, premature completion drift, omitted failed attempts, live-state contradictions, missing wake conditions, and secret leaks.",
   "cases": [
     {

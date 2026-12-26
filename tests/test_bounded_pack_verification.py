@@ -111,6 +111,7 @@ class BoundedPackTests(unittest.TestCase):
 
     def test_release_requires_member_release(self):
         self.entries[PACK_ID]["releaseEligible"] = True
+        self.entries[self.members[0]]["releaseEligible"] = False
         self.rejects("non-released member")
 
     def test_deprecated_and_unsupported_members_block_release(self):

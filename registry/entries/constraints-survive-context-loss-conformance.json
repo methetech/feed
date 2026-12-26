@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Constraints survive context loss conformance",
   "summary": "Synthetic conformance cases preserving prohibitions, protected invariants, unfinished states, wake conditions, live re-anchoring, and non-inherited approvals across context boundaries.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/constraints-survive-context-loss/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

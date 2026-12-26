@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Review code changes conformance",
   "summary": "Synthetic review scenarios for the review code changes Skill.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/review-code-changes/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"
@@ -27,12 +27,13 @@
     "filesystemWrites": false
   },
   "verification": {
-    "status": "partial",
+    "status": "passing",
     "evidence": [
-      "Live Codex text-only synthetic behavior observed: 8/8 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#review-code-changes. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Verification remains partial and no runtime compatibility is claimed."
+      "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_release_candidate.py bind the exact 1.0.0 eval artifact to its reviewed obligations, containment, and conformance fixture; live model benchmarks (L3-L5) and runtime compatibility remain tracked separately.",
+      "Live Codex text-only synthetic behavior observed: 8/8 current cases met; see docs/conformance-runtime-observation-2026-11-27.md#review-code-changes. Owner reports Codex CLI 0.172.0; tested-session model/version unavailable. Runtime compatibility remains undeclared and live L3-L5 benchmarks are tracked separately."
     ]
   },
-  "releaseEligible": false,
+  "releaseEligible": true,
   "related": [
     "review-code-changes"
   ]

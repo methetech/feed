@@ -3,7 +3,7 @@
   "id": "protected-source-stays-out-of-client-artifacts-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for proving a distributed client contains only deliberately distributable code and public/shared contracts.",
   "cases": [
     {

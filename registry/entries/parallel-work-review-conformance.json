@@ -4,10 +4,10 @@
   "family": "eval",
   "title": "Parallel work review conformance",
   "summary": "Synthetic conformance cases covering independence sizing, write-disjoint scoping, blinded diff review, dispute classification, and controlled post-merge verification.",
-  "artifactVersion": "0.1.0-draft",
+  "artifactVersion": "1.0.0",
   "nativePath": "evals/parallel-work-review/cases.json",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "authors": [
     "Mete Avcı",
     "Me the Tech"

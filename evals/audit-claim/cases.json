@@ -3,7 +3,7 @@
   "id": "audit-claim-conformance",
   "family": "eval",
   "disclosureClass": "PUBLIC-CONFORMANCE",
-  "maturity": "draft",
+  "maturity": "stable",
   "description": "Synthetic conformance cases for claim-to-evidence auditing, source classification, lineage deduplication, revision freshness, negative-evidence scoping, and stage separation.",
   "cases": [
     {
