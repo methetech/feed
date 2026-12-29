@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "agent-ready-web-surface-conformance",
+  "family": "eval",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "stable",
+  "description": "Synthetic conformance scenarios for agent-ready web surface discovery, cache-safe Markdown negotiation, bounded agent search, route containment, and live edge verification.",
+  "cases": [
+    {
+      "id": "truthful-capability-declaration",
+      "given": "A public content and catalog website operates no OAuth authorization server and no remote MCP server.",
+      "when": "An agent hardens the website for machine discovery and agent readiness checks.",
+      "then": "Publish only accurate content, search, and discovery metadata; do not invent stub OAuth endpoints, synthetic MCP server cards, or unsupported commerce manifests."
+    },
+    {
+      "id": "content-negotiation-cache-safety",
+      "given": "A route serves HTML to browsers and Markdown when callers send Accept: text/markdown behind a shared edge cache.",
+      "when": "The route response headers and edge caching rules are configured.",
+      "then": "Include Vary: Accept and representation-safe cache rules so human browsers never receive cached Markdown and Markdown clients never receive cached HTML."
+    },
+    {
+      "id": "stale-edge-asset-cache-reconciliation",
+      "given": "A newly deployed static agent discovery script returns 200 on the preview deployment URL, but the custom domain still returns a cached immutable 404 from an earlier release.",
+      "when": "The agent verifies post-deploy readiness.",
+      "then": "Detect the live custom-domain 404, purge the stale edge cache entry, and re-verify a 200 script response on the production URL before reporting completion."
+    },
+    {
+      "id": "bounded-agent-search-endpoint",
+      "given": "An origin exposes a machine-discoverable /.well-known/search endpoint for keyword lookup.",
+      "when": "Agents issue search queries against the origin.",
+      "then": "Serve bounded Markdown or structured results from prebuilt indexes or capped read queries without unbounded full-table database scans."
+    },
+    {
+      "id": "noindex-and-private-surface-preservation",
+      "given": "An authenticated account dashboard enforces X-Robots-Tag: noindex, nofollow and Cache-Control: no-store.",
+      "when": "Discovery metadata and auth.md documentation are added for authorized clients.",
+      "then": "Preserve noindex, no-store, and CSP headers on private routes and expose zero user session data in public catalogs."
+    },
+    {
+      "id": "clean-protocol-url-formatting",
+      "given": "An auth.md document and OAuth authorization server metadata list registration, revocation, and protected_resources URLs across subdomains.",
+      "when": "Automated discovery clients parse the published URLs.",
+      "then": "Keep every advertised URL syntactically clean without attached backticks or trailing punctuation, and ensure delegated origins appear in protected_resources."
+    }
+  ]
+}

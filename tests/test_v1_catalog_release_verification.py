@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify Feed v1.0.0 full 142-artifact stable release catalog invariants."""
+"""Verify Feed v1.0.0 full 146-artifact stable release catalog invariants."""
 
 from __future__ import annotations
 
@@ -24,10 +24,10 @@ class FeedV1CatalogReleaseTests(unittest.TestCase):
         cls.entries = {entry["id"]: entry for _, entry in cls.records}
         cls.catalog = build_feed_catalog.build_catalog()
 
-    def test_all_142_artifacts_are_v1_stable_passing_and_released(self):
-        self.assertEqual(len(self.entries), 142)
-        self.assertEqual(self.catalog["artifactCount"], 142)
-        self.assertEqual(len(self.catalog["artifacts"]), 142)
+    def test_all_146_artifacts_are_v1_stable_passing_and_released(self):
+        self.assertEqual(len(self.entries), 146)
+        self.assertEqual(self.catalog["artifactCount"], 146)
+        self.assertEqual(len(self.catalog["artifacts"]), 146)
 
         for artifact_id, entry in self.entries.items():
             with self.subTest(artifact=artifact_id):
@@ -41,8 +41,8 @@ class FeedV1CatalogReleaseTests(unittest.TestCase):
     def test_every_non_eval_artifact_has_exact_v1_conformance_pair(self):
         non_evals = [e for e in self.entries.values() if e["family"] != "eval"]
         evals = [e for e in self.entries.values() if e["family"] == "eval"]
-        self.assertEqual(len(non_evals), 71)
-        self.assertEqual(len(evals), 71)
+        self.assertEqual(len(non_evals), 73)
+        self.assertEqual(len(evals), 73)
         for entry in non_evals:
             eval_id = f"{entry['id']}-conformance"
             with self.subTest(artifact=entry["id"]):

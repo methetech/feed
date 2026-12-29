@@ -1,7 +1,7 @@
 {
   "schemaVersion": "0.1-draft",
   "canonicalOrigin": "https://feed.methe.tech",
-  "artifactCount": 142,
+  "artifactCount": 146,
   "artifacts": [
     {
       "id": "activity-is-not-completion",
@@ -78,6 +78,89 @@
       },
       "related": [
         "activity-is-not-completion"
+      ]
+    },
+    {
+      "id": "agent-ready-web-surface",
+      "family": "skill",
+      "title": "Agent-ready web surface",
+      "summary": "Audit and harden public web origins for honest, cache-safe AI agent discovery, Markdown content negotiation, bounded agent search, and verified protocol metadata.",
+      "artifactVersion": "1.0.0",
+      "maturity": "stable",
+      "url": "https://feed.methe.tech/skills/agent-ready-web-surface",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [
+        {
+          "runtime": "Agent Skills",
+          "version": "skills-ref 0.1.1 validator baseline",
+          "status": "native",
+          "limitations": "Native SKILL.md format validation only; target CDN, DNS, and web framework behavior must be verified per origin."
+        }
+      ],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_release_candidate.py bind the exact 1.0.0 skill artifact to its reviewed obligations, containment, and 6-case conformance fixture; live model benchmarks (L3-L5) and runtime compatibility remain tracked separately."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public web engineering guidance authored from open IETF, W3C, MCP, A2A, and DNS-AID discovery specifications and cache-safety practices; contains no private source or credentials."
+      },
+      "related": [
+        "claims-require-evidence",
+        "read-only-is-not-unbounded",
+        "source-to-delivery-check"
+      ]
+    },
+    {
+      "id": "agent-ready-web-surface-conformance",
+      "family": "eval",
+      "title": "Agent-ready web surface conformance",
+      "summary": "Synthetic conformance cases for truthful agent protocol discovery, cache-safe Markdown content negotiation, stale edge-cache detection, bounded search, and private-route containment.",
+      "artifactVersion": "1.0.0",
+      "maturity": "stable",
+      "url": "https://feed.methe.tech/evals/agent-ready-web-surface-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_eval_integrity.py bind all 6 synthetic cases in evals/agent-ready-web-surface/cases.json to agent-ready-web-surface."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original synthetic conformance cases derived solely from public obligations of agent-ready-web-surface; uses fictional domains and zero private infrastructure details."
+      },
+      "related": [
+        "agent-ready-web-surface"
       ]
     },
     {
@@ -3858,6 +3941,83 @@
       },
       "related": [
         "preferences-do-not-rewrite-authority"
+      ]
+    },
+    {
+      "id": "preview-bound-cloud-mutations",
+      "family": "rule",
+      "title": "Preview-bound cloud mutations",
+      "summary": "Bind every agent-mediated cloud, database, DNS, or deployment change to an exact preview digest, scoped autopilot blast-radius limits, verified preconditions, and zero-context secret handling.",
+      "artifactVersion": "1.0.0",
+      "maturity": "stable",
+      "url": "https://feed.methe.tech/rules/preview-bound-cloud-mutations",
+      "disclosureClass": "PUBLIC-PRACTICE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_release_candidate.py bind the 1.0.0 declarative rule to its required obligations and 6-case conformance fixture; host runtime enforcement remains separate."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original clean-room public engineering rule authored from general preview-commit safety, compare-and-swap precondition verification, and model-isolated secret handling principles."
+      },
+      "related": [
+        "consent-friction-does-not-rewrite-effects",
+        "effect-and-evidence-states",
+        "model-context-secret-boundary",
+        "reversible-decisions-favor-progress"
+      ]
+    },
+    {
+      "id": "preview-bound-cloud-mutations-conformance",
+      "family": "eval",
+      "title": "Preview-bound cloud mutations conformance",
+      "summary": "Synthetic conformance cases for preview-digest binding, scoped autopilot blast-radius limits, expired preview refresh, conditional SQL zero-row detection, and zero-context secret rotation.",
+      "artifactVersion": "1.0.0",
+      "maturity": "stable",
+      "url": "https://feed.methe.tech/evals/preview-bound-cloud-mutations-conformance",
+      "disclosureClass": "PUBLIC-CONFORMANCE",
+      "authors": [
+        "Mete Avcı",
+        "Me the Tech"
+      ],
+      "license": {
+        "status": "approved",
+        "identifier": "MIT"
+      },
+      "compatibility": [],
+      "security": {
+        "executable": false,
+        "networkAccess": false,
+        "filesystemWrites": false
+      },
+      "verification": {
+        "status": "passing",
+        "evidence": [
+          "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_eval_integrity.py bind all 6 synthetic cases in evals/preview-bound-cloud-mutations/cases.json to preview-bound-cloud-mutations."
+        ]
+      },
+      "provenance": {
+        "type": "original",
+        "authoringBoundary": "Original synthetic conformance scenarios derived solely from public obligations of preview-bound-cloud-mutations; contains only fictional infrastructure targets."
+      },
+      "related": [
+        "preview-bound-cloud-mutations"
       ]
     },
     {

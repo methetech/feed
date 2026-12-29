@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "agent-ready-web-surface-conformance",
+  "family": "eval",
+  "title": "Agent-ready web surface conformance",
+  "summary": "Synthetic conformance cases for truthful agent protocol discovery, cache-safe Markdown content negotiation, stale edge-cache detection, bounded search, and private-route containment.",
+  "artifactVersion": "1.0.0",
+  "nativePath": "evals/agent-ready-web-surface/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original synthetic conformance cases derived solely from public obligations of agent-ready-web-surface; uses fictional domains and zero private infrastructure details."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_eval_integrity.py bind all 6 synthetic cases in evals/agent-ready-web-surface/cases.json to agent-ready-web-surface."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "agent-ready-web-surface"
+  ]
+}

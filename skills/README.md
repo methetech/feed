@@ -16,6 +16,7 @@ Use [Evidence-first repository work](evidence-first-repo-work/README.md) before 
 
 | Artifact | Purpose |
 | --- | --- |
+| [Agent-ready web surface](agent-ready-web-surface/README.md) | Audit and harden public web origins for honest, cache-safe AI agent discovery, Markdown content negotiation, bounded agent search, and verified protocol metadata. |
 | [Author portable agent artifacts](author-portable-agent-artifacts/README.md) | Author concise, vendor-neutral Skills, prompts, rules, agents, workflows, and Packs that follow open standards, respect instruction economy, avoid configuration smells, and stay safe for public reuse. |
 | [Coordinate independent work](coordinate-independent-work/README.md) | Split and merge parallel engineering or review work safely by sizing coordination overhead, preventing concurrent write collisions, blinding independent reviews, and verifying real completion before integration. |
 | [Design a bounded capability](design-bounded-capability/README.md) | Design agent/tool capabilities with explicit target identity, authority, effects, resource bounds, privacy, receipts, replay/reconciliation, distribution boundaries, and synthetic conformance before implementation. |

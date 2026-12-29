@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "preview-bound-cloud-mutations-conformance",
+  "family": "eval",
+  "title": "Preview-bound cloud mutations conformance",
+  "summary": "Synthetic conformance cases for preview-digest binding, scoped autopilot blast-radius limits, expired preview refresh, conditional SQL zero-row detection, and zero-context secret rotation.",
+  "artifactVersion": "1.0.0",
+  "nativePath": "evals/preview-bound-cloud-mutations/cases.json",
+  "disclosureClass": "PUBLIC-CONFORMANCE",
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original synthetic conformance scenarios derived solely from public obligations of preview-bound-cloud-mutations; contains only fictional infrastructure targets."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_eval_integrity.py bind all 6 synthetic cases in evals/preview-bound-cloud-mutations/cases.json to preview-bound-cloud-mutations."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "preview-bound-cloud-mutations"
+  ]
+}

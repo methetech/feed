@@ -12,6 +12,14 @@
       "entry": "entries/activity-is-not-completion-conformance.json"
     },
     {
+      "id": "agent-ready-web-surface",
+      "entry": "entries/agent-ready-web-surface.json"
+    },
+    {
+      "id": "agent-ready-web-surface-conformance",
+      "entry": "entries/agent-ready-web-surface-conformance.json"
+    },
+    {
       "id": "artifact-install-boundary",
       "entry": "entries/artifact-install-boundary.json"
     },
@@ -394,6 +402,14 @@
     {
       "id": "preferences-do-not-rewrite-authority-conformance",
       "entry": "entries/preferences-do-not-rewrite-authority-conformance.json"
+    },
+    {
+      "id": "preview-bound-cloud-mutations",
+      "entry": "entries/preview-bound-cloud-mutations.json"
+    },
+    {
+      "id": "preview-bound-cloud-mutations-conformance",
+      "entry": "entries/preview-bound-cloud-mutations-conformance.json"
     },
     {
       "id": "protected-source-stays-out-of-client-artifacts",

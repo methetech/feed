@@ -1,8 +1,8 @@
 # GDP Workspace
 
-Use the public Git Diff Patcher interface to inspect the selected workspace, propose reviewed patches, and verify actual local effects.
+Use the public Git Diff Patcher interface to inspect the selected workspace across linked devices, compose bounded read-only queries, propose reviewed patches or preview-bound cloud changes, and verify actual local effects.
 
-**Best for:** Inspecting a selected Git Diff Patcher workspace and making a reviewable change. **When not to use:** Workflows that do not use the public Git Diff Patcher interface or purely read-only discussions outside any workspace. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
+**Best for:** Inspecting a selected Git Diff Patcher workspace, coordinating multi-node or preview-bound cloud operations, and making a reviewable change. **When not to use:** Workflows that do not use the public Git Diff Patcher interface or purely conceptual discussions outside any workspace. **Status:** Released v1.0.0 MIT catalog artifact (L1/L2 structural & contract verified; L3–L5 live model benchmarks tracked separately).
 
 ## Trust summary
 
@@ -21,7 +21,7 @@ Use the public Git Diff Patcher interface to inspect the selected workspace, pro
 
 ## Example
 
-A bug fix can be proposed against the selected repository without treating queue acceptance as a changed working tree.
+An agent binds the user's active device and workspace via `inspect_task_context`, batches read-only file and search inspection, submits a focused unified diff with `submit_patch` (or previews a digest-bound cloud change), and reconciles `await_gdp_cycle` receipts without treating queue acceptance or a preview digest as an applied outcome.
 
 ## Known limitations
 

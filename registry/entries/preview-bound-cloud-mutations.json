@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "preview-bound-cloud-mutations",
+  "family": "rule",
+  "title": "Preview-bound cloud mutations",
+  "summary": "Bind every agent-mediated cloud, database, DNS, or deployment change to an exact preview digest, scoped autopilot blast-radius limits, verified preconditions, and zero-context secret handling.",
+  "artifactVersion": "1.0.0",
+  "nativePath": "rules/preview-bound-cloud-mutations.md",
+  "disclosureClass": "PUBLIC-PRACTICE",
+  "maturity": "stable",
+  "authors": [
+    "Mete Avcı",
+    "Me the Tech"
+  ],
+  "license": {
+    "status": "approved",
+    "identifier": "MIT"
+  },
+  "provenance": {
+    "type": "original",
+    "authoringBoundary": "Original clean-room public engineering rule authored from general preview-commit safety, compare-and-swap precondition verification, and model-isolated secret handling principles."
+  },
+  "compatibility": [],
+  "security": {
+    "executable": false,
+    "networkAccess": false,
+    "filesystemWrites": false
+  },
+  "verification": {
+    "status": "passing",
+    "evidence": [
+      "[L1/L2 structural & contract] tests/test_v1_catalog_release_verification.py and scripts/check_release_candidate.py bind the 1.0.0 declarative rule to its required obligations and 6-case conformance fixture; host runtime enforcement remains separate."
+    ]
+  },
+  "releaseEligible": true,
+  "related": [
+    "consent-friction-does-not-rewrite-effects",
+    "effect-and-evidence-states",
+    "model-context-secret-boundary",
+    "reversible-decisions-favor-progress"
+  ]
+}

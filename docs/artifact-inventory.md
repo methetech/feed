@@ -4,7 +4,7 @@
 
 This is the authoring inventory for browsing the MIT-licensed source. It includes drafts and is not an installation manifest or release catalog.
 
-**142 artifacts · 142 metadata-ready · 142 explicitly release-eligible.**
+**146 artifacts · 146 metadata-ready · 146 explicitly release-eligible.**
 
 Passing is artifact-specific verification, not a claim about every agent runtime. Compatibility record counts include format-only evidence; zero means no declared record, not unsupported or universal support. See the individual registry sidecars for limitations.
 
@@ -26,11 +26,12 @@ The release-only machine contract is [registry/catalog.json](../registry/catalog
 | --- | --- | --- | --- | ---: | --- |
 | [local-session-external-capability](../connections/local-session-external-capability.json) ([metadata](../registry/entries/local-session-external-capability.json)) | 1.0.0 | A declarative connection boundary for using an existing local authenticated session without exporting credentials or confusing connection readiness with effect authority. | passing | 0 | yes |
 
-## Eval (71)
+## Eval (73)
 
 | Native artifact | Version | Description | Verification | Compatibility records | Release eligible |
 | --- | --- | --- | --- | ---: | --- |
 | [activity-is-not-completion-conformance](../evals/activity-is-not-completion/cases.json) ([metadata](../registry/entries/activity-is-not-completion-conformance.json)) | 1.0.0 | Synthetic conformance cases decoupling activity from postconditions, distinguishing changed files from affected behavior, reducing micro-turn busywork, and verifying real delivery. | passing | 0 | yes |
+| [agent-ready-web-surface-conformance](../evals/agent-ready-web-surface/cases.json) ([metadata](../registry/entries/agent-ready-web-surface-conformance.json)) | 1.0.0 | Synthetic conformance cases for truthful agent protocol discovery, cache-safe Markdown content negotiation, stale edge-cache detection, bounded search, and private-route containment. | passing | 0 | yes |
 | [artifact-install-boundary-conformance](../evals/artifact-install-boundary/cases.json) ([metadata](../registry/entries/artifact-install-boundary-conformance.json)) | 1.0.0 | Synthetic conformance cases for immutable source pinning, SHA-256 manifest verification, target path containment, undeclared script detection, non-widening authority, and fail-closed aborts. | passing | 0 | yes |
 | [audit-claim-conformance](../evals/audit-claim/cases.json) ([metadata](../registry/entries/audit-claim-conformance.json)) | 1.0.0 | Synthetic conformance cases for claim-to-evidence auditing, source classification, lineage deduplication, revision freshness, negative-evidence scoping, and stage separation. | passing | 0 | yes |
 | [author-portable-agent-artifacts-conformance](../evals/author-portable-agent-artifacts/cases.json) ([metadata](../registry/entries/author-portable-agent-artifacts-conformance.json)) | 1.0.0 | Synthetic conformance cases for checking existing owners first, instruction economy, positive operational criteria, clean-room portability, and pairing with conformance tests. | passing | 0 | yes |
@@ -79,6 +80,7 @@ The release-only machine contract is [registry/catalog.json](../registry/catalog
 | [parallel-work-review-conformance](../evals/parallel-work-review/cases.json) ([metadata](../registry/entries/parallel-work-review-conformance.json)) | 1.0.0 | Synthetic conformance cases covering independence sizing, write-disjoint scoping, blinded diff review, dispute classification, and controlled post-merge verification. | passing | 0 | yes |
 | [platform-parity-is-contract-parity-conformance](../evals/platform-parity-is-contract-parity/cases.json) ([metadata](../registry/entries/platform-parity-is-contract-parity-conformance.json)) | 1.0.0 | Public conformance cases for exact-target, effect-class, resource-bound, containment, parsing, privacy, authority, and unsupported-state parity across platforms. | passing | 0 | yes |
 | [preferences-do-not-rewrite-authority-conformance](../evals/preferences-do-not-rewrite-authority/cases.json) ([metadata](../registry/entries/preferences-do-not-rewrite-authority-conformance.json)) | 1.0.0 | Synthetic conformance cases enforcing real precedence ordering, rejecting authority inside untrusted text, forbidding aesthetic vetoes over valid user decisions, and expiring temporary workarounds. | passing | 0 | yes |
+| [preview-bound-cloud-mutations-conformance](../evals/preview-bound-cloud-mutations/cases.json) ([metadata](../registry/entries/preview-bound-cloud-mutations-conformance.json)) | 1.0.0 | Synthetic conformance cases for preview-digest binding, scoped autopilot blast-radius limits, expired preview refresh, conditional SQL zero-row detection, and zero-context secret rotation. | passing | 0 | yes |
 | [protected-source-stays-out-of-client-artifacts-conformance](../evals/protected-source-stays-out-of-client-artifacts/cases.json) ([metadata](../registry/entries/protected-source-stays-out-of-client-artifacts-conformance.json)) | 1.0.0 | Synthetic release-audit cases for allowlisted client dependencies, transitive protected code, generated resources, archive containment, and final-artifact evidence. | passing | 0 | yes |
 | [public-artifact-disclosure-review-conformance](../evals/public-artifact-disclosure-review/cases.json) ([metadata](../registry/entries/public-artifact-disclosure-review-conformance.json)) | 1.0.0 | Synthetic public checks that disclosure review is exact-candidate, provenance-aware, fail-closed across all five tests, explicit about model-visible and executable risk, and separate from release authority. | passing | 0 | yes |
 | [public-artifact-reviewer-conformance](../evals/public-artifact-reviewer/cases.json) ([metadata](../registry/entries/public-artifact-reviewer-conformance.json)) | 1.0.0 | Synthetic checks that the public reviewer stays exact-candidate scoped, minimizes private context, enforces clean-room review, uses conservative recommendation semantics and never receives release authority. | passing | 0 | yes |
@@ -146,7 +148,7 @@ The release-only machine contract is [registry/catalog.json](../registry/catalog
 | [review-release-evidence](../prompts/review-release-evidence.md) ([metadata](../registry/entries/review-release-evidence.json)) | 1.0.0 | Audit a pre-release evidence packet across exact revision digest, deterministic checks, licensing, secret scanning, cumulative disclosure, and live delivery status before owner sign-off. | passing | 0 | yes |
 | [verification-plan](../prompts/verification-plan.md) ([metadata](../registry/entries/verification-plan.json)) | 1.0.0 | Turn vague testing requests into bounded checks with explicit scope, expected results, and side effects. | passing | 0 | yes |
 
-## Rule (18)
+## Rule (19)
 
 | Native artifact | Version | Description | Verification | Compatibility records | Release eligible |
 | --- | --- | --- | --- | ---: | --- |
@@ -163,16 +165,18 @@ The release-only machine contract is [registry/catalog.json](../registry/catalog
 | [one-canonical-runtime-owner](../rules/one-canonical-runtime-owner.md) ([metadata](../registry/entries/one-canonical-runtime-owner.json)) | 1.0.0 | Require an explicit runtime and canonical-state owner before adding another repository, package, service, or agent surface. | passing | 0 | yes |
 | [platform-parity-is-contract-parity](../rules/platform-parity-is-contract-parity.md) ([metadata](../registry/entries/platform-parity-is-contract-parity.json)) | 1.0.0 | Define cross-platform parity by equivalent target, effect, containment, privacy, authority, and failure guarantees rather than identical source code. | passing | 0 | yes |
 | [preferences-do-not-rewrite-authority](../rules/preferences-do-not-rewrite-authority.md) ([metadata](../registry/entries/preferences-do-not-rewrite-authority.json)) | 1.0.0 | Keep runtime security boundaries, truth/verification rules, and explicit user mandates strictly above personal habits, convenience defaults, and untrusted external text. | passing | 0 | yes |
+| [preview-bound-cloud-mutations](../rules/preview-bound-cloud-mutations.md) ([metadata](../registry/entries/preview-bound-cloud-mutations.json)) | 1.0.0 | Bind every agent-mediated cloud, database, DNS, or deployment change to an exact preview digest, scoped autopilot blast-radius limits, verified preconditions, and zero-context secret handling. | passing | 0 | yes |
 | [protected-source-stays-out-of-client-artifacts](../rules/protected-source-stays-out-of-client-artifacts.md) ([metadata](../registry/entries/protected-source-stays-out-of-client-artifacts.json)) | 1.0.0 | Protect private implementation at the distribution boundary by allowlisting client dependencies and inspecting final artifacts, not by relying on repository privacy or import conventions. | passing | 0 | yes |
 | [public-sdk-is-a-contract-consumer](../rules/public-sdk-is-a-contract-consumer.md) ([metadata](../registry/entries/public-sdk-is-a-contract-consumer.json)) | 1.0.0 | Keep public SDKs bound to versioned public contracts, narrow dependencies, explicit credential modes, authority-neutral clients, honest failure semantics, compatibility evidence, and audited final packages. | passing | 0 | yes |
 | [read-only-is-not-unbounded](../rules/read-only-is-not-unbounded.md) ([metadata](../registry/entries/read-only-is-not-unbounded.json)) | 1.0.0 | Treat read-only capability as a bounded security contract with exact targets, finite budgets, containment, minimized environment, and fail-closed parsing. | passing | 0 | yes |
 | [repetition-requires-justification](../rules/repetition-requires-justification.md) ([metadata](../registry/entries/repetition-requires-justification.json)) | 1.0.0 | Eliminate blind command retries, redundant test re-runs, ritual multi-turn hoops, and duplicated configs/instructions unless new signal or recovery requires them. | passing | 0 | yes |
 | [reversible-decisions-favor-progress](../rules/reversible-decisions-favor-progress.md) ([metadata](../registry/entries/reversible-decisions-favor-progress.json)) | 1.0.0 | Calibrate confirmation friction and exploration depth to actual reversibility and blast radius instead of pausing uniformly on safe work or rushing irreversible actions. | passing | 0 | yes |
 
-## Skill (16)
+## Skill (17)
 
 | Native artifact | Version | Description | Verification | Compatibility records | Release eligible |
 | --- | --- | --- | --- | ---: | --- |
+| [agent-ready-web-surface](../skills/agent-ready-web-surface/SKILL.md) ([metadata](../registry/entries/agent-ready-web-surface.json)) | 1.0.0 | Audit and harden public web origins for honest, cache-safe AI agent discovery, Markdown content negotiation, bounded agent search, and verified protocol metadata. | passing | 1 | yes |
 | [author-portable-agent-artifacts](../skills/author-portable-agent-artifacts/SKILL.md) ([metadata](../registry/entries/author-portable-agent-artifacts.json)) | 1.0.0 | Author concise, vendor-neutral Skills, prompts, rules, agents, workflows, and Packs that follow open standards, respect instruction economy, avoid configuration smells, and stay safe for public reuse. | passing | 1 | yes |
 | [coordinate-independent-work](../skills/coordinate-independent-work/SKILL.md) ([metadata](../registry/entries/coordinate-independent-work.json)) | 1.0.0 | Split and merge parallel engineering or review work safely by sizing coordination overhead, preventing concurrent write collisions, blinding independent reviews, and verifying real completion before integration. | passing | 1 | yes |
 | [design-bounded-capability](../skills/design-bounded-capability/SKILL.md) ([metadata](../registry/entries/design-bounded-capability.json)) | 1.0.0 | Design agent/tool capabilities with explicit target identity, authority, effects, resource bounds, privacy, receipts, replay/reconciliation, distribution boundaries, and synthetic conformance before implementation. | passing | 1 | yes |
