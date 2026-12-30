@@ -30,7 +30,7 @@ Every family guide explains how to use its native artifacts, with concrete examp
 4. Test impact honestly (**Feed Labs**): run the companion synthetic [Evaluations](evals/) in blinded baseline-vs-with-Feed trials (`python -B scripts/eval_review.py --blind <artifact-id>`) in an isolated environment and keep failed or blocked runs visible.
 5. Retain the MIT copyright and permission notices when redistributing the work.
 
-For a fast practical entry point, use [Evidence-first repository work](skills/evidence-first-repo-work/README.md) for live repository changes, [Context handoff](prompts/context-handoff.README.md) for session continuity, or [Bounded capability design Pack](packs/bounded-capability-design.README.md) when designing an agent tool contract.
+For a fast practical entry point, use [Evidence-first repository work](skills/evidence-first-repo-work/README.md) for live repository changes, [Context handoff](prompts/context-handoff.README.md) for session continuity, or [Bounded capability design Pack](packs/bounded-capability-design.README.md) when designing an agent tool contract. For a production architecture walkthrough combining bounded read-only audits with SHA-256 preview-then-apply mutations across Google Search Console, GA4, GTM, PageSpeed, Merchant Center, and Business Profile, read the [Google Search Console, GA4, GTM & Merchant Center MCP field guide](https://methe.tech/blog/google-search-console-ga4-gtm-mcp-guide).
 
 ## Design
 
